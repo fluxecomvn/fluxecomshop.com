@@ -323,7 +323,7 @@ POSTS = [
     <li><a href="#do-cung">Có mấy loại độ cứng lông bàn chải?</a></li>
     <li><a href="#vi-sao-mem">Vì sao nha sĩ khuyên dùng lông mềm?</a></li>
     <li><a href="#qua-mem">Lông quá mềm có chải sạch không?</a></li>
-    <li><a href="#chai-qua-manh">5 dấu hiệu bạn đang chải quá mạnh</a></li>
+    <li><a href="#chai-qua-manh">Làm sao biết bạn chải quá mạnh?</a></li>
     <li><a href="#chon-theo-tinh-trang">Chọn độ cứng theo tình trạng răng</a></li>
     <li><a href="#tu-thu">Cách tự thử độ mềm khi mua</a></li>
     <li><a href="#hoi-dap">Hỏi đáp nhanh</a></li>
@@ -379,8 +379,8 @@ POSTS = [
   </div>
 </div>
 
-<h2 id="chai-qua-manh">5 dấu hiệu bạn đang chải răng quá mạnh</h2>
-<p>Độ cứng của lông chỉ là một nửa câu chuyện. Nửa còn lại là <b>tay bạn ấn mạnh tới đâu</b>. Nếu bạn gặp từ 2 dấu hiệu trở lên, hãy đổi sang lông mềm và chải nhẹ lại:</p>
+<h2 id="chai-qua-manh">Làm sao biết bạn đang chải răng quá mạnh?</h2>
+<p>Có 5 dấu hiệu dễ nhận ra. Độ cứng của lông chỉ là một nửa câu chuyện. Nửa còn lại là <b>tay bạn ấn mạnh tới đâu</b>. Nếu bạn gặp từ 2 dấu hiệu trở lên, hãy đổi sang lông mềm và chải nhẹ lại:</p>
 <ol>
   <li><b>Lông bàn chải loe ra sau 3–4 tuần</b>, trong khi lẽ ra phải dùng được 2–3 tháng.</li>
   <li><b>Ê buốt khi uống nước lạnh</b>, nhất là ở vùng cổ răng sát nướu.</li>
@@ -405,7 +405,7 @@ POSTS = [
 </table>
 </div>
 
-<h2 id="tu-thu">Cách tự thử độ mềm khi mua bàn chải</h2>
+<h2 id="tu-thu">Làm sao tự thử độ mềm khi mua bàn chải?</h2>
 <p>Bao bì ghi "soft" chưa chắc đã mềm như nhau giữa các hãng. Ba cách thử nhanh, mất chưa đến 10 giây:</p>
 <ol class="steps">
   <li><b>Ấn lên mu bàn tay.</b> Ấn nhẹ đầu chải lên mu bàn tay rồi kéo một đường. Thấy rát hoặc đỏ da thì lông quá cứng cho nướu.</li>

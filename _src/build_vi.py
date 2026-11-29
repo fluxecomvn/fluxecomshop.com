@@ -57,7 +57,7 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 <header class="site">
   <div class="wrap">
     <a class="brand" href="/vi/"><span class="dot"></span>TokyoElite</a>
-    <nav>{nav}<a class="lang" href="/" hreflang="en">EN</a><a class="nav-cta" href="{SHOPEE}" target="_blank" rel="noopener">Mua ngay</a></nav>
+    <nav>{nav}<a class="lang" href="/" hreflang="en">EN</a><a class="nav-cta" href="{SHOPEE}" target="_blank" rel="noopener" data-cta="nav">Mua ngay</a></nav>
   </div>
 </header>
 <main id="noi-dung">
@@ -69,6 +69,7 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
     <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/chinh-sach-doi-tra/">Bảo hành &amp; đổi trả</a><a href="/chinh-sach-bao-mat/">Bảo mật</a><a href="/dieu-khoan/">Điều khoản</a></div>
   </div>
 </footer>
+<script src="/track.js" defer></script>
 </body>
 </html>
 '''
@@ -105,7 +106,7 @@ def product_cards():
             <p>{desc}</p>
             <div class="tags">{t}</div>
             {p}
-            <a class="btn" href="{link}" target="_blank" rel="noopener">{cta}</a>
+            <a class="btn" href="{link}" target="_blank" rel="noopener" data-cta="card">{cta}</a>
           </div>
         </article>''')
     return '\n'.join(out)
@@ -243,8 +244,8 @@ home = f'''
       <h1>Bàn chải lông siêu mềm cho cả nhà</h1>
       <p class="lead">10.000 sợi lông mảnh 0,1 mm, chải sạch mà vẫn êm với răng nhạy cảm. Hàng chính hãng TokyoLife, phân phối bởi <b>CÔNG TY CỔ PHẦN FLUXECOM</b>.</p>
       <div class="btns">
-        <a class="btn primary" href="{SHOPEE}" target="_blank" rel="noopener">Mua trên Shopee</a>
-        <a class="btn" href="{TIKTOK}" target="_blank" rel="noopener">Mua trên TikTok Shop</a>
+        <a class="btn primary" href="{SHOPEE}" target="_blank" rel="noopener" data-cta="hero">Mua trên Shopee</a>
+        <a class="btn" href="{TIKTOK}" target="_blank" rel="noopener" data-cta="hero">Mua trên TikTok Shop</a>
       </div>
       <ul class="trust"><li>Hàng chính hãng</li><li>Có hoá đơn VAT</li><li>Đổi trả 7–15 ngày</li></ul>
     </div>
@@ -306,12 +307,12 @@ home = f'''
       {faq_html()}
       <div class="cta-box">
         <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây đang bán 41.000₫.</p>
-        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener">Xem pack 3 cây trên TikTok Shop</a>
+        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="faq">Xem pack 3 cây trên TikTok Shop</a>
       </div>
     </div>
   </section>
 '''
-page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite chính hãng',
+page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite',
      'Bàn chải TokyoLife 10.000 sợi, lông mảnh 0,1 mm, chải êm cho răng nhạy cảm. Hàng chính hãng, có hoá đơn VAT, mua trên Shopee và TikTok Shop.',
      home, [ORG, FAQ_LD], active='/vi/')
 
@@ -333,7 +334,7 @@ blog = f'''
   </div>
 '''
 page('/bai-viet/', 'Bài viết: chọn và dùng bàn chải đúng cách | TokyoElite',
-     'Hướng dẫn chọn bàn chải cho răng nhạy cảm, khi nào nên thay bàn chải, chọn bàn chải cho bé 2–6 tuổi và hiểu đúng về bàn chải 10.000 sợi.',
+     'Hướng dẫn chọn bàn chải cho răng nhạy cảm, khi nào nên thay bàn chải, chọn bàn chải cho bé 2–6 tuổi và hiểu đúng về bàn chải 10.000 sợi lông mềm.',
      blog, [ORG], active='/bai-viet/')
 
 # ---------- 3. Giới thiệu ----------
@@ -374,8 +375,8 @@ about = f'''
     </div>
   </section>
 '''
-page('/gioi-thieu/', 'Giới thiệu TokyoElite – nhà phân phối bàn chải TokyoLife | FLUXECOM',
-     'TokyoElite do CÔNG TY CỔ PHẦN FLUXECOM (MST 0319289072) vận hành, phân phối bàn chải TokyoLife chính hãng trên TikTok Shop và Shopee.',
+page('/gioi-thieu/', 'Giới thiệu TokyoElite – nhà phân phối bàn chải TokyoLife',
+     'TokyoElite do CÔNG TY CỔ PHẦN FLUXECOM (MST 0319289072) vận hành, phân phối bàn chải TokyoLife chính hãng trên TikTok Shop và Shopee, có hoá đơn VAT.',
      about, [ORG], active='/gioi-thieu/')
 
 # ---------- 4. Liên hệ ----------
@@ -411,7 +412,7 @@ contact = f'''
   </section>
 '''
 page('/lien-he/', 'Liên hệ TokyoElite – hotline 0935 954 094 | FLUXECOM',
-     'Liên hệ TokyoElite qua hotline 0935 954 094, email fluxecomvn@fluxecomshop.com hoặc nhắn shop trên TikTok Shop và Shopee.',
+     'Liên hệ TokyoElite qua hotline 0935 954 094, email fluxecomvn@fluxecomshop.com hoặc nhắn shop trên TikTok Shop và Shopee để được tư vấn, đổi trả.',
      contact, [ORG], active='/lien-he/')
 
 
@@ -438,7 +439,7 @@ def policy(path, title, desc, h1, inner, en):
     page(path, title, desc, body, [ORG])
 
 policy('/chinh-sach-doi-tra/', 'Chính sách bảo hành & đổi trả | TokyoElite – FLUXECOM',
- 'Đổi mới hoặc hoàn tiền trong 7–15 ngày với sản phẩm lỗi hoặc hư hỏng khi vận chuyển, hỗ trợ sử dụng trọn đời. Cách gửi yêu cầu đổi trả trên TikTok Shop và Shopee.',
+ 'Đổi mới hoặc hoàn tiền trong 7–15 ngày với sản phẩm lỗi hoặc hư hỏng khi vận chuyển, hỗ trợ sử dụng trọn đời. Cách gửi yêu cầu trên TikTok Shop, Shopee.',
  'Chính sách bảo hành &amp; đổi trả', '''
 <p>Sản phẩm TokyoElite bán ra là bàn chải TokyoLife do CÔNG TY CỔ PHẦN FLUXECOM phân phối, đúng mật độ lông, quy cách và bao bì như mô tả.</p>
 <h2>Trường hợp được đổi mới hoặc hoàn tiền</h2>
@@ -501,7 +502,7 @@ policy('/chinh-sach-bao-mat/', 'Chính sách bảo mật thông tin | TokyoElite
 <p>Để thực hiện các quyền trên, bạn gửi email cho chúng tôi kèm thông tin cần xác minh (ví dụ mã đơn hàng). Chúng tôi phản hồi trong thời hạn luật định.</p>
 ''', '/privacy.html')
 
-policy('/dieu-khoan/', 'Điều khoản sử dụng | TokyoElite – FLUXECOM',
+policy('/dieu-khoan/', 'Điều khoản sử dụng website fluxecomshop.com | TokyoElite',
  'Điều khoản sử dụng website www.fluxecomshop.com: thông tin sản phẩm và giá, nơi đặt hàng, quyền sở hữu nội dung, giới hạn trách nhiệm và luật áp dụng.',
  'Điều khoản sử dụng', '''
 <p>Điều khoản này áp dụng khi bạn sử dụng website www.fluxecomshop.com và mua sản phẩm TokyoElite.</p>
