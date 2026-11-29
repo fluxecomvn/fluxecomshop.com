@@ -1,5 +1,5 @@
 # Article data for /bai-viet/. Each post: slug, cat, title (SEO <title>), h1, desc, date, faq, body (HTML).
-SHOP3 = 'https://shop.tiktok.com/vn/pdp/1734005294075971457'
+SHOP3 = 'https://shop.tiktok.com/vn/pdp/1737702762229434241'  # Combo tiết kiệm: có phân loại Pack 3 bàn chải, Set 5 đầu, Combo 3+5, Combo gia đình, trẻ em
 SHOP5 = 'https://shop.tiktok.com/vn/pdp/1733055366332385153'
 
 POSTS = [
@@ -62,7 +62,7 @@ POSTS = [
     <tr><td>Độ mảnh sợi</td><td>Dày hơn, cứng vừa</td><td>Mảnh</td><td>Rất mảnh, khoảng 0,1 mm</td></tr>
     <tr><td>Cảm giác khi chải</td><td>Chắc tay, dễ ấn mạnh</td><td>Êm</td><td>Rất êm, như chải bằng bông</td></tr>
     <tr><td>Hợp với</td><td>Răng và nướu khoẻ, người thích chải chắc</td><td>Đa số người dùng</td><td>Răng nhạy cảm, nướu dễ chảy máu, người hay chải quá mạnh</td></tr>
-    <tr><td>Giá tham khảo/cây (ước tính)</td><td>10.000–30.000₫</td><td>40.000–150.000₫</td><td>Khoảng 36.000₫ (vỉ 3 cây TokyoLife)</td></tr>
+    <tr><td>Giá tham khảo/cây (ước tính)</td><td>10.000–30.000₫</td><td>40.000–150.000₫</td><td>Khoảng 14.000₫ (pack 3 TokyoLife, giá khuyến mãi 29/11/2026)</td></tr>
   </tbody>
 </table>
 </div>
@@ -92,10 +92,10 @@ POSTS = [
 <p>Nếu bạn thuộc cột bên trái, bàn chải 10.000 sợi là lựa chọn đáng thử. Nếu thuộc cột bên phải, vẫn dùng được, nhưng nên đọc kỹ ghi chú hoặc hỏi nha sĩ trước.</p>
 
 <div class="inline-cta">
-  {{IMG:pack3.webp|Vỉ 3 bàn chải TokyoLife 10.000 sợi}}
+  {{IMG:pack3.webp|Pack 3 bàn chải TokyoLife 10.000 sợi}}
   <div>
-    <p><b>Muốn thử trước một vỉ?</b> Vỉ 3 cây TokyoLife 10.000 sợi, 3 màu trắng, hồng, xanh lá. Giá 109.000₫, khoảng 36.000₫ một cây.</p>
-    <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem vỉ 3 cây trên TikTok Shop</a>
+    <p><b>Muốn thử trước?</b> Pack 3 bàn chải TokyoLife 10.000 sợi, đang bán 41.000₫ trên TikTok Shop, khoảng 14.000₫ một cây (giá ngày 29/11/2026). Vào trang sản phẩm, chọn phân loại <b>"Pack 3 bàn chải"</b>.</p>
+    <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem pack 3 cây trên TikTok Shop</a>
   </div>
 </div>
 
@@ -105,13 +105,13 @@ POSTS = [
 <table>
   <thead><tr><th>Lựa chọn</th><th>Giá</th><th>Dùng được</th><th>Chi phí/tháng/người</th></tr></thead>
   <tbody>
-    <tr><td>Vỉ 3 cây 10.000 sợi</td><td>109.000₫</td><td>3 cây × 3 tháng = 9 tháng</td><td><b>≈ 12.100₫</b></td></tr>
-    <tr><td>1 cán + 5 đầu thay</td><td>109.000₫</td><td>5 đầu × 3 tháng = 15 tháng</td><td><b>≈ 7.300₫</b></td></tr>
+    <tr><td>Pack 3 cây 10.000 sợi</td><td>41.000₫</td><td>3 cây × 3 tháng = 9 tháng</td><td><b>≈ 4.600₫</b></td></tr>
+    <tr><td>1 cán + 5 đầu thay</td><td>21.000₫</td><td>5 đầu × 3 tháng = 15 tháng</td><td><b>≈ 1.400₫</b></td></tr>
     <tr><td>Bàn chải phổ thông 20.000₫/cây</td><td>20.000₫</td><td>3 tháng</td><td>≈ 6.700₫</td></tr>
   </tbody>
 </table>
 </div>
-<p>Như vậy, bộ <b>1 cán + 5 đầu thay</b> có chi phí mỗi tháng gần bằng bàn chải phổ thông, trong khi vẫn là lông 10.000 sợi. Bộ này còn bớt được 4 cán nhựa phải vứt đi trong 15 tháng. Giá trên là giá niêm yết, khuyến mãi trên sàn có thể làm chi phí thấp hơn nữa. Xem đủ các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>.</p>
+<p>Theo giá hiện tại, cả hai lựa chọn 10.000 sợi đều <b>rẻ hơn mỗi tháng</b> so với bàn chải phổ thông. Bộ <b>1 cán + 5 đầu thay</b> rẻ nhất trong bảng, và còn bớt được 4 cán nhựa phải vứt đi trong 15 tháng. Giá lấy trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Hết khuyến mãi, chi phí sẽ cao hơn, nên hãy xem giá thực tế trên sàn trước khi mua. Xem đủ các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>.</p>
 
 <h2 id="cach-dung">Dùng bàn chải 10.000 sợi thế nào cho đúng?</h2>
 <ol class="steps">
@@ -128,7 +128,7 @@ POSTS = [
 
 <h2>Kết luận: có nên mua bàn chải 10.000 sợi không?</h2>
 <p>Nên mua nếu bạn hay ê buốt, nướu dễ chảy máu, hoặc biết mình chải mạnh tay. Đây là một cách rẻ và dễ làm để chải êm hơn ngay từ lần đầu. Không cần mua nếu răng và nướu bạn khoẻ, bạn thích cảm giác lông chắc, và chưa từng gặp vấn đề gì.</p>
-<p>Còn phân vân thì bắt đầu với <b>vỉ 3 cây</b> để thử cảm giác. Hợp rồi thì chuyển sang bộ <b>1 cán + 5 đầu thay</b> cho tiết kiệm. Nhận hàng lỗi thì xem <a href="/chinh-sach-doi-tra/">chính sách đổi trả 7–15 ngày</a>, hoặc tìm hiểu thêm <a href="/gioi-thieu/">về TokyoElite</a>.</p>
+<p>Còn phân vân thì bắt đầu với <b>pack 3 cây</b> để thử cảm giác. Hợp rồi thì chuyển sang bộ <b>1 cán + 5 đầu thay</b> cho tiết kiệm. Nhận hàng lỗi thì xem <a href="/chinh-sach-doi-tra/">chính sách đổi trả 7–15 ngày</a>, hoặc tìm hiểu thêm <a href="/gioi-thieu/">về TokyoElite</a>.</p>
 
 <div class="cta-box">
   <p><b>Bàn chải TokyoLife 10.000 sợi</b> · chính hãng · có hoá đơn VAT</p>
@@ -170,7 +170,7 @@ POSTS = [
 ],
 'body': f'''
 <div class="answer">
-  <p><b>Trả lời nhanh:</b> Có. Bộ TokyoLife 1 cán + 5 đầu giá 109.000₫, dùng được khoảng 15 tháng nếu thay đầu 3 tháng một lần. Tính ra khoảng 87.000₫/năm, rẻ hơn khoảng 40% so với mua bàn chải 10.000 sợi nguyên cây, và bớt được 3–4 cán nhựa phải vứt đi mỗi năm.</p>
+  <p><b>Trả lời nhanh:</b> Có. Bộ TokyoLife 1 cán + 5 đầu đang bán 21.000₫ trên TikTok Shop (ngày 29/11/2026), dùng khoảng 15 tháng nếu thay đầu 3 tháng một lần. Tính ra khoảng 16.800₫/năm, rẻ hơn khoảng 70% so với mua pack 3 cây nguyên khối, và bớt 3–4 cán nhựa mỗi năm.</p>
 </div>
 
 <nav class="toc" aria-label="Mục lục">
@@ -196,28 +196,28 @@ POSTS = [
 <p>Nếu bạn chưa rõ loại lông 10.000 sợi khác gì lông thường, xem bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a> trước, rồi quay lại bài này.</p>
 
 <h2 id="chi-phi">Một năm dùng bàn chải thay đầu tốn bao nhiêu tiền?</h2>
-<p>Cách tính: theo khuyến nghị thay bàn chải <b>3 tháng một lần</b>, mỗi người cần <b>4 bàn chải (hoặc 4 đầu) mỗi năm</b>. Giá lấy theo giá niêm yết ngày 29/11/2026, chưa trừ khuyến mãi của sàn.</p>
+<p>Cách tính: theo khuyến nghị thay bàn chải <b>3 tháng một lần</b>, mỗi người cần <b>4 bàn chải (hoặc 4 đầu) mỗi năm</b>. Giá lấy trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Hết khuyến mãi, chi phí sẽ cao hơn, nên hãy xem giá thực tế trên sàn trước khi mua.</p>
 <div class="table-wrap">
 <table>
   <thead><tr><th>Lựa chọn</th><th>Giá mua</th><th>Cách tính 1 năm</th><th>1 người/năm</th><th>Nhà 4 người/năm</th></tr></thead>
   <tbody>
-    <tr><td>Bàn chải 10.000 sợi, vỉ 3 cây</td><td>109.000₫/vỉ</td><td>4 cây = 4/3 vỉ</td><td>≈ 145.000₫</td><td>≈ 581.000₫</td></tr>
-    <tr><td>Bàn chải 10.000 sợi, 1 cán + 5 đầu</td><td>109.000₫/bộ</td><td>1 bộ dùng 15 tháng → 12/15 bộ</td><td><b>≈ 87.000₫</b></td><td><b>≈ 349.000₫</b></td></tr>
+    <tr><td>Bàn chải 10.000 sợi, pack 3 cây</td><td>41.000₫/pack</td><td>4 cây = 4/3 pack</td><td>≈ 54.700₫</td><td>≈ 218.700₫</td></tr>
+    <tr><td>Bàn chải 10.000 sợi, 1 cán + 5 đầu</td><td>21.000₫/bộ</td><td>1 bộ dùng 15 tháng → 12/15 bộ</td><td><b>≈ 16.800₫</b></td><td><b>≈ 67.200₫</b></td></tr>
     <tr><td>Bàn chải phổ thông</td><td>≈ 20.000₫/cây (ước tính)</td><td>4 cây</td><td>≈ 80.000₫</td><td>≈ 320.000₫</td></tr>
   </tbody>
 </table>
 </div>
 <p>Ba điều rút ra từ bảng:</p>
 <ul>
-  <li>So với mua bàn chải 10.000 sợi nguyên cây, bộ thay đầu <b>rẻ hơn khoảng 58.000₫/người/năm</b>. Nhà 4 người tiết kiệm khoảng <b>232.000₫/năm</b>.</li>
-  <li>So với bàn chải phổ thông, bộ thay đầu <b>chỉ đắt hơn khoảng 7.000₫/người/năm</b>, tức chưa tới 600₫ mỗi tháng, mà được dùng lông 10.000 sợi.</li>
+  <li>So với mua pack 3 cây nguyên khối, bộ thay đầu <b>rẻ hơn khoảng 37.900₫/người/năm</b> (khoảng 70%). Nhà 4 người tiết kiệm khoảng <b>151.500₫/năm</b>.</li>
+  <li>So với bàn chải phổ thông, bộ thay đầu <b>rẻ hơn khoảng 63.200₫/người/năm</b>, mà vẫn là lông 10.000 sợi.</li>
   <li>Một bộ dùng được 15 tháng, nên sang năm thứ hai bạn còn dư 1 đầu, chi phí trung bình còn giảm nữa.</li>
 </ul>
 
 <div class="inline-cta">
   {{IMG:set5_white.webp|Bộ bàn chải TokyoLife 1 cán và 5 đầu thay màu trắng}}
   <div>
-    <p><b>Dùng thử bộ thay đầu?</b> 1 cán + 5 đầu lông 10.000 sợi, 3 màu cho cả nhà. 109.000₫, dùng khoảng 15 tháng.</p>
+    <p><b>Dùng thử bộ thay đầu?</b> 1 cán + 5 đầu lông 10.000 sợi, 3 màu hồng, trắng, xanh. Đang bán 21.000₫ một bộ (ngày 29/11/2026), dùng khoảng 15 tháng.</p>
     <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="mid">Xem bộ 1 cán + 5 đầu trên TikTok Shop</a>
   </div>
 </div>
@@ -262,7 +262,7 @@ POSTS = [
   <thead><tr><th>Nên chọn</th><th>Có thể chưa cần</th></tr></thead>
   <tbody>
     <tr><td>Gia đình đông người, muốn cắt chi phí bàn chải cả năm</td><td>Người hay đi công tác, cần bàn chải gọn nhẹ dùng một lần</td></tr>
-    <tr><td>Người đã quen và thích loại lông 10.000 sợi</td><td>Người chưa thử lông 10.000 sợi (nên thử vỉ 3 cây trước)</td></tr>
+    <tr><td>Người đã quen và thích loại lông 10.000 sợi</td><td>Người chưa thử lông 10.000 sợi (nên thử pack 3 cây trước)</td></tr>
     <tr><td>Người muốn bớt rác nhựa trong nhà</td><td>Người ngại vệ sinh khe nối hằng tuần</td></tr>
   </tbody>
 </table>
@@ -272,11 +272,11 @@ POSTS = [
 {{FAQ}}
 
 <h2>Kết luận: bàn chải thay đầu có đáng mua không?</h2>
-<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Bộ 1 cán + 5 đầu cho chi phí gần bằng bàn chải phổ thông (khoảng 87.000₫ so với 80.000₫ mỗi người mỗi năm), rẻ hơn khoảng 40% so với mua nguyên cây, và mỗi người bớt được 4 cán nhựa trong 15 tháng. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
-<p>Chưa từng dùng lông 10.000 sợi thì bắt đầu với <a href="{SHOP3}" target="_blank" rel="noopener">vỉ 3 cây</a> để thử cảm giác trước. Xem thêm các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>, hoặc <a href="/lien-he/">hỏi trực tiếp TokyoElite</a> nếu cần tư vấn chọn màu cho cả nhà.</p>
+<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Theo giá ngày 29/11/2026, bộ 1 cán + 5 đầu tốn khoảng 16.800₫ mỗi người mỗi năm, rẻ hơn bàn chải phổ thông (khoảng 80.000₫) và rẻ hơn khoảng 70% so với mua pack 3 cây, và mỗi người bớt được 4 cán nhựa trong 15 tháng. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
+<p>Chưa từng dùng lông 10.000 sợi thì bắt đầu với <a href="{SHOP3}" target="_blank" rel="noopener">pack 3 cây</a> để thử cảm giác trước. Xem thêm các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>, hoặc <a href="/lien-he/">hỏi trực tiếp TokyoElite</a> nếu cần tư vấn chọn màu cho cả nhà.</p>
 
 <div class="cta-box">
-  <p><b>Bộ TokyoLife 1 cán + 5 đầu</b> · lông 10.000 sợi · khoảng 87.000₫/năm</p>
+  <p><b>Bộ TokyoLife 1 cán + 5 đầu</b> · lông 10.000 sợi · khoảng 16.800₫/năm theo giá hiện tại</p>
   <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="end">Mua bộ thay đầu trên TikTok Shop</a>
 </div>
 
@@ -286,7 +286,7 @@ POSTS = [
     <li><a href="https://hellobacsi.com/suc-khoe-rang-mieng/cham-soc-rang-mieng/ban-nen-thay-ban-chai-danh-rang-it-nhat-3-thang-1-lan/" rel="nofollow noopener" target="_blank">Hello Bác Sĩ – Bạn nên thay bàn chải ít nhất 3 tháng một lần</a></li>
     <li><a href="https://www.bachhoaxanh.com/kinh-nghiem-hay/ban-chai-danh-rang-dung-bao-lau-nen-thay--1045624" rel="nofollow noopener" target="_blank">Bách Hoá Xanh – Bàn chải đánh răng dùng bao lâu nên thay</a></li>
   </ul>
-  <p class="muted">Chi phí tính theo giá niêm yết ngày 29/11/2026, chưa gồm khuyến mãi và phí vận chuyển. Giá bàn chải phổ thông là ước tính.</p>
+  <p class="muted">Chi phí tính theo giá bán trên TikTok Shop ngày 29/11/2026 (đang khuyến mãi), chưa gồm phí vận chuyển. Giá bàn chải phổ thông là ước tính.</p>
 </div>
 ''',
 },
@@ -372,10 +372,10 @@ POSTS = [
 <p>Bàn chải 10.000 sợi thuộc kiểu thứ hai: từng sợi thì mềm, nhưng cả "thảm lông" đủ đàn hồi để quét mảng bám. Chi tiết hơn có trong bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a>.</p>
 
 <div class="inline-cta">
-  {{IMG:pack3.webp|Vỉ 3 bàn chải TokyoLife lông siêu mềm 10.000 sợi}}
+  {{IMG:pack3.webp|Pack 3 bàn chải TokyoLife lông siêu mềm 10.000 sợi}}
   <div>
-    <p><b>Muốn đổi sang lông siêu mềm?</b> Vỉ 3 cây TokyoLife 10.000 sợi, 109.000₫, khoảng 36.000₫ một cây. Đủ để thử trong 9 tháng.</p>
-    <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem vỉ 3 cây trên TikTok Shop</a>
+    <p><b>Muốn đổi sang lông siêu mềm?</b> Pack 3 bàn chải TokyoLife 10.000 sợi, đang bán 41.000₫ (ngày 29/11/2026), đủ dùng 9 tháng. Chọn phân loại <b>"Pack 3 bàn chải"</b> trên trang sản phẩm.</p>
+    <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem pack 3 cây trên TikTok Shop</a>
   </div>
 </div>
 
@@ -423,7 +423,7 @@ POSTS = [
 
 <div class="cta-box">
   <p><b>Bàn chải TokyoLife lông siêu mềm 10.000 sợi</b> · chính hãng · có hoá đơn VAT</p>
-  <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="end">Mua vỉ 3 cây trên TikTok Shop</a>
+  <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="end">Mua pack 3 cây trên TikTok Shop</a>
 </div>
 
 <div class="sources">
@@ -433,7 +433,7 @@ POSTS = [
     <li><a href="https://www.bachhoaxanh.com/kinh-nghiem-hay/chon-mua-ban-chai-danh-rang-tot-948890" rel="nofollow noopener" target="_blank">Bách Hoá Xanh – Chọn mua bàn chải đánh răng tốt</a></li>
     <li>Hiệp hội Nha khoa Hoa Kỳ (ADA) – khuyến nghị dùng bàn chải lông mềm</li>
   </ul>
-  <p class="muted">Bài viết mang tính tham khảo, không thay thế tư vấn của nha sĩ. Giá cập nhật ngày 29/11/2026.</p>
+  <p class="muted">Bài viết mang tính tham khảo, không thay thế tư vấn của nha sĩ. Giá lấy trên TikTok Shop ngày 29/11/2026.</p>
 </div>
 ''',
 },

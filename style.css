@@ -43,6 +43,7 @@ section.alt{background:var(--soft)}
 .product .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .product p{margin:0;color:var(--muted);font-size:14px}
 .price{font-weight:700;font-size:18px}
+.price-note{font-size:13px;color:var(--muted);margin-top:-4px}
 .price s{color:var(--muted);font-weight:400;font-size:14px;margin-left:6px}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}

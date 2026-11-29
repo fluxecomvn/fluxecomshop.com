@@ -79,25 +79,25 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 
 # ---------- shared blocks ----------
 PRODUCTS = [
-    ('pack3.webp', 'Bàn chải TokyoLife 10.000 sợi, vỉ 3 cây', 'Bàn chải 10.000 sợi – Vỉ 3 cây',
+    ('pack3.webp', 'Bàn chải TokyoLife 10.000 sợi, pack 3 cây', 'Bàn chải 10.000 sợi – Pack 3 cây',
      'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
-     ['Trắng', 'Hồng', 'Xanh lá'], '109.000₫', '129.000₫', 'https://shop.tiktok.com/vn/pdp/1734005294075971457', 'Mua trên TikTok Shop'),
+     ['Trắng', 'Hồng', 'Xanh lá'], '41.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('set5_pink.webp', 'Bàn chải TokyoLife 1 cán kèm 5 đầu thay, màu hồng', 'Bàn chải 1 cán + 5 đầu thay',
      'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
-     ['Hồng', 'Xanh dương', 'Trắng'], '109.000₫', '129.000₫', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
+     ['Hồng', 'Xanh dương', 'Trắng'], '21.000₫', 'Combo 2–3 màu từ 77.000₫', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
     ('set5_blue.webp', 'Combo bàn chải TokyoLife cho gia đình', 'Combo gia đình – 3 cây + bộ 5 đầu',
-     'Vỉ 3 bàn chải 10.000 sợi kèm 1 cán và 5 đầu thay. Đủ dùng cho cả nhà.',
-     ['Combo gia đình'], '169.000₫', '199.000₫', 'https://shop.tiktok.com/vn/pdp/1734005294075971457', 'Mua trên TikTok Shop'),
+     'Pack 3 bàn chải 10.000 sợi kèm 1 cán và 5 đầu thay. Đủ dùng cho cả nhà.',
+     ['Combo gia đình'], '97.000₫', 'Chọn phân loại "Combo 3 + Set 1 thân 5 đầu"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('kids.webp', 'Bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
      'Đầu nhỏ, lông mềm, cán xoắn vừa tay bé. Bao bì nhiều màu, dễ thương.',
-     ['2–6 tuổi', 'Hồng'], None, None, SHOPEE, 'Xem trên Shopee'),
+     ['2–6 tuổi', 'Xanh dương', 'Hồng'], '15.000₫', 'Màu hồng tạm hết hàng', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
 ]
 
 def product_cards():
     out = []
     for f, alt, name, desc, tags, price, old, link, cta in PRODUCTS:
         t = ''.join(f'<span class="tag">{x}</span>' for x in tags)
-        p = f'<div class="price">{price}<s>{old}</s></div>' if price else '<div class="price">Có sẵn tại shop</div>'
+        p = f'<div class="price">{price}</div><div class="price-note">{old}</div>' if price else '<div class="price">Có sẵn tại shop</div>'
         out.append(f'''<article class="product">
           {img(f, alt)}
           <div class="body">
@@ -265,7 +265,7 @@ home = f'''
   <section id="san-pham">
     <div class="wrap">
       <h2>Sản phẩm</h2>
-      <p class="sub">Giá niêm yết bằng VNĐ. Mỗi sàn có thể có khuyến mãi riêng, giá cuối cùng tính theo trang sàn lúc bạn đặt hàng.</p>
+      <p class="sub">Giá bán trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Giá thay đổi theo từng đợt, giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
       </div>
@@ -305,8 +305,8 @@ home = f'''
       <h2>Câu hỏi thường gặp</h2>
       {faq_html()}
       <div class="cta-box">
-        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Vỉ 3 cây chỉ 109.000₫.</p>
-        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1734005294075971457" target="_blank" rel="noopener">Xem vỉ 3 cây trên TikTok Shop</a>
+        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây đang bán 41.000₫.</p>
+        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener">Xem pack 3 cây trên TikTok Shop</a>
       </div>
     </div>
   </section>
