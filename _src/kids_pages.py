@@ -34,7 +34,7 @@ AGES = {
   teeth='Đủ 20 răng sữa, chưa thay răng. Hàm bắt đầu lớn dần, chuẩn bị chỗ cho răng vĩnh viễn',
   paste='Lượng bằng hạt đậu', who='Bé tự chải, bố mẹ giám sát và chải lại buổi tối', dentist='Khám định kỳ 6 tháng/lần',
   answer='Bé 4 tuổi đã tự chải được phần lớn bằng bàn chải trẻ em lông mềm, đầu nhỏ, với kem có fluor lượng bằng hạt đậu. Bố mẹ vẫn cần giám sát mỗi lần chải và chải lại kỹ buổi tối. Dùng đồng hồ cát giúp bé chải đủ 2 phút.',
-  stage='Ở tuổi lên 4, bé đã khéo tay hơn, hiểu được hướng dẫn nhiều bước và thích được giao "nhiệm vụ". Bộ răng sữa vẫn còn nguyên, nhưng các răng hàm sữa nằm khít nhau hơn, nên kẽ răng hàm là nơi dễ sâu nhất. Đây là tuổi phù hợp để dạy bé chải đủ thời gian và bắt đầu làm sạch kẽ răng.',
+  stage='Ở tuổi lên 4, bé đã khéo tay hơn, hiểu được hướng dẫn nhiều bước và thích được giao "nhiệm vụ". Bộ răng sữa vẫn còn nguyên, nhưng các răng hàm sữa nằm khít nhau hơn, nên kẽ răng hàm là nơi rất dễ bị sâu. Đây là tuổi phù hợp để dạy bé chải đủ thời gian và bắt đầu làm sạch kẽ răng.',
   brush=['Đầu chải nhỏ, lông mềm, đầu thon để chải được mặt trong.', 'Cán dài hơn một chút để bé tự với tới răng hàm.', 'Thay bàn chải sau 2–3 tháng, hoặc ngay khi lông bị loe vì bé cắn.', 'Có thể chuẩn bị 2 bàn chải khác màu: một cho buổi sáng, một cho buổi tối, để bé thấy vui.'],
   how=['Đặt đồng hồ cát 2 phút hoặc mở một bài hát dài khoảng 2 phút.', 'Bé tự chải theo thứ tự 4 vùng. Bố mẹ nhắc vùng nào bé hay bỏ sót.', 'Buổi tối, bố mẹ chải lại toàn bộ và làm sạch các kẽ răng hàm đã khít.', 'Cho bé tự kiểm tra bằng lưỡi: "răng còn nhám không?". Răng sạch sẽ có cảm giác trơn láng.'],
   issues=[('Bé chải qua loa cho xong', 'Dùng bảng dán sao: mỗi lần chải đủ 2 phút được 1 sao, đủ 7 sao được chọn truyện tối.'),
