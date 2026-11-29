@@ -55,7 +55,7 @@ for f, s in arts.items():
     pricey = bool(re.search(r'inline-cta.*?\d[\d.]*₫', m, re.S))
     tracked = 'gtag(' in s or 'data-track' in s
     cro.append(sum([mid, end, direct, pricey, tracked]) / 5)
-R['CRO'] = round(10 * sum(cro) / len(cro), 1); detail['CRO'] = 'nút giữa + cuối bài, trỏ thẳng /pdp/, lời mời có giá, ĐẾM ĐƯỢC CLICK (chưa có GA4)'
+R['CRO'] = round(10 * sum(cro) / len(cro), 1); detail['CRO'] = 'nút giữa + cuối bài, trỏ thẳng /pdp/, lời mời có giá, đếm được click (GA4 + track.js)'
 
 # ---- GEO
 geo = []
