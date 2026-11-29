@@ -13,7 +13,8 @@ POSTS = [
 'date': '2026-11-29',
 'date_vi': '29/11/2026',
 'read': 7,
-'image': 'detail_heads.webp',
+'image': 'hero.webp',
+'image_alt': 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, xanh lá và trắng đặt cạnh nhau',
 'faq': [
   ('Bàn chải 10.000 sợi có dùng được cho trẻ em không?',
    'Loại người lớn có đầu chải khá lớn, không vừa miệng bé. Trẻ 2–6 tuổi nên dùng bàn chải đầu nhỏ, cán vừa tay, thiết kế riêng cho trẻ em.'),
@@ -155,7 +156,8 @@ POSTS = [
 'date': '2026-11-29',
 'date_vi': '29/11/2026',
 'read': 6,
-'image': 'set5_pink.webp',
+'image': 'set5_blue.webp',
+'image_alt': 'Bàn chải TokyoLife thay đầu màu xanh dương kèm các đầu chải 10.000 sợi',
 'faq': [
   ('Cả nhà có dùng chung một cán bàn chải được không?',
    'Không nên. Mỗi người nên có cán riêng. Khe nối giữa cán và đầu là nơi đọng nước, dùng chung dễ lây vi khuẩn. Bộ TokyoLife có nhiều màu, mỗi người chọn một màu cho dễ phân biệt.'),
@@ -298,7 +300,8 @@ POSTS = [
 'date': '2026-11-29',
 'date_vi': '29/11/2026',
 'read': 6,
-'image': 'detail_single.webp',
+'image': 'detail_handle.webp',
+'image_alt': 'Cán bàn chải TokyoLife lông mềm màu trắng, xanh lá và hồng',
 'faq': [
   ('Lông cứng có giúp răng trắng hơn, bớt ố vàng không?',
    'Không. Vết ố bám lâu ngày và cao răng không chà sạch được bằng lông cứng, mà còn dễ làm mòn men răng, khiến răng trông vàng hơn. Muốn sạch ố, bạn nên đi lấy cao răng và đánh bóng tại nha khoa.'),

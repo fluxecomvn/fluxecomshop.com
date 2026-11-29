@@ -23,7 +23,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "FLUXE
 NAV = [('/vi/', 'Trang chủ'), ('/vi/#san-pham', 'Sản phẩm'), ('/bai-viet/', 'Bài viết'),
        ('/gioi-thieu/', 'Giới thiệu'), ('/lien-he/', 'Liên hệ')]
 
-def page(path, title, desc, body, schemas=(), active=''):
+def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{t}</a>' for h, t in NAV)
     ld = ''.join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas)
     html = f'''<!doctype html>
@@ -43,7 +43,8 @@ def page(path, title, desc, body, schemas=(), active=''):
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="{SITE}/img/og.jpg">
+<meta property="og:image" content="{SITE}{og}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 {ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -142,7 +143,45 @@ def post_cards(cat=None):
     items = [p for p in POSTS if cat is None or p['cat'] == cat]
     if not items:
         return '<p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p>'
-    return ''.join(f'''<a class="post-card" href="/bai-viet/{p['slug']}/">{img(p['image'], p['h1'])}<div><span class="meta">{TOPIC_NAME[p['cat']]} · {p['read']} phút đọc</span><h3>{p['h1']}</h3><p>{p['desc']}</p></div></a>''' for p in items)
+    return ''.join(f'''<a class="post-card" href="/bai-viet/{p['slug']}/">{thumb(p['image'], p['image_alt'])}<div><span class="meta">{TOPIC_NAME[p['cat']]} · {p['read']} phút đọc</span><h3>{p['h1']}</h3><p>{p['desc']}</p></div></a>''' for p in items)
+
+
+from PIL import ImageDraw, ImageFont
+
+def thumb(name, alt, w=480):
+    os.makedirs(os.path.join(ROOT, 'img', 'thumb'), exist_ok=True)
+    out = os.path.join(ROOT, 'img', 'thumb', name)
+    im = Image.open(os.path.join(ROOT, 'img', name)).convert('RGB')
+    im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+    im.save(out, 'WEBP', quality=78, method=6)
+    return f'<img src="/img/thumb/{name}" width="{im.width}" height="{im.height}" loading="lazy" decoding="async" alt="{alt}">'
+
+def _wrap(draw, text, font, width):
+    lines, cur = [], ''
+    for w in text.split():
+        t = (cur + ' ' + w).strip()
+        if draw.textlength(t, font=font) <= width: cur = t
+        else: lines.append(cur); cur = w
+    return lines + [cur]
+
+def make_og(p):
+    os.makedirs(os.path.join(ROOT, 'img', 'og'), exist_ok=True)
+    bg = Image.new('RGB', (1200, 630), (250, 249, 247))
+    ph = Image.open(os.path.join(ROOT, 'img', p['image'])).convert('RGB')
+    ph = ph.resize((round(ph.width * 630 / ph.height), 630), Image.LANCZOS)
+    if ph.width > 460: ph = ph.crop(((ph.width - 460) // 2, 0, (ph.width - 460) // 2 + 460, 630))
+    bg.paste(ph, (1200 - ph.width, 0))
+    d = ImageDraw.Draw(bg)
+    F = ImageFont.truetype('C:/Windows/Fonts/segoeuib.ttf', 54)
+    f2 = ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf', 28)
+    d.ellipse((60, 64, 82, 86), fill=(230, 58, 36)); d.text((96, 56), 'TokyoElite · fluxecomshop.com', font=f2, fill=(29, 29, 31))
+    y = 150
+    for line in _wrap(d, p['h1'].split('?')[0] + ('?' if '?' in p['h1'] else ''), F, 640)[:4]:
+        d.text((60, y), line, font=F, fill=(29, 29, 31)); y += 70
+    d.text((60, 540), TOPIC_NAME[p['cat']] + f" · {p['read']} phút đọc", font=f2, fill=(230, 58, 36))
+    path = f"/img/og/{p['slug']}.jpg"
+    bg.save(os.path.join(ROOT, path.lstrip('/')), quality=84)
+    return path
 
 def related(p, n=3):
     same = [q for q in POSTS if q['slug'] != p['slug'] and q['cat'] == p['cat']]
@@ -169,7 +208,7 @@ def render_post(p):
     body = re.sub(r'<table>.*?</table>', _label, body, flags=re.S)
     url = f"{SITE}/bai-viet/{p['slug']}/"
     art = {"@context": "https://schema.org", "@type": "Article", "headline": p['h1'], "description": p['desc'],
-           "image": f"{SITE}/img/{p['image']}", "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "vi",
+           "image": [f"{SITE}/img/{p['image']}", f"{SITE}/img/og/{p['slug']}.jpg"], "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "vi",
            "author": {"@type": "Organization", "name": "TokyoElite · FLUXECOM", "url": SITE + "/gioi-thieu/"},
            "publisher": {"@type": "Organization", "name": "FLUXECOM Corporation", "logo": {"@type": "ImageObject", "url": SITE + "/img/logo.webp"}},
            "mainEntityOfPage": url}
@@ -185,6 +224,7 @@ def render_post(p):
     <h1>{p['h1']}</h1>
     <p class="lead">{p['lead']}</p>
     <p class="byline">Đội ngũ TokyoElite · Cập nhật {p['date_vi']} · {p['read']} phút đọc</p>
+    <figure class="cover">{img(p['image'], p['image_alt'], lazy=False)}</figure>
     {body}
     {related(p)}
     <aside class="more">
@@ -193,7 +233,7 @@ def render_post(p):
     </aside>
   </article>
 '''
-    page(f"/bai-viet/{p['slug']}/", p['title'], p['desc'], html, [art, faq_ld, crumbs], active='/bai-viet/')
+    page(f"/bai-viet/{p['slug']}/", p['title'], p['desc'], html, [art, faq_ld, crumbs], active='/bai-viet/', og=make_og(p))
 
 # ---------- 1. Trang chủ tiếng Việt ----------
 home = f'''
@@ -329,7 +369,7 @@ about = f'''
           <dt>Email</dt><dd><a href="mailto:fluxecomvn@fluxecomshop.com">fluxecomvn@fluxecomshop.com</a></dd>
           <dt>Cửa hàng</dt><dd><a href="{SHOPEE}" target="_blank" rel="noopener">Shopee</a> · <a href="{TIKTOK}" target="_blank" rel="noopener">TikTok @tokyo.elite.hn</a></dd>
         </dl>
-        {img('logo.webp', 'Logo TokyoElite', cls='about-logo')}
+        {img('logo.webp', 'Logo TokyoElite, cửa hàng bàn chải TokyoLife chính hãng của FLUXECOM', cls='about-logo')}
       </div>
     </div>
   </section>
