@@ -131,6 +131,8 @@ def body(age, d):
 <h2 id="kho-khan">Bé {age} tuổi hay gặp khó khăn gì khi đánh răng?</h2>
 {issues}
 
+<a class="tool-promo" href="/cong-cu/thu-thach-danh-rang/" data-cta="game-promo"><span class="eyebrow">Trò chơi miễn phí</span><b>Thử thách 21 ngày đánh răng</b><span>Bảng dán sao online, đồng hồ 2 phút và giấy khen in được cho bé. Không cần đăng nhập.</span><span class="go">Chơi cùng bé →</span></a>
+
 <h2 id="nha-si">Khi nào cần đưa bé {age} tuổi đi nha sĩ?</h2>
 <p>Ngoài lịch khám định kỳ, hãy đưa bé đi khám sớm nếu bạn thấy:</p>
 <ul>{li(d['signs'])}</ul>

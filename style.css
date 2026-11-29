@@ -249,3 +249,41 @@ button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
   .m-del{grid-column:2;justify-self:end}
   .shop-list .btn{margin-left:0;width:100%}
 }
+
+/* ---- Stage 14: game ---- */
+.game .kid{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);max-width:280px}
+.game .kid input{font:inherit;font-size:16px;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px}
+.timer{background:var(--soft);border-radius:16px;padding:16px;margin:16px 0;display:grid;gap:10px}
+.timer-top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.timer-top b{font-size:34px;font-variant-numeric:tabular-nums}
+.timer-track{height:10px;background:#fff;border-radius:99px;overflow:hidden}
+#timer-bar{height:100%;width:0;background:var(--accent);transition:width 1s linear}
+.stats{display:flex;gap:24px;margin:8px 0 14px}
+.stats b{display:block;font-size:28px;color:var(--accent)}
+.stats span{font-size:13px;color:var(--muted)}
+.grid21{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1px solid var(--line);border-radius:12px;padding:6px 4px;display:grid;gap:4px;justify-items:center;background:#fff}
+.day.today{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.day.done{background:#fff7d6}
+.dn{font-size:11px;color:var(--muted);text-align:center;line-height:1.2}
+.dn small{display:block}
+.day button{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:18px;cursor:pointer}
+.day button[aria-pressed="true"]{background:#ffe9a8;border-color:#e0b400}
+.day button:disabled{opacity:.35;cursor:not-allowed}
+.badges{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.badges li{border:1px dashed var(--line);border-radius:14px;padding:12px;text-align:center;display:grid;gap:2px;color:var(--muted)}
+.badges li.ok{border-style:solid;border-color:#e0b400;background:#fff7d6;color:var(--ink)}
+.badges span{font-size:28px}
+.badges small{font-size:12px}
+.cert-box{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.game-foot{display:flex;gap:18px;justify-content:flex-end;border-top:1px solid var(--line);padding-top:10px}
+.link-btn{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
+.cert{display:none}
+@media (max-width:560px){ .grid21{grid-template-columns:repeat(4,1fr)} .badges{grid-template-columns:1fr} }
+@media print{
+  body *{visibility:hidden}
+  .cert,.cert *{visibility:visible}
+  .cert{display:block;position:fixed;inset:0;padding:40px}
+  .cert-in{border:6px double #c8321d;border-radius:24px;padding:60px 40px;text-align:center;height:100%}
+  .cert h2{font-size:48px;margin:20px 0}
+}

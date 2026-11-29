@@ -101,6 +101,8 @@ body = f'''
       <li>Dán ngày bắt đầu dùng lên cán bằng băng dính giấy nếu không muốn dùng lịch điện thoại.</li>
     </ul>
 
+    <p>Nhà có bé 2–6 tuổi? Thử thêm <a href="/cong-cu/thu-thach-danh-rang/">thử thách 21 ngày đánh răng</a>: bảng dán sao online kèm đồng hồ 2 phút.</p>
+
     <h2>Hỏi đáp về công cụ</h2>
     <div class="faq">{faq_html}</div>
 
