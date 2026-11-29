@@ -199,6 +199,10 @@ def render_post(p):
     body = re.sub(r'\{IMG:([^|]+)\|([^}]+)\}', lambda m: img(m.group(1), m.group(2)), body)
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p['faq'])
     body = body.replace('{FAQ}', f'<div class="faq">{faq}</div>')
+    if p.get('top_cta'):
+        txt, link = p['top_cta']
+        tc = f'<p class="top-cta">{txt} <a href="{link}" target="_blank" rel="noopener" data-cta="top">Xem trên TikTok Shop →</a></p>'
+        body = re.sub(r'(<div class="answer">.*?</div>)', lambda m: m.group(1) + tc, body, count=1, flags=re.S)
     def _label(tm):
         t = tm.group(0)
         heads = re.findall(r'<th>(.*?)</th>', t)

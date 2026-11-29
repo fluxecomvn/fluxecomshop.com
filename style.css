@@ -287,3 +287,6 @@ button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
   .cert-in{border:6px double #c8321d;border-radius:24px;padding:60px 40px;text-align:center;height:100%}
   .cert h2{font-size:48px;margin:20px 0}
 }
+
+.top-cta{font-size:15px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:-8px 0 20px}
+.top-cta a{font-weight:700;white-space:nowrap;display:inline-block;padding:6px 0}

@@ -5,6 +5,7 @@ SHOP5 = 'https://shop.tiktok.com/vn/pdp/1733055366332385153'
 POSTS = [
 {
 'slug': 'ban-chai-10000-soi-co-tot-khong',
+'top_cta': ('Đang bị ê buốt khi đánh răng và muốn thử lông 10.000 sợi ngay? Pack 3 cây đang bán 41.000₫ trên TikTok Shop (giá ngày 29/11/2026), chọn phân loại "Pack 3 bàn chải".', SHOP3),
 'cat': 'hieu-san-pham',
 'title': 'Bàn chải 10.000 sợi có tốt không? 6 điều cần biết (2026)',
 'h1': 'Bàn chải 10.000 sợi có tốt không? 6 điều cần biết trước khi mua',
@@ -148,6 +149,7 @@ POSTS = [
 },
 {
 'slug': 'ban-chai-thay-dau-co-tiet-kiem-khong',
+'top_cta': ('Muốn xem bộ 1 cán + 5 đầu thay trông thế nào trước khi đọc tiếp? Đang bán 21.000₫ một bộ trên TikTok Shop (giá ngày 29/11/2026).', SHOP5),
 'cat': 'hieu-san-pham',
 'title': 'Bàn chải thay đầu có tiết kiệm không? Tính tiền 1 năm (2026)',
 'h1': 'Bàn chải thay đầu có tiết kiệm không? Tính tiền và rác nhựa trong 1 năm',
@@ -305,6 +307,7 @@ POSTS = [
 },
 {
 'slug': 'ban-chai-long-cung-hay-mem',
+'top_cta': ('Đã biết mình cần lông siêu mềm? Pack 3 bàn chải 10.000 sợi đang bán 41.000₫ trên TikTok Shop (giá ngày 29/11/2026), chọn phân loại "Pack 3 bàn chải".', SHOP3),
 'cat': 'chon-ban-chai',
 'title': 'Bàn chải lông cứng hay mềm tốt hơn? Cách chọn đúng (2026)',
 'h1': 'Bàn chải lông cứng hay lông mềm tốt hơn? Cách chọn đúng cho răng của bạn',

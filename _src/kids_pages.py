@@ -160,5 +160,6 @@ for age, d in AGES.items():
         'lead': f'Mỗi tuổi răng bé một khác. Bài này chỉ nói về bé {age} tuổi: răng đang ở giai đoạn nào, nên chọn bàn chải ra sao, ai là người chải, những khó khăn hay gặp và dấu hiệu cần đi nha sĩ.',
         'date': '2026-11-30', 'date_vi': '30/11/2026', 'read': 5,
         'image': 'kids.webp', 'image_alt': f'Bàn chải TokyoLife lông mềm cho bé {age} tuổi',
+        'top_cta': (f'Đang tìm bàn chải đầu nhỏ, lông mềm cho bé {age} tuổi? Bàn chải TokyoLife cho bé 2–6 tuổi đang bán 15.000₫ trên TikTok Shop (giá ngày 30/11/2026).', KIDS_URL),
         'faq': d['faq'], 'body': body(age, d),
     })
