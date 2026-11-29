@@ -7,6 +7,10 @@ TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></
        f"gtag('config','{GA}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});</script>\n")
 
 def inject_all():
+    from speed import process_pages
+    return process_pages()
+
+def _old_inject_all():
     n = 0
     for f in glob.glob(os.path.join(W, '**', '*.html'), recursive=True):
         if os.sep + '_src' + os.sep in f: continue
