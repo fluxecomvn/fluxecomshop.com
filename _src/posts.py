@@ -177,6 +177,7 @@ POSTS = [
   <b>Trong bài này</b>
   <ol>
     <li><a href="#la-gi">Bàn chải thay đầu là gì?</a></li>
+    <li><a href="#ban-chai-dien">Khác đầu thay bàn chải điện thế nào?</a></li>
     <li><a href="#chi-phi">Một năm tốn bao nhiêu tiền?</a></li>
     <li><a href="#rac-nhua">Giảm được bao nhiêu rác nhựa?</a></li>
     <li><a href="#ve-sinh">Có vệ sinh không?</a></li>
@@ -194,6 +195,18 @@ POSTS = [
   <figcaption>Bộ TokyoLife 1 cán + 5 đầu thay, chụp thật. Các đầu thay xếp sẵn trong vỉ.</figcaption>
 </figure>
 <p>Nếu bạn chưa rõ loại lông 10.000 sợi khác gì lông thường, xem bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a> trước, rồi quay lại bài này.</p>
+
+<h2 id="ban-chai-dien">Bàn chải thay đầu khác đầu thay bàn chải điện thế nào?</h2>
+<p>Gõ "bàn chải thay đầu" trên Google, bạn sẽ thấy rất nhiều <b>đầu thay cho bàn chải điện</b>. Đó là loại khác: thân máy có động cơ rung hoặc xoay, đầu chải bán theo hộp 2–4 đầu, giá mỗi đầu thường cao hơn nhiều so với cả một bàn chải tay. Bộ TokyoLife là <b>bàn chải tay</b>: cán nhựa không có pin, đầu thay lông 10.000 sợi, không cần sạc. Thời gian thay đầu thì giống nhau, khoảng 3 tháng một lần hoặc sớm hơn khi lông loe.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Tiêu chí</th><th>Bàn chải tay thay đầu (TokyoLife)</th><th>Bàn chải điện thay đầu</th></tr></thead>
+  <tbody>
+    <tr><td>Cần sạc, pin</td><td>Không</td><td>Có</td></tr>
+    <tr><td>Lực làm sạch</td><td>Do tay bạn, lông mềm tự hạn chế chải mạnh</td><td>Do động cơ rung hoặc xoay</td></tr>
+    <tr><td>Chi phí đầu thay</td><td>Thấp (bộ 5 đầu kèm cán)</td><td>Thường cao hơn nhiều mỗi đầu</td></tr>
+    <tr><td>Hợp với</td><td>Người muốn đơn giản, tiết kiệm, mang theo dễ</td><td>Người thích chải tự động, chấp nhận chi phí cao hơn</td></tr>
+  </tbody>
+</table></div>
 
 <h2 id="chi-phi">Một năm dùng bàn chải thay đầu tốn bao nhiêu tiền?</h2>
 <p>Cách tính: theo khuyến nghị thay bàn chải <b>3 tháng một lần</b>, mỗi người cần <b>4 bàn chải (hoặc 4 đầu) mỗi năm</b>. Giá lấy trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Hết khuyến mãi, chi phí sẽ cao hơn, nên hãy xem giá thực tế trên sàn trước khi mua.</p>
@@ -325,6 +338,7 @@ POSTS = [
     <li><a href="#qua-mem">Lông quá mềm có chải sạch không?</a></li>
     <li><a href="#chai-qua-manh">Làm sao biết bạn chải quá mạnh?</a></li>
     <li><a href="#chon-theo-tinh-trang">Chọn độ cứng theo tình trạng răng</a></li>
+    <li><a href="#ngoai-do-cung">Ngoài độ cứng, cần xem gì nữa?</a></li>
     <li><a href="#tu-thu">Cách tự thử độ mềm khi mua</a></li>
     <li><a href="#hoi-dap">Hỏi đáp nhanh</a></li>
   </ol>
@@ -404,6 +418,14 @@ POSTS = [
   </tbody>
 </table>
 </div>
+
+<h2 id="ngoai-do-cung">Ngoài độ cứng của lông, chọn bàn chải cần xem gì nữa?</h2>
+<ul>
+  <li><b>Kích thước đầu chải:</b> với người lớn, nhiều hướng dẫn khuyên đầu chải khoảng 2 cm trở xuống, đủ nhỏ để vào tới răng hàm trong cùng. Trẻ em dùng đầu nhỏ hơn nữa, xem <a href="/bai-viet/ban-chai-cho-be-3-tuoi/">bàn chải cho bé 3 tuổi</a>.</li>
+  <li><b>Đầu lông bo tròn, đầu chải không có góc nhọn:</b> để không cào vào nướu khi chải sát viền lợi.</li>
+  <li><b>Cán vừa tay:</b> cầm chắc, không trơn khi ướt. Cán quá ngắn hoặc quá dài đều khó điều khiển lực.</li>
+  <li><b>Người đang niềng răng:</b> làm theo hướng dẫn của bác sĩ chỉnh nha. Thường cần thêm bàn chải kẽ hoặc bàn chải chuyên dụng, có lông viền ngoài dài hơn lông giữa.</li>
+</ul>
 
 <h2 id="tu-thu">Làm sao tự thử độ mềm khi mua bàn chải?</h2>
 <p>Bao bì ghi "soft" chưa chắc đã mềm như nhau giữa các hãng. Ba cách thử nhanh, mất chưa đến 10 giây:</p>
