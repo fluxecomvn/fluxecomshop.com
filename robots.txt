@@ -1,0 +1,25 @@
+# fluxecomshop.com – mở cho công cụ tìm kiếm và bot AI đọc và trích dẫn nội dung
+User-agent: *
+Allow: /
+Disallow: /_src/
+
+# Bot AI (cho phép đọc để trích dẫn nguồn khi trả lời người dùng)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.fluxecomshop.com/sitemap.xml
