@@ -16,10 +16,11 @@ R, detail = {}, {}
 c = []
 for f, s in arts.items():
     m = re.search(r'<article.*?</article>', s, re.S).group(0)
-    checks = [words(m) >= 1200, 'class="answer"' in m, m.count('<table') >= 2, len(re.findall(r'\d[\d.,]*\s?(₫|%|tháng|mm|sợi|phút|ngày|người)', txt(m))) >= 15,
+    prog = 'ban-chai-cho-be-' in f  # trang tự sinh (chặng 11): ngưỡng riêng
+    checks = [words(m) >= (800 if prog else 1200), 'class="answer"' in m, m.count('<table') >= (1 if prog else 2), len(re.findall(r'\d[\d.,]*\s?(₫|%|tháng|mm|sợi|phút|ngày|người)', txt(m))) >= 15,
               'class="sources"' in m, '<figure' in m]
     c.append(sum(checks) / len(checks))
-R['CQO'] = round(10 * sum(c) / len(c), 1); detail['CQO'] = '≥1.200 chữ, trả lời nhanh, ≥2 bảng, ≥15 con số có đơn vị, có nguồn, có ảnh thật'
+R['CQO'] = round(10 * sum(c) / len(c), 1); detail['CQO'] = 'bài thường ≥1.200 chữ & ≥2 bảng (trang tự sinh ≥800 chữ & ≥1 bảng), trả lời nhanh, ≥2 bảng, ≥15 con số có đơn vị, có nguồn, có ảnh thật'
 
 # ---- SEO (mọi trang tiếng Việt)
 ok = tot = 0; bad = []

@@ -438,3 +438,7 @@ POSTS = [
 ''',
 },
 ]
+
+# Chặng 11: trang tự sinh theo tuổi bé
+from kids_pages import KIDS
+POSTS += KIDS
