@@ -145,4 +145,147 @@ POSTS = [
 </div>
 ''',
 },
+{
+'slug': 'ban-chai-thay-dau-co-tiet-kiem-khong',
+'cat': 'hieu-san-pham',
+'title': 'Bàn chải thay đầu có tiết kiệm không? Tính tiền 1 năm (2026)',
+'h1': 'Bàn chải thay đầu có tiết kiệm không? Tính tiền và rác nhựa trong 1 năm',
+'desc': 'Bàn chải thay đầu có rẻ hơn mua bàn chải mới không? Bảng tính chi phí 1 năm cho 1 người và cả nhà 4 người, lượng nhựa giảm được, cách giữ khe nối sạch.',
+'lead': 'Bàn chải "1 cán + nhiều đầu thay" hay được quảng cáo là tiết kiệm và xanh hơn. Bài này tính thử bằng tiền thật trong 12 tháng, so với bàn chải thường và bàn chải 10.000 sợi nguyên cây, để bạn thấy nó rẻ hơn bao nhiêu và có đáng đổi không.',
+'date': '2026-11-29',
+'date_vi': '29/11/2026',
+'read': 6,
+'image': 'set5_pink.webp',
+'faq': [
+  ('Cả nhà có dùng chung một cán bàn chải được không?',
+   'Không nên. Mỗi người nên có cán riêng. Khe nối giữa cán và đầu là nơi đọng nước, dùng chung dễ lây vi khuẩn. Bộ TokyoLife có nhiều màu, mỗi người chọn một màu cho dễ phân biệt.'),
+  ('Đầu thay bàn chải bao lâu thì phải thay?',
+   'Giống bàn chải thường: 2–3 tháng một lần, sớm hơn khi lông đã loe, sau khi bị ốm hoặc khi đầu chải rơi xuống sàn nhà vệ sinh.'),
+  ('Cán bàn chải dùng được bao lâu?',
+   'Cán không tiếp xúc trực tiếp với răng nên dùng được lâu, thường qua nhiều lần thay đầu. Thay cán khi khớp nối bị lỏng, nứt, hoặc có vết bẩn không rửa sạch được.'),
+  ('Đầu thay của hãng này có lắp được vào cán hãng khác không?',
+   'Thường là không. Mỗi hãng có khớp nối riêng. Bạn nên mua đầu thay cùng hãng, cùng dòng với cán đang dùng để lắp khít và không bị lung lay khi chải.'),
+],
+'body': f'''
+<div class="answer">
+  <p><b>Trả lời nhanh:</b> Có. Bộ TokyoLife 1 cán + 5 đầu giá 109.000₫, dùng được khoảng 15 tháng nếu thay đầu 3 tháng một lần. Tính ra khoảng 87.000₫/năm, rẻ hơn khoảng 40% so với mua bàn chải 10.000 sợi nguyên cây, và bớt được 3–4 cán nhựa phải vứt đi mỗi năm.</p>
+</div>
+
+<nav class="toc" aria-label="Mục lục">
+  <b>Trong bài này</b>
+  <ol>
+    <li><a href="#la-gi">Bàn chải thay đầu là gì?</a></li>
+    <li><a href="#chi-phi">Một năm tốn bao nhiêu tiền?</a></li>
+    <li><a href="#rac-nhua">Giảm được bao nhiêu rác nhựa?</a></li>
+    <li><a href="#ve-sinh">Có vệ sinh không?</a></li>
+    <li><a href="#cach-thay">Thay đầu thế nào, bao lâu một lần?</a></li>
+    <li><a href="#ai-nen-chon">Ai nên chọn bàn chải thay đầu?</a></li>
+    <li><a href="#hoi-dap">Hỏi đáp nhanh</a></li>
+  </ol>
+</nav>
+
+<h2 id="la-gi">Bàn chải thay đầu là gì?</h2>
+<p>Bàn chải thay đầu tách làm hai phần: <b>cán</b> (phần cầm) và <b>đầu chải</b> (phần có lông). Khi lông cũ, bạn tháo đầu ra và lắp đầu mới vào, còn cán thì giữ lại dùng tiếp. Bàn chải thường thì liền một khối, hết hạn là bỏ cả cây.</p>
+<p>Bộ TokyoLife "1 cán + 5 đầu" đi kèm 5 đầu chải lông 10.000 sợi, cùng loại lông mảnh 0,1 mm như bàn chải nguyên cây. Có 3 màu hồng, xanh dương, trắng.</p>
+<figure>
+  {{IMG:set5_pink.webp|Bộ bàn chải TokyoLife thay đầu gồm 1 cán và 5 đầu chải màu hồng}}
+  <figcaption>Bộ TokyoLife 1 cán + 5 đầu thay, chụp thật. Các đầu thay xếp sẵn trong vỉ.</figcaption>
+</figure>
+<p>Nếu bạn chưa rõ loại lông 10.000 sợi khác gì lông thường, xem bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a> trước, rồi quay lại bài này.</p>
+
+<h2 id="chi-phi">Một năm dùng bàn chải thay đầu tốn bao nhiêu tiền?</h2>
+<p>Cách tính: theo khuyến nghị thay bàn chải <b>3 tháng một lần</b>, mỗi người cần <b>4 bàn chải (hoặc 4 đầu) mỗi năm</b>. Giá lấy theo giá niêm yết ngày 29/11/2026, chưa trừ khuyến mãi của sàn.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Lựa chọn</th><th>Giá mua</th><th>Cách tính 1 năm</th><th>1 người/năm</th><th>Nhà 4 người/năm</th></tr></thead>
+  <tbody>
+    <tr><td>Bàn chải 10.000 sợi, vỉ 3 cây</td><td>109.000₫/vỉ</td><td>4 cây = 4/3 vỉ</td><td>≈ 145.000₫</td><td>≈ 581.000₫</td></tr>
+    <tr><td>Bàn chải 10.000 sợi, 1 cán + 5 đầu</td><td>109.000₫/bộ</td><td>1 bộ dùng 15 tháng → 12/15 bộ</td><td><b>≈ 87.000₫</b></td><td><b>≈ 349.000₫</b></td></tr>
+    <tr><td>Bàn chải phổ thông</td><td>≈ 20.000₫/cây (ước tính)</td><td>4 cây</td><td>≈ 80.000₫</td><td>≈ 320.000₫</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Ba điều rút ra từ bảng:</p>
+<ul>
+  <li>So với mua bàn chải 10.000 sợi nguyên cây, bộ thay đầu <b>rẻ hơn khoảng 58.000₫/người/năm</b>. Nhà 4 người tiết kiệm khoảng <b>232.000₫/năm</b>.</li>
+  <li>So với bàn chải phổ thông, bộ thay đầu <b>chỉ đắt hơn khoảng 7.000₫/người/năm</b>, tức chưa tới 600₫ mỗi tháng, mà được dùng lông 10.000 sợi.</li>
+  <li>Một bộ dùng được 15 tháng, nên sang năm thứ hai bạn còn dư 1 đầu, chi phí trung bình còn giảm nữa.</li>
+</ul>
+
+<div class="inline-cta">
+  {{IMG:set5_white.webp|Bộ bàn chải TokyoLife 1 cán và 5 đầu thay màu trắng}}
+  <div>
+    <p><b>Dùng thử bộ thay đầu?</b> 1 cán + 5 đầu lông 10.000 sợi, 3 màu cho cả nhà. 109.000₫, dùng khoảng 15 tháng.</p>
+    <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="mid">Xem bộ 1 cán + 5 đầu trên TikTok Shop</a>
+  </div>
+</div>
+
+<h2 id="rac-nhua">Bàn chải thay đầu giảm được bao nhiêu rác nhựa?</h2>
+<p>Phần nặng nhất của bàn chải là cái cán. Dùng bàn chải thường thì cứ 3 tháng bạn bỏ đi một cán. Dùng bàn chải thay đầu thì chỉ bỏ phần đầu nhỏ, còn cán giữ lại.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Trong 15 tháng, 1 người</th><th>Bàn chải liền khối</th><th>Bàn chải thay đầu</th></tr></thead>
+  <tbody>
+    <tr><td>Số cán nhựa bỏ đi</td><td>5 cán</td><td>1 cán (khi hết bộ, nếu muốn đổi)</td></tr>
+    <tr><td>Số đầu chải bỏ đi</td><td>(liền với cán)</td><td>5 đầu nhỏ</td></tr>
+    <tr><td>Số cán nhựa bớt được</td><td>–</td><td><b>4 cán</b></td></tr>
+    <tr><td>Nhà 4 người</td><td>20 cán</td><td>4 cán, <b>bớt 16 cán</b></td></tr>
+  </tbody>
+</table>
+</div>
+<p>Chúng tôi chưa cân chính xác khối lượng từng phần nên chưa ghi số gram ở đây. Bạn chỉ cần nhớ: cán chiếm phần lớn lượng nhựa của một cây bàn chải, nên <b>giữ lại cán là cắt được phần rác lớn nhất</b>. Chúng tôi sẽ cân thực tế và cập nhật số gram vào bài.</p>
+
+<h2 id="ve-sinh">Bàn chải thay đầu có vệ sinh không?</h2>
+<p>Có, nếu bạn để ý <b>khe nối giữa cán và đầu</b>. Đây là điểm khác duy nhất so với bàn chải liền khối: nước và kem đánh răng có thể đọng lại trong khe. Cách giữ sạch:</p>
+<ol class="steps">
+  <li><b>Sau mỗi lần chải:</b> xả nước mạnh vào chỗ nối, vẩy khô, dựng đứng bàn chải.</li>
+  <li><b>Mỗi tuần một lần:</b> tháo đầu ra, rửa khe nối và chân đầu chải dưới vòi nước, để khô rồi mới lắp lại.</li>
+  <li><b>Không đậy nắp kín khi còn ướt:</b> khe nối ẩm và kín gió là môi trường vi khuẩn thích.</li>
+  <li><b>Mỗi người một cán:</b> không dùng chung cán, dù đã thay đầu riêng.</li>
+</ol>
+
+<h2 id="cach-thay">Thay đầu bàn chải thế nào, bao lâu một lần?</h2>
+<p>Làm theo hình hướng dẫn trên bao bì. Thông thường chỉ cần <b>rút thẳng đầu cũ ra</b> và <b>ấn đầu mới vào cho đến khi khít</b>, không cần dụng cụ. Lắp xong, thử lắc nhẹ: đầu chải không được lung lay.</p>
+<p>Thay đầu sau <b>2–3 tháng</b>. Thay sớm hơn khi:</p>
+<ul>
+  <li>Lông đã loe ra ngoài mép đầu chải.</li>
+  <li>Bạn vừa khỏi ốm (cảm, cúm, viêm họng).</li>
+  <li>Đầu chải rơi xuống sàn nhà vệ sinh.</li>
+</ul>
+<p>Mẹo nhỏ: dán ngày lắp đầu mới lên gương phòng tắm, hoặc đặt lịch nhắc 3 tháng trên điện thoại. Đa số người quên thay vì không biết lúc nào phải thay.</p>
+
+<h2 id="ai-nen-chon">Ai nên chọn bàn chải thay đầu?</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Nên chọn</th><th>Có thể chưa cần</th></tr></thead>
+  <tbody>
+    <tr><td>Gia đình đông người, muốn cắt chi phí bàn chải cả năm</td><td>Người hay đi công tác, cần bàn chải gọn nhẹ dùng một lần</td></tr>
+    <tr><td>Người đã quen và thích loại lông 10.000 sợi</td><td>Người chưa thử lông 10.000 sợi (nên thử vỉ 3 cây trước)</td></tr>
+    <tr><td>Người muốn bớt rác nhựa trong nhà</td><td>Người ngại vệ sinh khe nối hằng tuần</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="hoi-dap">Hỏi đáp nhanh</h2>
+{{FAQ}}
+
+<h2>Kết luận: bàn chải thay đầu có đáng mua không?</h2>
+<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Bộ 1 cán + 5 đầu cho chi phí gần bằng bàn chải phổ thông (khoảng 87.000₫ so với 80.000₫ mỗi người mỗi năm), rẻ hơn khoảng 40% so với mua nguyên cây, và mỗi người bớt được 4 cán nhựa trong 15 tháng. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
+<p>Chưa từng dùng lông 10.000 sợi thì bắt đầu với <a href="{SHOP3}" target="_blank" rel="noopener">vỉ 3 cây</a> để thử cảm giác trước. Xem thêm các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>, hoặc <a href="/lien-he/">hỏi trực tiếp TokyoElite</a> nếu cần tư vấn chọn màu cho cả nhà.</p>
+
+<div class="cta-box">
+  <p><b>Bộ TokyoLife 1 cán + 5 đầu</b> · lông 10.000 sợi · khoảng 87.000₫/năm</p>
+  <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="end">Mua bộ thay đầu trên TikTok Shop</a>
+</div>
+
+<div class="sources">
+  <b>Nguồn tham khảo</b>
+  <ul>
+    <li><a href="https://hellobacsi.com/suc-khoe-rang-mieng/cham-soc-rang-mieng/ban-nen-thay-ban-chai-danh-rang-it-nhat-3-thang-1-lan/" rel="nofollow noopener" target="_blank">Hello Bác Sĩ – Bạn nên thay bàn chải ít nhất 3 tháng một lần</a></li>
+    <li><a href="https://www.bachhoaxanh.com/kinh-nghiem-hay/ban-chai-danh-rang-dung-bao-lau-nen-thay--1045624" rel="nofollow noopener" target="_blank">Bách Hoá Xanh – Bàn chải đánh răng dùng bao lâu nên thay</a></li>
+  </ul>
+  <p class="muted">Chi phí tính theo giá niêm yết ngày 29/11/2026, chưa gồm khuyến mãi và phí vận chuyển. Giá bàn chải phổ thông là ước tính.</p>
+</div>
+''',
+},
 ]

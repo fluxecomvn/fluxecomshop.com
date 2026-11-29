@@ -144,6 +144,15 @@ def post_cards(cat=None):
         return '<p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p>'
     return ''.join(f'''<a class="post-card" href="/bai-viet/{p['slug']}/">{img(p['image'], p['h1'])}<div><span class="meta">{TOPIC_NAME[p['cat']]} · {p['read']} phút đọc</span><h3>{p['h1']}</h3><p>{p['desc']}</p></div></a>''' for p in items)
 
+def related(p, n=3):
+    same = [q for q in POSTS if q['slug'] != p['slug'] and q['cat'] == p['cat']]
+    other = [q for q in POSTS if q['slug'] != p['slug'] and q['cat'] != p['cat']]
+    items = (same + other)[:n]
+    if not items:
+        return ''
+    links = ''.join(f'<li><a href="/bai-viet/{q["slug"]}/">{q["h1"]}</a></li>' for q in items)
+    return f'<section class="related"><h2>Bài liên quan</h2><ul>{links}</ul></section>'
+
 def render_post(p):
     import re
     body = p['body']
@@ -177,6 +186,7 @@ def render_post(p):
     <p class="lead">{p['lead']}</p>
     <p class="byline">Đội ngũ TokyoElite · Cập nhật {p['date_vi']} · {p['read']} phút đọc</p>
     {body}
+    {related(p)}
     <aside class="more">
       <b>Xem thêm</b>
       <a href="/bai-viet/">Tất cả bài viết</a><a href="/vi/#san-pham">Sản phẩm TokyoLife</a><a href="/lien-he/">Hỏi trực tiếp TokyoElite</a>
