@@ -32,6 +32,10 @@ try:
     mx = subprocess.run(['nslookup', '-type=MX', 'fluxecomshop.com', '8.8.8.8'], capture_output=True, text=True, timeout=20).stdout
     if 'smtp.google.com' not in mx: alert('DNS: bản ghi MX không còn là smtp.google.com → email công ty có thể bị chặn/chuyển hướng')
     else: log('MX')
+    for host, must, name in [('fluxecomshop.com', 'v=spf1', 'SPF'), ('google._domainkey.fluxecomshop.com', 'v=DKIM1', 'DKIM'), ('_dmarc.fluxecomshop.com', 'v=DMARC1', 'DMARC')]:
+        t = subprocess.run(['nslookup', '-type=TXT', host, '8.8.8.8'], capture_output=True, text=True, timeout=20).stdout
+        if must not in t: alert(f'Email: mất bản ghi {name} ({host}) → email công ty dễ bị giả mạo / vào thư rác')
+        else: log(name)
 except Exception as e:
     alert(f'DNS: không kiểm được ({e})')
 
