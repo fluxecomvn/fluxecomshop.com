@@ -20,7 +20,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "FLUXE
                    "addressLocality": "TP. Hồ Chí Minh", "addressCountry": "VN"},
        "sameAs": [TIKTOK, SHOPEE]}
 
-NAV = [('/vi/', 'Trang chủ'), ('/vi/#san-pham', 'Sản phẩm'), ('/bai-viet/', 'Bài viết'),
+NAV = [('/vi/', 'Trang chủ'), ('/vi/#san-pham', 'Sản phẩm'), ('/bai-viet/', 'Bài viết'), ('/cong-cu/lich-thay-ban-chai/', 'Công cụ'),
        ('/gioi-thieu/', 'Giới thiệu'), ('/lien-he/', 'Liên hệ')]
 
 def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
@@ -230,7 +230,7 @@ def render_post(p):
     {related(p)}
     <aside class="more">
       <b>Xem thêm</b>
-      <a href="/bai-viet/">Tất cả bài viết</a><a href="/vi/#san-pham">Sản phẩm TokyoLife</a><a href="/lien-he/">Hỏi trực tiếp TokyoElite</a>
+      <a href="/bai-viet/">Tất cả bài viết</a><a href="/cong-cu/lich-thay-ban-chai/">Công cụ: lịch thay bàn chải cả nhà</a><a href="/vi/#san-pham">Sản phẩm TokyoLife</a><a href="/lien-he/">Hỏi trực tiếp TokyoElite</a>
     </aside>
   </article>
 '''
@@ -270,6 +270,17 @@ home = f'''
       <div class="products">
 {product_cards()}
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <a class="tool-promo" href="/cong-cu/lich-thay-ban-chai/" data-cta="tool-promo">
+        <span class="eyebrow">Công cụ miễn phí</span>
+        <b>Lịch thay bàn chải &amp; chi phí cả nhà</b>
+        <span>Nhập từng người trong nhà để biết ngày thay tiếp theo, cả năm cần mua bao nhiêu và tốn bao nhiêu tiền. Có nhắc lịch Google Calendar.</span>
+        <span class="go">Dùng thử ngay →</span>
+      </a>
     </div>
   </section>
 

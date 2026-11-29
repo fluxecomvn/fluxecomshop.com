@@ -221,3 +221,31 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 
 .policy ol,.policy ul{padding-left:22px}
 .policy li{margin-bottom:6px}
+
+/* ---- Stage 13: tool ---- */
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:8px 0 32px}
+.member{display:grid;grid-template-columns:1.1fr 1.6fr .8fr 1fr auto;gap:10px;align-items:end;border:0;border-bottom:1px solid var(--line);margin:0;padding:12px 0}
+.member label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.member input,.member select{font:inherit;font-size:16px;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px;background:#fff;width:100%}
+.m-del{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-size:16px}
+.tool-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn.ghost{border-color:var(--line);background:#fff}
+button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
+.result{border-top:2px solid var(--ink);padding-top:14px}
+.result-head{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:8px}
+.result-head b{display:block;font-size:28px;color:var(--accent)}
+.due{color:var(--accent)}
+.shop-list{list-style:none;padding:0;display:grid;gap:10px}
+.shop-list li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:var(--soft);border-radius:12px;padding:12px}
+.shop-list .btn{margin-left:auto;min-height:44px;font-size:14px;padding:8px 14px}
+.tool-promo{display:grid;gap:6px;text-decoration:none;background:var(--ink);color:#fff;border-radius:20px;padding:26px}
+.tool-promo .eyebrow{color:#ffb4a8}
+.tool-promo b{font-size:24px}
+.tool-promo span{color:#e8e6e3}
+.tool-promo .go{color:#fff;font-weight:700;margin-top:6px}
+@media (max-width:760px){
+  .member{grid-template-columns:1fr 1fr;padding:14px 0}
+  .member label:nth-child(2){grid-column:1/-1}
+  .m-del{grid-column:2;justify-self:end}
+  .shop-list .btn{margin-left:0;width:100%}
+}
