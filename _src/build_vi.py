@@ -134,6 +134,57 @@ def faq_html():
 FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage",
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 
+
+from posts import POSTS
+TOPIC_NAME = {k: t for k, t, d in TOPICS}
+
+def post_cards(cat=None):
+    items = [p for p in POSTS if cat is None or p['cat'] == cat]
+    if not items:
+        return '<p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p>'
+    return ''.join(f'''<a class="post-card" href="/bai-viet/{p['slug']}/">{img(p['image'], p['h1'])}<div><span class="meta">{TOPIC_NAME[p['cat']]} · {p['read']} phút đọc</span><h3>{p['h1']}</h3><p>{p['desc']}</p></div></a>''' for p in items)
+
+def render_post(p):
+    import re
+    body = p['body']
+    body = re.sub(r'\{IMG:([^|]+)\|([^}]+)\}', lambda m: img(m.group(1), m.group(2)), body)
+    faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p['faq'])
+    body = body.replace('{FAQ}', f'<div class="faq">{faq}</div>')
+    def _label(tm):
+        t = tm.group(0)
+        heads = re.findall(r'<th>(.*?)</th>', t)
+        def _row(rm):
+            cells = iter(heads)
+            return re.sub(r'<td>', lambda _: f'<td data-label="{re.sub("<[^>]+>", "", next(cells, ""))}">', rm.group(0))
+        return re.sub(r'<tr>(?:(?!</tr>).)*<td>.*?</tr>', _row, t, flags=re.S)
+    body = re.sub(r'<table>.*?</table>', _label, body, flags=re.S)
+    url = f"{SITE}/bai-viet/{p['slug']}/"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": p['h1'], "description": p['desc'],
+           "image": f"{SITE}/img/{p['image']}", "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "vi",
+           "author": {"@type": "Organization", "name": "TokyoElite · FLUXECOM", "url": SITE + "/gioi-thieu/"},
+           "publisher": {"@type": "Organization", "name": "FLUXECOM Corporation", "logo": {"@type": "ImageObject", "url": SITE + "/img/logo.webp"}},
+           "mainEntityOfPage": url}
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": SITE + "/vi/"},
+        {"@type": "ListItem", "position": 2, "name": "Bài viết", "item": SITE + "/bai-viet/"},
+        {"@type": "ListItem", "position": 3, "name": p['h1'], "item": url}]}
+    html = f'''
+  <article class="wrap article">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a> › <a href="/bai-viet/">Bài viết</a> › <a href="/bai-viet/#{p['cat']}">{TOPIC_NAME[p['cat']]}</a></nav>
+    <h1>{p['h1']}</h1>
+    <p class="lead">{p['lead']}</p>
+    <p class="byline">Đội ngũ TokyoElite · Cập nhật {p['date_vi']} · {p['read']} phút đọc</p>
+    {body}
+    <aside class="more">
+      <b>Xem thêm</b>
+      <a href="/bai-viet/">Tất cả bài viết</a><a href="/vi/#san-pham">Sản phẩm TokyoLife</a><a href="/lien-he/">Hỏi trực tiếp TokyoElite</a>
+    </aside>
+  </article>
+'''
+    page(f"/bai-viet/{p['slug']}/", p['title'], p['desc'], html, [art, faq_ld, crumbs], active='/bai-viet/')
+
 # ---------- 1. Trang chủ tiếng Việt ----------
 home = f'''
   <div class="wrap hero">
@@ -218,7 +269,7 @@ page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite 
 cats = ''.join(f'''<section class="cat" id="{k}">
       <h2>{t}</h2>
       <p class="sub">{d}</p>
-      <div class="post-list" data-cat="{k}"><p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p></div>
+      <div class="post-list" data-cat="{k}">{post_cards(k)}</div>
     </section>''' for k, t, d in TOPICS)
 blog = f'''
   <div class="wrap page-head">
@@ -312,3 +363,8 @@ contact = f'''
 page('/lien-he/', 'Liên hệ TokyoElite – hotline 0935 954 094 | FLUXECOM',
      'Liên hệ TokyoElite qua hotline 0935 954 094, email fluxecomvn@fluxecomshop.com hoặc nhắn shop trên TikTok Shop và Shopee.',
      contact, [ORG], active='/lien-he/')
+
+
+# ---------- 5. Bài viết chi tiết ----------
+for _p in POSTS:
+    render_post(_p)
