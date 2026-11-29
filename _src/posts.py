@@ -288,4 +288,150 @@ POSTS = [
 </div>
 ''',
 },
+{
+'slug': 'ban-chai-long-cung-hay-mem',
+'cat': 'chon-ban-chai',
+'title': 'Bàn chải lông cứng hay mềm tốt hơn? Cách chọn đúng (2026)',
+'h1': 'Bàn chải lông cứng hay lông mềm tốt hơn? Cách chọn đúng cho răng của bạn',
+'desc': 'Nên dùng bàn chải lông cứng hay lông mềm? So sánh 4 độ cứng, ai hợp loại nào, 5 dấu hiệu bạn đang chải quá mạnh và cách tự thử độ mềm khi mua.',
+'lead': 'Nhiều người vẫn nghĩ lông cứng mới chà sạch, lông mềm chỉ dành cho người răng yếu. Bài này giải thích vì sao nha sĩ lại khuyên ngược lại, khi nào lông mềm thật sự không đủ, và cách tự kiểm tra độ cứng của bàn chải ngay tại chỗ mua.',
+'date': '2026-11-29',
+'date_vi': '29/11/2026',
+'read': 6,
+'image': 'detail_single.webp',
+'faq': [
+  ('Lông cứng có giúp răng trắng hơn, bớt ố vàng không?',
+   'Không. Vết ố bám lâu ngày và cao răng không chà sạch được bằng lông cứng, mà còn dễ làm mòn men răng, khiến răng trông vàng hơn. Muốn sạch ố, bạn nên đi lấy cao răng và đánh bóng tại nha khoa.'),
+  ('Lông mềm có làm sạch được mảng bám không?',
+   'Có. Mảng bám mới hình thành khá mềm, lông mềm loại bỏ được nếu bạn chải đủ 2 phút, đặt nghiêng 45° về phía nướu và chải vòng tròn nhỏ.'),
+  ('Trẻ em nên dùng lông mềm hay lông cứng?',
+   'Trẻ em luôn nên dùng lông mềm, đầu nhỏ, đúng nhóm tuổi. Men răng và nướu của trẻ mỏng hơn người lớn nên dễ tổn thương hơn.'),
+  ('Đang dùng lông cứng, chuyển sang lông mềm có cần làm quen không?',
+   'Có thể mất 1–2 tuần để quen cảm giác êm hơn. Trong thời gian đó, giữ đủ 2 phút mỗi lần chải và không ấn mạnh để bù cho cảm giác "chưa đã".'),
+],
+'body': f'''
+<div class="answer">
+  <p><b>Trả lời nhanh:</b> Đa số người nên dùng lông mềm. Lông cứng cộng với tay chải mạnh dễ làm tụt nướu và mòn men răng, trong khi lông mềm vẫn sạch mảng bám nếu chải đủ 2 phút, đúng cách. Lông cứng không giúp răng trắng hơn hay sạch cao răng.</p>
+</div>
+
+<nav class="toc" aria-label="Mục lục">
+  <b>Trong bài này</b>
+  <ol>
+    <li><a href="#do-cung">Có mấy loại độ cứng lông bàn chải?</a></li>
+    <li><a href="#vi-sao-mem">Vì sao nha sĩ khuyên dùng lông mềm?</a></li>
+    <li><a href="#qua-mem">Lông quá mềm có chải sạch không?</a></li>
+    <li><a href="#chai-qua-manh">5 dấu hiệu bạn đang chải quá mạnh</a></li>
+    <li><a href="#chon-theo-tinh-trang">Chọn độ cứng theo tình trạng răng</a></li>
+    <li><a href="#tu-thu">Cách tự thử độ mềm khi mua</a></li>
+    <li><a href="#hoi-dap">Hỏi đáp nhanh</a></li>
+  </ol>
+</nav>
+
+<h2 id="do-cung">Có mấy loại độ cứng lông bàn chải?</h2>
+<p>Trên bao bì, bàn chải thường ghi một trong 4 mức. Tên gọi có thể khác nhau giữa các hãng, nhưng ý nghĩa khá giống nhau:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Mức</th><th>Ghi trên bao bì</th><th>Cảm giác</th><th>Hợp với</th></tr></thead>
+  <tbody>
+    <tr><td>Siêu mềm</td><td>Extra soft, Ultra soft, "10.000 sợi"</td><td>Như chải bằng bông</td><td>Răng ê buốt, nướu dễ chảy máu, người chải mạnh tay</td></tr>
+    <tr><td>Mềm</td><td>Soft</td><td>Êm, lông uốn khi ấn</td><td>Đa số người lớn và trẻ em</td></tr>
+    <tr><td>Trung bình</td><td>Medium</td><td>Chắc, hơi rát nếu ấn mạnh</td><td>Người răng nướu khoẻ, chải nhẹ tay</td></tr>
+    <tr><td>Cứng</td><td>Hard, Firm</td><td>Cứng, dễ cào vào nướu</td><td>Hầu như không còn được khuyên dùng hằng ngày</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Độ cứng phụ thuộc chủ yếu vào <b>độ dày của sợi</b>: sợi càng mảnh thì càng mềm. Đó là lý do bàn chải 10.000 sợi, với sợi chỉ khoảng 0,1 mm, luôn nằm ở nhóm siêu mềm.</p>
+<figure>
+  {{IMG:detail_single.webp|Đầu bàn chải TokyoLife lông siêu mềm chụp cận cảnh}}
+  <figcaption>Đầu chải TokyoLife lông siêu mềm. Sợi mảnh nên uốn theo mặt răng thay vì cào lên nướu.</figcaption>
+</figure>
+
+<h2 id="vi-sao-mem">Vì sao nha sĩ khuyên dùng lông mềm?</h2>
+<p>Hiệp hội Nha khoa Hoa Kỳ (ADA) và phần lớn nha sĩ ở Việt Nam đều khuyên dùng <b>bàn chải lông mềm</b>. Có 3 lý do:</p>
+<ol>
+  <li><b>Nướu là mô mềm, dễ trầy.</b> Lông cứng cọ đi cọ lại mỗi ngày 2 lần có thể làm nướu tụt dần, lộ chân răng.</li>
+  <li><b>Men răng mòn thì không mọc lại.</b> Chải mạnh bằng lông cứng, nhất là theo chiều ngang, mài mòn dần phần men ở cổ răng. Hậu quả là răng ê buốt khi uống nước lạnh.</li>
+  <li><b>Mảng bám không cần lực mạnh.</b> Mảng bám mới hình thành khá mềm. Thứ thật sự làm sạch là <b>thời gian chải đủ</b> và <b>đúng góc</b>, không phải lực ấn.</li>
+</ol>
+<p>Nhà thuốc Long Châu cũng nhấn mạnh: khi răng miệng đang có vấn đề, lông cứng cộng với lực chải mạnh sẽ gây tổn thương cho nướu và men răng.</p>
+
+<h2 id="qua-mem">Lông quá mềm có chải sạch không?</h2>
+<p>Đây là lo lắng có cơ sở. Một số bài tư vấn khuyên <b>không chọn lông quá mềm</b>, vì lông ít sợi mà lại mềm sẽ xẹp xuống khi chải, khó làm sạch. Điều quan trọng là phân biệt hai kiểu "mềm":</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Kiểu</th><th>Đặc điểm</th><th>Làm sạch</th></tr></thead>
+  <tbody>
+    <tr><td>Mềm vì ít sợi, sợi yếu</td><td>Lông thưa, xẹp ngay khi chạm răng</td><td>Kém, dễ bỏ sót mảng bám</td></tr>
+    <tr><td>Mềm vì sợi mảnh nhưng dày</td><td>Hàng nghìn sợi mảnh xếp sát nhau, đỡ nhau đứng thẳng</td><td>Tốt, nhiều điểm chạm cùng lúc</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Bàn chải 10.000 sợi thuộc kiểu thứ hai: từng sợi thì mềm, nhưng cả "thảm lông" đủ đàn hồi để quét mảng bám. Chi tiết hơn có trong bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a>.</p>
+
+<div class="inline-cta">
+  {{IMG:pack3.webp|Vỉ 3 bàn chải TokyoLife lông siêu mềm 10.000 sợi}}
+  <div>
+    <p><b>Muốn đổi sang lông siêu mềm?</b> Vỉ 3 cây TokyoLife 10.000 sợi, 109.000₫, khoảng 36.000₫ một cây. Đủ để thử trong 9 tháng.</p>
+    <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem vỉ 3 cây trên TikTok Shop</a>
+  </div>
+</div>
+
+<h2 id="chai-qua-manh">5 dấu hiệu bạn đang chải răng quá mạnh</h2>
+<p>Độ cứng của lông chỉ là một nửa câu chuyện. Nửa còn lại là <b>tay bạn ấn mạnh tới đâu</b>. Nếu bạn gặp từ 2 dấu hiệu trở lên, hãy đổi sang lông mềm và chải nhẹ lại:</p>
+<ol>
+  <li><b>Lông bàn chải loe ra sau 3–4 tuần</b>, trong khi lẽ ra phải dùng được 2–3 tháng.</li>
+  <li><b>Ê buốt khi uống nước lạnh</b>, nhất là ở vùng cổ răng sát nướu.</li>
+  <li><b>Nướu chảy máu</b> mỗi lần đánh răng.</li>
+  <li><b>Chân răng trông dài ra</b> so với trước, có vệt lõm nhỏ ở cổ răng.</li>
+  <li><b>Bạn chải theo chiều ngang</b>, kiểu kéo cưa qua lại, và thấy "phải chà mạnh mới sạch".</li>
+</ol>
+<p>Mẹo kiểm tra lực: cầm bàn chải bằng <b>đầu ngón tay như cầm bút</b>, không nắm cả bàn tay. Cách cầm này tự giới hạn lực ấn.</p>
+
+<h2 id="chon-theo-tinh-trang">Nên chọn độ cứng nào theo tình trạng răng?</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Tình trạng</th><th>Nên chọn</th><th>Lưu ý</th></tr></thead>
+  <tbody>
+    <tr><td>Răng ê buốt</td><td>Siêu mềm</td><td>Kết hợp kem đánh răng cho răng nhạy cảm</td></tr>
+    <tr><td>Nướu dễ chảy máu</td><td>Siêu mềm</td><td>Chảy máu quá 1–2 tuần thì đi khám nha sĩ</td></tr>
+    <tr><td>Răng nướu khoẻ</td><td>Mềm hoặc siêu mềm</td><td>Chải đủ 2 phút quan trọng hơn độ cứng</td></tr>
+    <tr><td>Đang niềng răng</td><td>Mềm, đầu nhỏ</td><td>Dùng thêm bàn chải kẽ theo hướng dẫn bác sĩ</td></tr>
+    <tr><td>Trẻ 2–6 tuổi</td><td>Mềm, đầu nhỏ</td><td>Dùng <a href="/vi/#san-pham">bàn chải riêng cho bé</a></td></tr>
+    <tr><td>Hút thuốc, uống cà phê nhiều, răng ố</td><td>Mềm</td><td>Lấy cao răng định kỳ, đừng dùng lông cứng để chà ố</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="tu-thu">Cách tự thử độ mềm khi mua bàn chải</h2>
+<p>Bao bì ghi "soft" chưa chắc đã mềm như nhau giữa các hãng. Ba cách thử nhanh, mất chưa đến 10 giây:</p>
+<ol class="steps">
+  <li><b>Ấn lên mu bàn tay.</b> Ấn nhẹ đầu chải lên mu bàn tay rồi kéo một đường. Thấy rát hoặc đỏ da thì lông quá cứng cho nướu.</li>
+  <li><b>Nhìn lông khi ấn.</b> Lông mềm sẽ uốn cong đều. Lông cứng giữ thẳng, đâm vào da.</li>
+  <li><b>Đọc thông tin sợi.</b> Bao bì có ghi đường kính sợi (ví dụ 0,1 mm) hoặc số sợi (ví dụ 10.000 sợi) thường là loại siêu mềm.</li>
+</ol>
+<p>Mua online thì không ấn thử được. Khi đó hãy xem ảnh cận lông và đọc đánh giá có ảnh của người mua trước.</p>
+
+<h2 id="hoi-dap">Hỏi đáp nhanh</h2>
+{{FAQ}}
+
+<h2>Kết luận: lông cứng hay mềm?</h2>
+<p>Chọn <b>lông mềm</b>, và <b>siêu mềm</b> nếu bạn hay ê buốt, chảy máu nướu hoặc biết mình chải mạnh tay. Lông cứng không giúp răng sạch hơn hay trắng hơn, chỉ làm tăng nguy cơ tụt nướu và mòn men. Điều quyết định độ sạch là chải đủ 2 phút, đúng góc 45°, cầm nhẹ tay và thay bàn chải sau 2–3 tháng.</p>
+<p>Đã quen lông mềm và muốn dùng lâu dài cho tiết kiệm, xem thêm bài <a href="/bai-viet/ban-chai-thay-dau-co-tiet-kiem-khong/">bàn chải thay đầu có tiết kiệm không</a>.</p>
+
+<div class="cta-box">
+  <p><b>Bàn chải TokyoLife lông siêu mềm 10.000 sợi</b> · chính hãng · có hoá đơn VAT</p>
+  <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="end">Mua vỉ 3 cây trên TikTok Shop</a>
+</div>
+
+<div class="sources">
+  <b>Nguồn tham khảo</b>
+  <ul>
+    <li><a href="https://nhathuoclongchau.com.vn/bai-viet/nen-chon-ban-chai-danh-rang-long-cung-hay-ban-chai-long-mem-56330.html" rel="nofollow noopener" target="_blank">Nhà thuốc Long Châu – Nên chọn bàn chải đánh răng lông cứng hay lông mềm</a></li>
+    <li><a href="https://www.bachhoaxanh.com/kinh-nghiem-hay/chon-mua-ban-chai-danh-rang-tot-948890" rel="nofollow noopener" target="_blank">Bách Hoá Xanh – Chọn mua bàn chải đánh răng tốt</a></li>
+    <li>Hiệp hội Nha khoa Hoa Kỳ (ADA) – khuyến nghị dùng bàn chải lông mềm</li>
+  </ul>
+  <p class="muted">Bài viết mang tính tham khảo, không thay thế tư vấn của nha sĩ. Giá cập nhật ngày 29/11/2026.</p>
+</div>
+''',
+},
 ]
