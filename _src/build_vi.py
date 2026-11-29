@@ -1,0 +1,314 @@
+# Generates the Vietnamese pages (Stage 5) into ../www
+import json, os
+from PIL import Image
+
+ROOT = os.path.join(os.path.dirname(__file__), '..', 'www')
+SITE = 'https://www.fluxecomshop.com'
+SHOPEE = 'https://shopee.vn/shop/1423942388'
+TIKTOK = 'https://www.tiktok.com/@tokyo.elite.hn'
+
+def img(name, alt, lazy=True, cls=''):
+    im = Image.open(os.path.join(ROOT, 'img', name))
+    c = f' class="{cls}"' if cls else ''
+    l = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+    return f'<img src="/img/{name}" width="{im.width}" height="{im.height}"{l} decoding="async" alt="{alt}"{c}>'
+
+ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "FLUXECOM Corporation",
+       "legalName": "CÔNG TY CỔ PHẦN FLUXECOM", "url": SITE + "/", "logo": SITE + "/img/logo.webp",
+       "email": "fluxecomvn@fluxecomshop.com", "telephone": "+84935954094", "taxID": "0319289072",
+       "address": {"@type": "PostalAddress", "streetAddress": "Số 38, Đường 53, Phường Tân Hưng",
+                   "addressLocality": "TP. Hồ Chí Minh", "addressCountry": "VN"},
+       "sameAs": [TIKTOK, SHOPEE]}
+
+NAV = [('/vi/', 'Trang chủ'), ('/vi/#san-pham', 'Sản phẩm'), ('/bai-viet/', 'Bài viết'),
+       ('/gioi-thieu/', 'Giới thiệu'), ('/lien-he/', 'Liên hệ')]
+
+def page(path, title, desc, body, schemas=(), active=''):
+    nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{t}</a>' for h, t in NAV)
+    ld = ''.join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas)
+    html = f'''<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{SITE}{path}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#faf9f7">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="TokyoElite · FLUXECOM">
+<meta property="og:url" content="{SITE}{path}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{SITE}/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{ld}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/vi/"><span class="dot"></span>TokyoElite</a>
+    <nav>{nav}<a class="lang" href="/" hreflang="en">EN</a><a class="nav-cta" href="{SHOPEE}" target="_blank" rel="noopener">Mua ngay</a></nav>
+  </div>
+</header>
+<main id="noi-dung">
+{body}
+</main>
+<footer>
+  <div class="wrap">
+    <div>© 2026 CÔNG TY CỔ PHẦN FLUXECOM · MST 0319289072<br>Số 38, Đường 53, P. Tân Hưng, TP. Hồ Chí Minh · <a href="tel:0935954094">0935 954 094</a></div>
+    <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/returns.html">Bảo hành &amp; đổi trả</a><a href="/privacy.html">Bảo mật</a><a href="/terms.html">Điều khoản</a></div>
+  </div>
+</footer>
+</body>
+</html>
+'''
+    out = os.path.join(ROOT, path.strip('/'), 'index.html')
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, 'w', encoding='utf-8').write(html)
+    print('wrote', out)
+
+# ---------- shared blocks ----------
+PRODUCTS = [
+    ('pack3.webp', 'Bàn chải TokyoLife 10.000 sợi, vỉ 3 cây', 'Bàn chải 10.000 sợi – Vỉ 3 cây',
+     'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
+     ['Trắng', 'Hồng', 'Xanh lá'], '109.000₫', '129.000₫', 'https://shop.tiktok.com/vn/pdp/1734005294075971457', 'Mua trên TikTok Shop'),
+    ('set5_pink.webp', 'Bàn chải TokyoLife 1 cán kèm 5 đầu thay, màu hồng', 'Bàn chải 1 cán + 5 đầu thay',
+     'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
+     ['Hồng', 'Xanh dương', 'Trắng'], '109.000₫', '129.000₫', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
+    ('set5_blue.webp', 'Combo bàn chải TokyoLife cho gia đình', 'Combo gia đình – 3 cây + bộ 5 đầu',
+     'Vỉ 3 bàn chải 10.000 sợi kèm 1 cán và 5 đầu thay. Đủ dùng cho cả nhà.',
+     ['Combo gia đình'], '169.000₫', '199.000₫', 'https://shop.tiktok.com/vn/pdp/1734005294075971457', 'Mua trên TikTok Shop'),
+    ('kids.webp', 'Bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
+     'Đầu nhỏ, lông mềm, cán xoắn vừa tay bé. Bao bì nhiều màu, dễ thương.',
+     ['2–6 tuổi', 'Hồng'], None, None, SHOPEE, 'Xem trên Shopee'),
+]
+
+def product_cards():
+    out = []
+    for f, alt, name, desc, tags, price, old, link, cta in PRODUCTS:
+        t = ''.join(f'<span class="tag">{x}</span>' for x in tags)
+        p = f'<div class="price">{price}<s>{old}</s></div>' if price else '<div class="price">Có sẵn tại shop</div>'
+        out.append(f'''<article class="product">
+          {img(f, alt)}
+          <div class="body">
+            <h3>{name}</h3>
+            <p>{desc}</p>
+            <div class="tags">{t}</div>
+            {p}
+            <a class="btn" href="{link}" target="_blank" rel="noopener">{cta}</a>
+          </div>
+        </article>''')
+    return '\n'.join(out)
+
+TOPICS = [
+    ('hieu-san-pham', 'Hiểu về sản phẩm', '10.000 sợi nghĩa là gì, đầu thay có tiết kiệm không, cách nhận hàng chính hãng.'),
+    ('chon-ban-chai', 'Chọn bàn chải theo tình trạng răng', 'Răng nhạy cảm, nướu dễ chảy máu, đang niềng răng: nên chọn lông và đầu chải thế nào.'),
+    ('thoi-quen', 'Thói quen & bảo quản', 'Bao lâu thay bàn chải, đánh răng mấy phút, cất bàn chải sao cho sạch.'),
+    ('cho-be', 'Bàn chải cho bé 2–6 tuổi', 'Chọn bàn chải theo tuổi, dạy bé tự đánh răng mà không khóc.'),
+]
+
+FAQ = [
+    ('Bàn chải 10.000 sợi khác bàn chải thường ở điểm nào?',
+     'Bàn chải thường có khoảng 2.000–4.000 sợi lông. Bàn chải TokyoLife có khoảng 10.000 sợi, mỗi sợi mảnh 0,1 mm, xếp dày trên đầu chải. Lông dày và mảnh nên khi chải êm hơn, chạm được vào kẽ răng và viền nướu mà không cần ấn mạnh.'),
+    ('Bao lâu nên thay bàn chải hoặc đầu thay một lần?',
+     'Nên thay sau 2–3 tháng sử dụng. Thay sớm hơn khi lông đã loe ra, sau khi bạn bị ốm, hoặc khi bàn chải rơi xuống sàn nhà vệ sinh. Với bộ 1 cán + 5 đầu, bạn chỉ cần thay đầu và giữ lại cán.'),
+    ('Mua ở đâu để chắc chắn là hàng chính hãng?',
+     'TokyoElite là cửa hàng phân phối trực tuyến của CÔNG TY CỔ PHẦN FLUXECOM, bán trên TikTok Shop (@tokyo.elite.hn) và Shopee. Mọi đơn hàng đều có hoá đơn VAT khi bạn yêu cầu.'),
+    ('Nhận hàng bị lỗi thì đổi trả thế nào?',
+     'Sản phẩm lỗi do nhà sản xuất, hoặc bị nứt vỡ, biến dạng khi vận chuyển, được đổi mới hoặc hoàn tiền trong 7–15 ngày. Bạn nhắn cho shop trên sàn đã mua, hoặc gọi hotline 0935 954 094.'),
+]
+
+def faq_html():
+    items = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)
+    return f'<div class="faq">{items}</div>'
+
+FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage",
+          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
+
+# ---------- 1. Trang chủ tiếng Việt ----------
+home = f'''
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">TokyoElite · Nhà phân phối TokyoLife</div>
+      <h1>Bàn chải lông siêu mềm cho cả nhà</h1>
+      <p class="lead">10.000 sợi lông mảnh 0,1 mm, chải sạch mà vẫn êm với răng nhạy cảm. Hàng chính hãng TokyoLife, phân phối bởi <b>CÔNG TY CỔ PHẦN FLUXECOM</b>.</p>
+      <div class="btns">
+        <a class="btn primary" href="{SHOPEE}" target="_blank" rel="noopener">Mua trên Shopee</a>
+        <a class="btn" href="{TIKTOK}" target="_blank" rel="noopener">Mua trên TikTok Shop</a>
+      </div>
+      <ul class="trust"><li>Hàng chính hãng</li><li>Có hoá đơn VAT</li><li>Đổi trả 7–15 ngày</li></ul>
+    </div>
+    {img('hero.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, xanh lá và trắng', lazy=False)}
+  </div>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="features">
+        <div class="feature"><b>10.000</b>sợi lông mảnh trên mỗi đầu chải</div>
+        <div class="feature"><b>0,1 mm</b>đầu sợi mảnh, chải êm với nướu nhạy cảm</div>
+        <div class="feature"><b>1 + 5</b>một cán, năm đầu thay, bớt rác nhựa</div>
+        <div class="feature"><b>100%</b>hàng chính hãng, có hoá đơn VAT</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="san-pham">
+    <div class="wrap">
+      <h2>Sản phẩm</h2>
+      <p class="sub">Giá niêm yết bằng VNĐ. Mỗi sàn có thể có khuyến mãi riêng, giá cuối cùng tính theo trang sàn lúc bạn đặt hàng.</p>
+      <div class="products">
+{product_cards()}
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Chọn bàn chải theo nhu cầu</h2>
+      <p class="sub">Các bài hướng dẫn ngắn, dễ làm theo, giúp bạn chọn và dùng bàn chải đúng cách.</p>
+      <div class="topics">
+        {''.join(f'<a class="topic" href="/bai-viet/#{k}"><h3>{t}</h3><p>{d}</p><span>Xem bài viết →</span></a>' for k, t, d in TOPICS)}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>Cách dùng</h2>
+        <ol class="steps">
+          <li>Lấy một lượng kem đánh răng vừa đủ lên đầu chải.</li>
+          <li>Chải nhẹ mọi mặt răng theo vòng tròn nhỏ, khoảng 2 phút.</li>
+          <li>Rửa sạch bàn chải, dựng đứng cho khô tự nhiên.</li>
+          <li>Thay bàn chải hoặc đầu thay sau 2–3 tháng, sớm hơn nếu lông đã loe.</li>
+        </ol>
+      </div>
+      <div class="gallery two-up">
+        {img('detail_single.webp', 'Cận cảnh đầu bàn chải TokyoLife màu xanh lá')}
+        {img('detail_heads.webp', 'Lông bàn chải TokyoLife mảnh và mềm, màu trắng')}
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>Câu hỏi thường gặp</h2>
+      {faq_html()}
+      <div class="cta-box">
+        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Vỉ 3 cây chỉ 109.000₫.</p>
+        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1734005294075971457" target="_blank" rel="noopener">Xem vỉ 3 cây trên TikTok Shop</a>
+      </div>
+    </div>
+  </section>
+'''
+page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite chính hãng',
+     'Bàn chải TokyoLife 10.000 sợi, lông mảnh 0,1 mm, chải êm cho răng nhạy cảm. Hàng chính hãng, có hoá đơn VAT, mua trên Shopee và TikTok Shop.',
+     home, [ORG, FAQ_LD], active='/vi/')
+
+# ---------- 2. Bài viết ----------
+cats = ''.join(f'''<section class="cat" id="{k}">
+      <h2>{t}</h2>
+      <p class="sub">{d}</p>
+      <div class="post-list" data-cat="{k}"><p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p></div>
+    </section>''' for k, t, d in TOPICS)
+blog = f'''
+  <div class="wrap page-head">
+    <div class="eyebrow">Bài viết</div>
+    <h1>Kiến thức chăm sóc răng miệng</h1>
+    <p class="lead">Mỗi bài trả lời trọn một câu hỏi, có số liệu rõ ràng và ảnh chụp thật sản phẩm. Bài mới mỗi tuần.</p>
+    <div class="chips">{''.join(f'<a class="chip" href="#{k}">{t}</a>' for k, t, d in TOPICS)}</div>
+  </div>
+  <div class="wrap">
+    {cats}
+  </div>
+'''
+page('/bai-viet/', 'Bài viết: chọn và dùng bàn chải đúng cách | TokyoElite',
+     'Hướng dẫn chọn bàn chải cho răng nhạy cảm, khi nào nên thay bàn chải, chọn bàn chải cho bé 2–6 tuổi và hiểu đúng về bàn chải 10.000 sợi.',
+     blog, [ORG], active='/bai-viet/')
+
+# ---------- 3. Giới thiệu ----------
+about = f'''
+  <div class="wrap page-head">
+    <div class="eyebrow">Giới thiệu</div>
+    <h1>Về TokyoElite và FLUXECOM</h1>
+    <p class="lead">TokyoElite là cửa hàng trực tuyến phân phối bàn chải TokyoLife chính hãng, do CÔNG TY CỔ PHẦN FLUXECOM vận hành.</p>
+  </div>
+  <section>
+    <div class="wrap two">
+      <div class="prose">
+        <h2>Chúng tôi là ai</h2>
+        <p>CÔNG TY CỔ PHẦN FLUXECOM (FLUXECOM CORPORATION) là doanh nghiệp thương mại điện tử thành lập năm 2025, trụ sở tại TP. Hồ Chí Minh. Chúng tôi xây dựng và vận hành thương hiệu tiêu dùng trên các sàn thương mại điện tử và mạng xã hội.</p>
+        <p>Cửa hàng chính của chúng tôi là <b>TokyoElite</b>. Cửa hàng phân phối bàn chải TokyoLife trên TikTok Shop và Shopee, bán qua livestream và quảng cáo.</p>
+        <h2>Cam kết với khách hàng</h2>
+        <ul>
+          <li><b>Hàng chính hãng:</b> đúng mật độ lông và bao bì như mô tả.</li>
+          <li><b>Hoá đơn VAT:</b> xuất cho mọi đơn khi bạn yêu cầu.</li>
+          <li><b>Đổi trả 7–15 ngày:</b> với sản phẩm lỗi do nhà sản xuất hoặc hư hỏng khi vận chuyển. <a href="/returns.html">Xem chính sách</a>.</li>
+          <li><b>Giá minh bạch:</b> giá trên web khớp với giá niêm yết trên sàn. Khuyến mãi theo từng thời điểm của sàn.</li>
+        </ul>
+        <h2>Vì sao chúng tôi viết blog</h2>
+        <p>Khách hay hỏi những câu như "bàn chải 10.000 sợi có tốt không", "bao lâu thì thay đầu", "bé mấy tuổi dùng được". Chúng tôi viết bài để trả lời đầy đủ các câu đó, bằng số liệu và ảnh chụp thật, thay vì chỉ trả lời vài dòng trong ô chat.</p>
+      </div>
+      <div class="card">
+        <h3>Thông tin doanh nghiệp</h3>
+        <dl>
+          <dt>Tên công ty</dt><dd>CÔNG TY CỔ PHẦN FLUXECOM<br>(FLUXECOM CORPORATION)</dd>
+          <dt>Mã số doanh nghiệp</dt><dd>0319289072</dd>
+          <dt>Trụ sở</dt><dd>Số 38, Đường 53, Phường Tân Hưng, TP. Hồ Chí Minh</dd>
+          <dt>Hotline</dt><dd><a href="tel:0935954094">0935 954 094</a></dd>
+          <dt>Email</dt><dd><a href="mailto:fluxecomvn@fluxecomshop.com">fluxecomvn@fluxecomshop.com</a></dd>
+          <dt>Cửa hàng</dt><dd><a href="{SHOPEE}" target="_blank" rel="noopener">Shopee</a> · <a href="{TIKTOK}" target="_blank" rel="noopener">TikTok @tokyo.elite.hn</a></dd>
+        </dl>
+        {img('logo.webp', 'Logo TokyoElite', cls='about-logo')}
+      </div>
+    </div>
+  </section>
+'''
+page('/gioi-thieu/', 'Giới thiệu TokyoElite – nhà phân phối bàn chải TokyoLife | FLUXECOM',
+     'TokyoElite do CÔNG TY CỔ PHẦN FLUXECOM (MST 0319289072) vận hành, phân phối bàn chải TokyoLife chính hãng trên TikTok Shop và Shopee.',
+     about, [ORG], active='/gioi-thieu/')
+
+# ---------- 4. Liên hệ ----------
+contact = f'''
+  <div class="wrap page-head">
+    <div class="eyebrow">Liên hệ</div>
+    <h1>Liên hệ với chúng tôi</h1>
+    <p class="lead">Hỏi về sản phẩm, đơn hàng, đổi trả hay hợp tác, bạn chọn kênh tiện nhất bên dưới.</p>
+  </div>
+  <section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <a class="contact" href="tel:0935954094"><span>Gọi hotline</span><b>0935 954 094</b></a>
+        <a class="contact" href="mailto:fluxecomvn@fluxecomshop.com"><span>Gửi email</span><b>fluxecomvn@fluxecomshop.com</b></a>
+        <a class="contact" href="{TIKTOK}" target="_blank" rel="noopener"><span>Nhắn qua TikTok Shop</span><b>@tokyo.elite.hn</b></a>
+        <a class="contact" href="{SHOPEE}" target="_blank" rel="noopener"><span>Nhắn qua Shopee</span><b>TokyoElite trên Shopee</b></a>
+      </div>
+      <div class="two" style="margin-top:40px">
+        <div class="prose">
+          <h2>Về đơn hàng đã mua</h2>
+          <p>Để xử lý nhanh nhất, bạn nhắn cho shop <b>ngay trên sàn đã đặt hàng</b> (TikTok Shop hoặc Shopee), kèm mã đơn. Sàn lưu toàn bộ lịch sử đơn nên chúng tôi kiểm tra được ngay.</p>
+          <p>Sản phẩm lỗi hoặc hư hỏng khi vận chuyển được đổi mới hoặc hoàn tiền trong 7–15 ngày. <a href="/returns.html">Xem chính sách đổi trả</a>.</p>
+          <h2>Hợp tác &amp; xuất hoá đơn</h2>
+          <p>Cần hoá đơn VAT, mua số lượng lớn hoặc hợp tác phân phối, bạn gửi email kèm tên công ty, mã số thuế và số lượng cần mua.</p>
+        </div>
+        <div class="card">
+          <h3>Địa chỉ</h3>
+          <p>CÔNG TY CỔ PHẦN FLUXECOM<br>Số 38, Đường 53, Phường Tân Hưng, TP. Hồ Chí Minh</p>
+          <p class="muted">Đây là văn phòng công ty, không phải cửa hàng bán lẻ. Mọi đơn hàng được đặt trên TikTok Shop và Shopee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+'''
+page('/lien-he/', 'Liên hệ TokyoElite – hotline 0935 954 094 | FLUXECOM',
+     'Liên hệ TokyoElite qua hotline 0935 954 094, email fluxecomvn@fluxecomshop.com hoặc nhắn shop trên TikTok Shop và Shopee.',
+     contact, [ORG], active='/lien-he/')
