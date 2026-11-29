@@ -127,8 +127,8 @@ POSTS = [
 {{FAQ}}
 
 <h2>Kết luận: có nên mua bàn chải 10.000 sợi không?</h2>
-<p>Nên mua nếu bạn hay ê buốt, nướu dễ chảy máu, hoặc biết mình chải mạnh tay. Đây là cách rẻ và dễ nhất để chải êm hơn ngay từ lần đầu. Không cần mua nếu răng và nướu bạn khoẻ, bạn thích cảm giác lông chắc, và chưa từng gặp vấn đề gì.</p>
-<p>Còn phân vân thì bắt đầu với <b>vỉ 3 cây</b> để thử cảm giác. Hợp rồi thì chuyển sang bộ <b>1 cán + 5 đầu thay</b> cho tiết kiệm. Nhận hàng lỗi thì xem <a href="/returns.html">chính sách đổi trả 7–15 ngày</a>, hoặc tìm hiểu thêm <a href="/gioi-thieu/">về TokyoElite</a>.</p>
+<p>Nên mua nếu bạn hay ê buốt, nướu dễ chảy máu, hoặc biết mình chải mạnh tay. Đây là một cách rẻ và dễ làm để chải êm hơn ngay từ lần đầu. Không cần mua nếu răng và nướu bạn khoẻ, bạn thích cảm giác lông chắc, và chưa từng gặp vấn đề gì.</p>
+<p>Còn phân vân thì bắt đầu với <b>vỉ 3 cây</b> để thử cảm giác. Hợp rồi thì chuyển sang bộ <b>1 cán + 5 đầu thay</b> cho tiết kiệm. Nhận hàng lỗi thì xem <a href="/chinh-sach-doi-tra/">chính sách đổi trả 7–15 ngày</a>, hoặc tìm hiểu thêm <a href="/gioi-thieu/">về TokyoElite</a>.</p>
 
 <div class="cta-box">
   <p><b>Bàn chải TokyoLife 10.000 sợi</b> · chính hãng · có hoá đơn VAT</p>
@@ -238,7 +238,7 @@ POSTS = [
 <p>Chúng tôi chưa cân chính xác khối lượng từng phần nên chưa ghi số gram ở đây. Bạn chỉ cần nhớ: cán chiếm phần lớn lượng nhựa của một cây bàn chải, nên <b>giữ lại cán là cắt được phần rác lớn nhất</b>. Chúng tôi sẽ cân thực tế và cập nhật số gram vào bài.</p>
 
 <h2 id="ve-sinh">Bàn chải thay đầu có vệ sinh không?</h2>
-<p>Có, nếu bạn để ý <b>khe nối giữa cán và đầu</b>. Đây là điểm khác duy nhất so với bàn chải liền khối: nước và kem đánh răng có thể đọng lại trong khe. Cách giữ sạch:</p>
+<p>Có, nếu bạn để ý <b>khe nối giữa cán và đầu</b>. Đây là điểm khác chính so với bàn chải liền khối: nước và kem đánh răng có thể đọng lại trong khe. Cách giữ sạch:</p>
 <ol class="steps">
   <li><b>Sau mỗi lần chải:</b> xả nước mạnh vào chỗ nối, vẩy khô, dựng đứng bàn chải.</li>
   <li><b>Mỗi tuần một lần:</b> tháo đầu ra, rửa khe nối và chân đầu chải dưới vòi nước, để khô rồi mới lắp lại.</li>

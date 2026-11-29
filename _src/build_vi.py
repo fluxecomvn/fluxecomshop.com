@@ -66,7 +66,7 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 <footer>
   <div class="wrap">
     <div>© 2026 CÔNG TY CỔ PHẦN FLUXECOM · MST 0319289072<br>Số 38, Đường 53, P. Tân Hưng, TP. Hồ Chí Minh · <a href="tel:0935954094">0935 954 094</a></div>
-    <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/returns.html">Bảo hành &amp; đổi trả</a><a href="/privacy.html">Bảo mật</a><a href="/terms.html">Điều khoản</a></div>
+    <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/chinh-sach-doi-tra/">Bảo hành &amp; đổi trả</a><a href="/chinh-sach-bao-mat/">Bảo mật</a><a href="/dieu-khoan/">Điều khoản</a></div>
   </div>
 </footer>
 </body>
@@ -353,7 +353,7 @@ about = f'''
         <ul>
           <li><b>Hàng chính hãng:</b> đúng mật độ lông và bao bì như mô tả.</li>
           <li><b>Hoá đơn VAT:</b> xuất cho mọi đơn khi bạn yêu cầu.</li>
-          <li><b>Đổi trả 7–15 ngày:</b> với sản phẩm lỗi do nhà sản xuất hoặc hư hỏng khi vận chuyển. <a href="/returns.html">Xem chính sách</a>.</li>
+          <li><b>Đổi trả 7–15 ngày:</b> với sản phẩm lỗi do nhà sản xuất hoặc hư hỏng khi vận chuyển. <a href="/chinh-sach-doi-tra/">Xem chính sách</a>.</li>
           <li><b>Giá minh bạch:</b> giá trên web khớp với giá niêm yết trên sàn. Khuyến mãi theo từng thời điểm của sàn.</li>
         </ul>
         <h2>Vì sao chúng tôi viết blog</h2>
@@ -397,7 +397,7 @@ contact = f'''
         <div class="prose">
           <h2>Về đơn hàng đã mua</h2>
           <p>Để xử lý nhanh nhất, bạn nhắn cho shop <b>ngay trên sàn đã đặt hàng</b> (TikTok Shop hoặc Shopee), kèm mã đơn. Sàn lưu toàn bộ lịch sử đơn nên chúng tôi kiểm tra được ngay.</p>
-          <p>Sản phẩm lỗi hoặc hư hỏng khi vận chuyển được đổi mới hoặc hoàn tiền trong 7–15 ngày. <a href="/returns.html">Xem chính sách đổi trả</a>.</p>
+          <p>Sản phẩm lỗi hoặc hư hỏng khi vận chuyển được đổi mới hoặc hoàn tiền trong 7–15 ngày. <a href="/chinh-sach-doi-tra/">Xem chính sách đổi trả</a>.</p>
           <h2>Hợp tác &amp; xuất hoá đơn</h2>
           <p>Cần hoá đơn VAT, mua số lượng lớn hoặc hợp tác phân phối, bạn gửi email kèm tên công ty, mã số thuế và số lượng cần mua.</p>
         </div>
@@ -418,3 +418,101 @@ page('/lien-he/', 'Liên hệ TokyoElite – hotline 0935 954 094 | FLUXECOM',
 # ---------- 5. Bài viết chi tiết ----------
 for _p in POSTS:
     render_post(_p)
+
+
+# ---------- 6. Trang chính sách tiếng Việt (chặng 8) ----------
+CONTACT_BLOCK = '''<h2>Liên hệ</h2>
+<p>CÔNG TY CỔ PHẦN FLUXECOM (FLUXECOM CORPORATION) · Mã số doanh nghiệp 0319289072<br>
+Số 38, Đường 53, Phường Tân Hưng, TP. Hồ Chí Minh<br>
+Email: <a href="mailto:fluxecomvn@fluxecomshop.com">fluxecomvn@fluxecomshop.com</a> · Hotline: <a href="tel:0935954094">0935 954 094</a></p>'''
+
+def policy(path, title, desc, h1, inner, en):
+    body = f'''
+  <article class="wrap article policy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a> › {h1}</nav>
+    <h1>{h1}</h1>
+    <p class="byline">Cập nhật ngày 29/11/2026 · <a href="{en}" hreflang="en">English version</a></p>
+    {inner}
+    {CONTACT_BLOCK}
+  </article>'''
+    page(path, title, desc, body, [ORG])
+
+policy('/chinh-sach-doi-tra/', 'Chính sách bảo hành & đổi trả | TokyoElite – FLUXECOM',
+ 'Đổi mới hoặc hoàn tiền trong 7–15 ngày với sản phẩm lỗi hoặc hư hỏng khi vận chuyển, hỗ trợ sử dụng trọn đời. Cách gửi yêu cầu đổi trả trên TikTok Shop và Shopee.',
+ 'Chính sách bảo hành &amp; đổi trả', '''
+<p>Sản phẩm TokyoElite bán ra là bàn chải TokyoLife do CÔNG TY CỔ PHẦN FLUXECOM phân phối, đúng mật độ lông, quy cách và bao bì như mô tả.</p>
+<h2>Trường hợp được đổi mới hoặc hoàn tiền</h2>
+<ul>
+  <li>Sản phẩm có lỗi do nhà sản xuất.</li>
+  <li>Sản phẩm bị nứt, vỡ hoặc biến dạng trong quá trình vận chuyển.</li>
+  <li>Giao sai mẫu, sai màu hoặc thiếu số lượng so với đơn đặt.</li>
+</ul>
+<h2>Thời hạn</h2>
+<p>Yêu cầu đổi trả được nhận trong vòng <b>7–15 ngày</b> kể từ ngày nhận hàng, tuỳ theo chính sách của sàn nơi bạn mua (TikTok Shop hoặc Shopee).</p>
+<h2>Trường hợp không áp dụng</h2>
+<ul>
+  <li>Sản phẩm đã qua sử dụng mà không có lỗi do nhà sản xuất hay do vận chuyển.</li>
+  <li>Lông bàn chải loe hoặc mòn do sử dụng thông thường hoặc dùng quá thời hạn khuyến nghị (2–3 tháng).</li>
+  <li>Yêu cầu gửi sau thời hạn đổi trả của sàn.</li>
+</ul>
+<h2>Cách gửi yêu cầu</h2>
+<ol>
+  <li>Mở đơn hàng trên TikTok Shop hoặc Shopee và chọn <b>Trả hàng/Hoàn tiền</b>, hoặc gửi email kèm mã đơn hàng.</li>
+  <li>Giữ lại bao bì và gửi ảnh hoặc video mở hộp để chúng tôi xử lý nhanh hơn.</li>
+  <li>Chúng tôi xem xét yêu cầu, thường trong vòng 24 giờ.</li>
+  <li>Khi yêu cầu được chấp nhận, chúng tôi gửi sản phẩm thay thế hoặc hoàn tiền theo phương thức thanh toán ban đầu trên sàn.</li>
+</ol>
+<h2>Hỗ trợ trọn đời</h2>
+<p>Chúng tôi hỗ trợ trọn đời về cách sử dụng, cách lắp đầu thay và bảo quản bàn chải, qua hotline, email hoặc tin nhắn trên sàn.</p>
+<h2>Vận chuyển và thanh toán</h2>
+<p>Website www.fluxecomshop.com không nhận đặt hàng và không thu tiền trực tiếp. Mọi đơn hàng được đặt, thanh toán và giao nhận qua TikTok Shop và Shopee, theo chính sách vận chuyển và thanh toán của từng sàn.</p>
+''', '/returns.html')
+
+policy('/chinh-sach-bao-mat/', 'Chính sách bảo mật thông tin | TokyoElite – FLUXECOM',
+ 'Cách TokyoElite và CÔNG TY CỔ PHẦN FLUXECOM thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân của khách hàng, cùng các quyền của bạn với dữ liệu của mình.',
+ 'Chính sách bảo mật thông tin', '''
+<p>CÔNG TY CỔ PHẦN FLUXECOM ("chúng tôi") tôn trọng quyền riêng tư của bạn. Chính sách này giải thích chúng tôi thu thập dữ liệu nào khi bạn mua sản phẩm TokyoElite hoặc liên hệ với chúng tôi, dùng để làm gì và bạn có những quyền gì.</p>
+<h2>Dữ liệu chúng tôi thu thập</h2>
+<ul>
+  <li><b>Khi bạn đặt hàng trên TikTok Shop hoặc Shopee:</b> sàn chia sẻ cho chúng tôi thông tin cần để giao hàng, gồm họ tên, địa chỉ nhận hàng, số điện thoại và nội dung đơn hàng.</li>
+  <li><b>Khi bạn liên hệ trực tiếp:</b> thông tin bạn gửi, như email, số điện thoại và nội dung tin nhắn.</li>
+  <li><b>Khi bạn xem website:</b> hiện website không dùng cookie quảng cáo và không yêu cầu đăng nhập. Nếu sau này chúng tôi gắn công cụ đo lường lượt truy cập (ví dụ Google Analytics), chính sách này sẽ được cập nhật trước khi áp dụng.</li>
+</ul>
+<h2>Mục đích sử dụng</h2>
+<ul>
+  <li>Xử lý, giao hàng và hỗ trợ đơn hàng, bao gồm đổi trả và hoàn tiền.</li>
+  <li>Trả lời câu hỏi và chăm sóc khách hàng.</li>
+  <li>Xuất hoá đơn khi bạn yêu cầu.</li>
+  <li>Đo hiệu quả quảng cáo của chính chúng tôi bằng số liệu tổng hợp, không định danh từng người.</li>
+</ul>
+<h2>Chia sẻ dữ liệu</h2>
+<p>Chúng tôi chỉ chia sẻ dữ liệu với đơn vị vận chuyển và sàn thương mại điện tử khi cần để hoàn tất đơn hàng, hoặc khi cơ quan nhà nước có thẩm quyền yêu cầu theo quy định pháp luật. <b>Chúng tôi không bán dữ liệu cá nhân.</b></p>
+<h2>Thời gian lưu trữ và bảo vệ</h2>
+<p>Dữ liệu đơn hàng chỉ được lưu trong thời gian cần thiết để giao hàng, hỗ trợ sau bán và thực hiện nghĩa vụ kế toán, thuế theo luật. Quyền truy cập dữ liệu được giới hạn cho nhân sự phụ trách.</p>
+<h2>Quyền của bạn</h2>
+<p>Theo quy định pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền:</p>
+<ul>
+  <li>Được biết dữ liệu nào của mình đang được xử lý và để làm gì.</li>
+  <li>Đồng ý hoặc rút lại sự đồng ý.</li>
+  <li>Truy cập, yêu cầu chỉnh sửa hoặc xoá dữ liệu của mình.</li>
+  <li>Phản đối hoặc yêu cầu hạn chế xử lý dữ liệu.</li>
+  <li>Khiếu nại về việc xử lý dữ liệu.</li>
+</ul>
+<p>Để thực hiện các quyền trên, bạn gửi email cho chúng tôi kèm thông tin cần xác minh (ví dụ mã đơn hàng). Chúng tôi phản hồi trong thời hạn luật định.</p>
+''', '/privacy.html')
+
+policy('/dieu-khoan/', 'Điều khoản sử dụng | TokyoElite – FLUXECOM',
+ 'Điều khoản sử dụng website www.fluxecomshop.com: thông tin sản phẩm và giá, nơi đặt hàng, quyền sở hữu nội dung, giới hạn trách nhiệm và luật áp dụng.',
+ 'Điều khoản sử dụng', '''
+<p>Điều khoản này áp dụng khi bạn sử dụng website www.fluxecomshop.com và mua sản phẩm TokyoElite.</p>
+<h2>Thông tin sản phẩm và giá</h2>
+<p>Mô tả sản phẩm và giá niêm yết trên website tính bằng đồng Việt Nam (VNĐ), đã gồm thuế GTGT. Website không có chức năng đặt hàng. Đơn hàng được đặt và thanh toán tại cửa hàng của chúng tôi trên TikTok Shop và Shopee, theo điều khoản của từng sàn. Giá khuyến mãi có thể khác nhau giữa các sàn và theo từng thời điểm. Giá cuối cùng là giá hiển thị trên sàn lúc bạn đặt hàng.</p>
+<h2>Nội dung bài viết</h2>
+<p>Các bài viết trên website mang tính tham khảo về chăm sóc răng miệng và cách chọn, dùng bàn chải. Nội dung này không phải lời khuyên y khoa và không thay thế việc khám, tư vấn của nha sĩ. Bàn chải là sản phẩm vệ sinh cá nhân, không phải thuốc, và không có tác dụng thay thế thuốc chữa bệnh.</p>
+<h2>Sở hữu trí tuệ</h2>
+<p>Nội dung website, tên và logo TokyoElite thuộc về CÔNG TY CỔ PHẦN FLUXECOM. TokyoLife là nhãn hiệu của chủ sở hữu tương ứng, được dùng để nhận diện sản phẩm chính hãng mà chúng tôi phân phối. Không sao chép nội dung khi chưa có sự đồng ý bằng văn bản.</p>
+<h2>Giới hạn trách nhiệm</h2>
+<p>Sản phẩm dùng cho mục đích vệ sinh răng miệng cá nhân trong gia đình. Vui lòng làm theo hướng dẫn sử dụng, và hỏi ý kiến nha sĩ nếu bạn có vấn đề răng miệng cụ thể.</p>
+<h2>Luật áp dụng</h2>
+<p>Điều khoản này được điều chỉnh theo pháp luật Việt Nam.</p>
+''', '/terms.html')
