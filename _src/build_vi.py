@@ -477,7 +477,7 @@ policy('/chinh-sach-bao-mat/', 'Chính sách bảo mật thông tin | TokyoElite
 <ul>
   <li><b>Khi bạn đặt hàng trên TikTok Shop hoặc Shopee:</b> sàn chia sẻ cho chúng tôi thông tin cần để giao hàng, gồm họ tên, địa chỉ nhận hàng, số điện thoại và nội dung đơn hàng.</li>
   <li><b>Khi bạn liên hệ trực tiếp:</b> thông tin bạn gửi, như email, số điện thoại và nội dung tin nhắn.</li>
-  <li><b>Khi bạn xem website:</b> hiện website không dùng cookie quảng cáo và không yêu cầu đăng nhập. Nếu sau này chúng tôi gắn công cụ đo lường lượt truy cập (ví dụ Google Analytics), chính sách này sẽ được cập nhật trước khi áp dụng.</li>
+  <li><b>Khi bạn xem website:</b> từ ngày 30/11/2026, website dùng <b>Google Analytics 4</b> để đếm lượt xem trang, thời gian đọc, nguồn truy cập và số lần bấm sang TikTok Shop hoặc Shopee. Google Analytics dùng cookie để phân biệt lượt truy cập, không lưu địa chỉ IP đầy đủ. Chúng tôi đã <b>tắt Google Signals, tắt cá nhân hoá quảng cáo và tắt chia sẻ dữ liệu</b> với Google cho mục đích khác. Số liệu chỉ được xem ở dạng tổng hợp, không dùng để nhận diện từng người. Bạn có thể chặn cookie trong cài đặt trình duyệt hoặc dùng tiện ích chặn Google Analytics của Google. Website không yêu cầu đăng nhập.</li>
 </ul>
 <h2>Mục đích sử dụng</h2>
 <ul>

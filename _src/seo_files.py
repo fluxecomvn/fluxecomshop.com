@@ -72,3 +72,8 @@ for f in ['index.html', 'privacy.html', 'returns.html', 'terms.html']:
         open(f, 'w', encoding='utf-8').write(s)
 
 print(f'sitemap: {len(pages)} URL'); [print(' ', u, last, pr) for u, last, pr in pages]
+
+# GA4 trên mọi trang
+import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from add_ga4 import inject_all
+print('GA4 gắn thêm vào', inject_all(), 'trang')
