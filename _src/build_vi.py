@@ -11,7 +11,12 @@ def img(name, alt, lazy=True, cls=''):
     im = Image.open(os.path.join(ROOT, 'img', name))
     c = f' class="{cls}"' if cls else ''
     l = ' loading="lazy"' if lazy else ' fetchpriority="high"'
-    return f'<img src="/img/{name}" width="{im.width}" height="{im.height}"{l} decoding="async" alt="{alt}"{c}>'
+    base = name.rsplit('.', 1)[0]
+    vs = [(w, f'/img/{base}-{w}.webp') for w in (480, 1600) if os.path.exists(os.path.join(ROOT, 'img', f'{base}-{w}.webp'))]
+    ss = ''
+    if vs:
+        ss = ' srcset="' + ', '.join([f'{u} {w}w' for w, u in vs if w < im.width] + [f'/img/{name} {im.width}w'] + [f'{u} {w}w' for w, u in vs if w > im.width]) + '" sizes="(max-width: 760px) 100vw, 760px"'
+    return f'<img src="/img/{name}"{ss} width="{im.width}" height="{im.height}"{l} decoding="async" alt="{alt}"{c}>'
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "FLUXECOM Corporation",
        "legalName": "CÔNG TY CỔ PHẦN FLUXECOM", "url": SITE + "/", "logo": SITE + "/img/logo.webp",
@@ -287,8 +292,8 @@ home = f'''
 
   <section class="alt" id="anh-that">
     <div class="wrap">
-      <h2>Ảnh chụp thật, không chỉnh màu</h2>
-      <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
+      <h2>Ảnh chụp thật tại kho</h2>
+      <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Ảnh chỉ được tách nền và cân sáng, không chỉnh hình dáng hay màu sản phẩm. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
       <div class="real-grid"><figure>{thumb('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{thumb('that_canh_ben.webp', 'Đầu bàn chải TokyoLife nhìn ngang, lông mảnh đứng thẳng')}<figcaption>Lông mảnh, đứng thẳng, cắt phẳng</figcaption></figure><figure>{thumb('that_5_mau.webp', 'Năm đầu thay bàn chải TokyoLife nhiều màu xếp cạnh nhau')}<figcaption>Đầu thay nhiều màu, mỗi người một màu</figcaption></figure><figure>{thumb('that_khop_noi.webp', 'Khớp nối bấm ở mặt sau đầu thay bàn chải TokyoLife')}<figcaption>Khớp bấm ở mặt sau đầu thay</figcaption></figure><figure>{thumb('that_vi_truoc.webp', 'Vỉ bàn chải TokyoLife 1 cán 4 đầu thay, mặt trước bao bì')}<figcaption>Vỉ 1 cán + đầu thay, mặt trước</figcaption></figure><figure>{thumb('that_nhan_sau.webp', 'Nhãn phụ tiếng Việt in ở mặt sau vỉ bàn chải TokyoLife')}<figcaption>Nhãn phụ tiếng Việt, mặt sau vỉ</figcaption></figure></div>
     </div>
   </section>
