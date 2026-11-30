@@ -257,6 +257,8 @@ def render_post(p):
 '''
     page(f"/bai-viet/{p['slug']}/", p['title'], p['desc'], html, [art, faq_ld, crumbs], active='/bai-viet/', og=make_og(p))
 
+VIDEO_LD = {"@context": "https://schema.org", "@type": "VideoObject", "name": "Review bàn chải TokyoLife 10.000 sợi lông siêu mềm", "description": "Mở vỉ 3 bàn chải TokyoLife 10.000 sợi, cận cảnh lông và chải thử trên mô hình hàm răng.", "thumbnailUrl": "https://www.fluxecomshop.com/img/video_review_poster.webp", "uploadDate": "2026-12-01", "duration": "PT1M2S", "contentUrl": "https://www.fluxecomshop.com/video/review-ban-chai-10000-soi.mp4"}
+
 # ---------- 1. Trang chủ tiếng Việt ----------
 home = f'''
   <div class="wrap hero">
@@ -305,6 +307,24 @@ home = f'''
         <div class="swatches" role="radiogroup" aria-label="Chọn màu"><button type="button" class="sw" role="radio" aria-checked="true" data-img="mau_trang" data-name="Trắng tinh khôi"><span class="dot" style="background:#f4f4f2"></span>Trắng tinh khôi</button><button type="button" class="sw" role="radio" aria-checked="false" data-img="mau_xanh" data-name="Xanh pastel"><span class="dot" style="background:#a9cdea"></span>Xanh pastel</button><button type="button" class="sw" role="radio" aria-checked="false" data-img="mau_hong" data-name="Hồng pastel"><span class="dot" style="background:#f2b9c8"></span>Hồng pastel</button></div>
         <a class="btn primary cp-cta" href="https://shop.tiktok.com/vn/pdp/1733055366332385153" target="_blank" rel="noopener" data-cta="color"><span>Xem màu <span class="cp-name">Trắng tinh khôi</span> trên TikTok Shop</span></a>
         <p class="muted">Trên trang sản phẩm, chọn phân loại theo màu bạn thích.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="wrap video-row">
+      <div class="vid"><video controls playsinline preload="none" poster="/img/video_review_poster.webp" width="576" height="1024" aria-label="Video review bàn chải TokyoLife 10.000 sợi"><source src="/video/review-ban-chai-10000-soi.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
+      <div class="vtext">
+        <span class="eyebrow">Video review · 1 phút</span>
+        <h2>Xem người dùng mở vỉ và chải thử</h2>
+        <p class="sub">Không cần đọc nhiều, xem 1 phút là thấy lông 10.000 sợi trông thế nào ngoài đời:</p>
+        <ul class="vlist">
+          <li>Mở vỉ 3 bàn chải 10.000 sợi</li>
+          <li>Cận cảnh độ mịn của lông</li>
+          <li>Chải thử trên mô hình hàm răng</li>
+        </ul>
+        <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="video">Xem pack 3 cây trên TikTok Shop</a>
+        <p class="muted vnote">Video review của KOC trên TikTok. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</p>
       </div>
     </div>
   </section>
@@ -378,7 +398,7 @@ home = f'''
 '''
 page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite',
      'Bàn chải TokyoLife 10.000 sợi, lông mảnh 0,1 mm, chải êm cho răng nhạy cảm. Hàng chính hãng, có hoá đơn VAT, mua trên Shopee và TikTok Shop.',
-     home, [ORG, FAQ_LD], active='/vi/')
+     home, [ORG, FAQ_LD, VIDEO_LD], active='/vi/')
 
 # ---------- 2. Bài viết ----------
 cats = ''.join(f'''<section class="cat" id="{k}">

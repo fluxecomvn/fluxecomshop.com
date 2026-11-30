@@ -78,6 +78,8 @@ POSTS = [
 </ol>
 <p>Điều bàn chải <b>không</b> làm được: nó không thay thế việc lấy cao răng định kỳ, không chữa được viêm nướu hay sâu răng. Nếu nướu chảy máu kéo dài hơn 1–2 tuần dù đã đổi sang lông mềm, bạn nên đi khám nha sĩ để tìm nguyên nhân.</p>
 
+<figure class="video-fig"><video controls playsinline preload="none" poster="/img/video_review_poster.webp" width="576" height="1024" aria-label="Video review bàn chải TokyoLife 10.000 sợi"><source src="/video/review-ban-chai-10000-soi.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video><figcaption>Video 1 phút: mở vỉ, cận cảnh lông 10.000 sợi và chải thử trên mô hình hàm. Video review của KOC trên TikTok. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</figcaption></figure>
+
 <h2 id="ai-nen-dung">Ai nên dùng bàn chải 10.000 sợi, ai không nên?</h2>
 <div class="table-wrap">
 <table>

@@ -343,3 +343,11 @@ button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
 .st-corner{position:absolute;top:-38px;right:-22px;z-index:2}
 .cta-box .st-cta{width:92px}
 @media (max-width:560px){.sticker{width:84px}.st-corner{width:80px;top:-28px;right:-6px}.cta-box .st-cta{width:72px}}
+.video-row{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:44px;align-items:center}
+.vid video,.video-fig video{width:100%;height:auto;aspect-ratio:9/16;display:block;border-radius:20px;background:#111;box-shadow:0 18px 40px -18px rgba(29,29,31,.35)}
+.vlist{margin:14px 0 22px;padding-left:20px}
+.vlist li{margin:4px 0}
+.vnote{font-size:13px;margin-top:14px}
+.video-fig{max-width:340px;margin:28px auto}
+.video-fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+@media (max-width:760px){.video-row{grid-template-columns:1fr;gap:22px}.vid{max-width:300px;margin:0 auto}}

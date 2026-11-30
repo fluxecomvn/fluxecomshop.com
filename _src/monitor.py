@@ -9,7 +9,7 @@ VERBOSE = '--verbose' in sys.argv
 GITHUB_IPS = {'185.199.108.153', '185.199.109.153', '185.199.110.153', '185.199.111.153'}
 SCRIPT_ALLOW = ('googletagmanager.com',)           # nguồn script ngoài được phép
 DOMAIN_EXPIRES = datetime.date(2027, 11, 27)        # Mắt Bão
-OK_EXT = {'.html', '.css', '.js', '.webp', '.jpg', '.png', '.ico', '.woff2', '.txt', '.xml', '.py', '.csv', '.md', ''}
+OK_EXT = {'.html', '.css', '.js', '.webp', '.jpg', '.png', '.ico', '.woff2', '.txt', '.xml', '.py', '.csv', '.md', '.mp4', ''}
 KNOWN_JS = {'track.js', 'tool.js', 'game.js', 'test_tool.js', 'test_game.js'}
 alerts = []
 def log(m):
