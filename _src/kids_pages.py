@@ -81,7 +81,7 @@ SRC = '''<div class="sources">
     <li><a href="https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-chon-ban-chai-danh-rang-theo-do-tuoi-cua-be-58432.html" rel="nofollow noopener" target="_blank">Nhà thuốc Long Châu – Hướng dẫn chọn bàn chải đánh răng theo độ tuổi của bé</a></li>
     <li><a href="https://hellobacsi.com/nuoi-day-con/cham-soc-be/4-cach-chon-ban-chai-danh-rang-cho-be" rel="nofollow noopener" target="_blank">Hello Bác Sĩ – 4 cách chọn bàn chải đánh răng cho bé</a></li>
   </ul>
-  <p class="muted">Mốc mọc và thay răng ở mỗi trẻ có thể sớm hoặc muộn vài tháng. Bài viết mang tính tham khảo, không thay thế việc khám của nha sĩ. Giá lấy trên TikTok Shop ngày 30/11/2026.</p>
+  <p class="muted">Mốc mọc và thay răng ở mỗi trẻ có thể sớm hoặc muộn vài tháng. Bài viết mang tính tham khảo, không thay thế việc khám của nha sĩ. Giá theo bảng giá TokyoElite ngày 01/12/2026.</p>
 </div>'''
 
 def body(age, d):
@@ -120,7 +120,7 @@ def body(age, d):
 <div class="inline-cta">
   {{IMG:kids.webp|Bàn chải TokyoLife cho bé 2 đến 6 tuổi, lông mềm 0,12 mm, đầu thon}}
   <div>
-    <p><b>Bàn chải TokyoLife cho bé 2–6 tuổi:</b> lông mềm mịn 0,12 mm, đầu thon gọn, cán xoắn dễ cầm. Đang bán 15.000₫ trên TikTok Shop (ngày 30/11/2026). Màu hồng tạm hết, còn màu xanh dương.</p>
+    <p><b>Bàn chải TokyoLife cho bé 2–6 tuổi:</b> lông mềm mịn 0,12 mm, đầu thon gọn, cán xoắn dễ cầm. Gói bàn chải cho bé giá khuyến mãi 99.000₫ (giá gốc 169.000₫, bảng giá 01/12/2026).</p>
     <a class="btn primary" href="{KIDS_URL}" target="_blank" rel="noopener" data-cta="mid">Xem bàn chải cho bé trên TikTok Shop</a>
   </div>
 </div>
@@ -144,7 +144,7 @@ def body(age, d):
 <p>Bàn chải đầu nhỏ, lông mềm; kem có fluor lượng <b>{d['paste'].split('(')[0].strip().lower().replace('lượng ', '')}</b>; chải 2 lần mỗi ngày, mỗi lần khoảng 2 phút; khám răng 6 tháng một lần. Xem thêm hướng dẫn cho {around}, hoặc bài <a href="/bai-viet/ban-chai-long-cung-hay-mem/">bàn chải lông cứng hay mềm</a> để hiểu vì sao trẻ em luôn nên dùng lông mềm.</p>
 
 <div class="cta-box">
-  <p><b>Bàn chải TokyoLife cho bé 2–6 tuổi</b> · lông mềm 0,12 mm · 15.000₫ (30/11/2026)</p>
+  <p><b>Bàn chải TokyoLife cho bé 2–6 tuổi</b> · lông mềm 0,12 mm · gói 99.000₫ (01/12/2026)</p>
   <a class="btn primary" href="{KIDS_URL}" target="_blank" rel="noopener" data-cta="end">Mua bàn chải cho bé trên TikTok Shop</a>
 </div>
 {SRC}
@@ -159,7 +159,7 @@ for age, d in AGES.items():
         'desc': (f'Bé {age} tuổi nên dùng bàn chải gì, bao nhiêu kem đánh răng, ai chải và chải ra sao. ' + d['paste'].split('(')[0].strip() + ' kem, chải 2 lần/ngày, khám răng 6 tháng/lần.'),
         'lead': f'Mỗi tuổi răng bé một khác. Bài này chỉ nói về bé {age} tuổi: răng đang ở giai đoạn nào, nên chọn bàn chải ra sao, ai là người chải, những khó khăn hay gặp và dấu hiệu cần đi nha sĩ.',
         'date': '2026-11-30', 'date_vi': '30/11/2026', 'read': 5,
-        'image': 'kids.webp', 'image_alt': f'Bàn chải TokyoLife lông mềm cho bé {age} tuổi',
-        'top_cta': (f'Đang tìm bàn chải đầu nhỏ, lông mềm cho bé {age} tuổi? Bàn chải TokyoLife cho bé 2–6 tuổi đang bán 15.000₫ trên TikTok Shop (giá ngày 30/11/2026).', KIDS_URL),
+        'image': 'card_kids.webp', 'image_alt': f'Bàn chải TokyoLife lông mềm cho bé {age} tuổi',
+        'top_cta': (f'Đang tìm bàn chải đầu nhỏ, lông mềm cho bé {age} tuổi? Bàn chải TokyoLife cho bé 2–6 tuổi có gói giá khuyến mãi 99.000₫ trên TikTok Shop (bảng giá 01/12/2026).', KIDS_URL),
         'faq': d['faq'], 'body': body(age, d),
     })

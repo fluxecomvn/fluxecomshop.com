@@ -333,3 +333,6 @@ button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
 .mascot img{width:120px;height:120px;display:block;object-fit:contain}
 @media (max-width:900px){.color-pick{grid-template-columns:1fr;gap:22px}}
 @media (max-width:560px){.real-grid figure:first-child{grid-column:span 2}.mascot img{width:88px;height:88px}.mascot-head{gap:12px}.sw{padding:9px 13px;font-size:14px}}
+.post-card img{object-fit:contain;background:#f3efe9}
+.real-grid img{aspect-ratio:4/5}
+.price .was{font-size:15px;font-weight:500;color:var(--muted);margin-left:6px}

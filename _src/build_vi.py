@@ -91,25 +91,26 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 
 # ---------- shared blocks ----------
 PRODUCTS = [
-    ('pack3.webp', 'Bàn chải TokyoLife 10.000 sợi, pack 3 cây', 'Bàn chải 10.000 sợi – Pack 3 cây',
+    ('card_pack3.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn', 'Bàn chải 10.000 sợi – Pack 3 cây',
      'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
-     ['Trắng', 'Hồng', 'Xanh lá'], '41.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
-    ('set5_pink.webp', 'Bàn chải TokyoLife 1 cán kèm 5 đầu thay, màu hồng', 'Bàn chải 1 cán + 5 đầu thay',
+     ['Trắng', 'Hồng', 'Xanh lá'], '105.000₫', '169.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
+    ('mau_hong.webp', 'Vỉ bàn chải TokyoLife 1 cán kèm 5 đầu thay màu hồng pastel', 'Bàn chải 1 cán + 5 đầu thay',
      'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
-     ['Hồng', 'Xanh dương', 'Trắng'], '21.000₫', 'Combo 2–3 màu từ 77.000₫', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
-    ('set5_blue.webp', 'Combo bàn chải TokyoLife cho gia đình', 'Combo gia đình – 3 cây + bộ 5 đầu',
+     ['Hồng', 'Xanh dương', 'Trắng'], '105.000₫', '169.000₫', 'Chọn phân loại theo màu', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
+    ('card_combo.webp', 'Combo gia đình: vỉ 3 bàn chải TokyoLife 10.000 sợi và bộ 1 cán 5 đầu thay', 'Combo gia đình – 3 cây + bộ 5 đầu',
      'Pack 3 bàn chải 10.000 sợi kèm 1 cán và 5 đầu thay. Đủ dùng cho cả nhà.',
-     ['Combo gia đình'], '97.000₫', 'Chọn phân loại "Combo 3 + Set 1 thân 5 đầu"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
-    ('kids.webp', 'Bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
+     ['Combo gia đình'], '171.000₫', '249.000₫', 'Chọn phân loại "Combo 3 + Set 1 thân 5 đầu"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
+    ('card_kids.webp', 'Vỉ bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
      'Đầu nhỏ, lông mềm, cán xoắn vừa tay bé. Bao bì nhiều màu, dễ thương.',
-     ['2–6 tuổi', 'Xanh dương', 'Hồng'], '15.000₫', 'Màu hồng tạm hết hàng', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
+     ['2–6 tuổi', 'Xanh dương', 'Hồng'], '99.000₫', '169.000₫', 'Giá cho cả gói, xem số cây trên trang sản phẩm', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
 ]
 
 def product_cards():
     out = []
-    for f, alt, name, desc, tags, price, old, link, cta in PRODUCTS:
+    for f, alt, name, desc, tags, price, was, old, link, cta in PRODUCTS:
         t = ''.join(f'<span class="tag">{x}</span>' for x in tags)
-        p = f'<div class="price">{price}</div><div class="price-note">{old}</div>' if price else '<div class="price">Có sẵn tại shop</div>'
+        p = (f'<div class="price">{price} <s class="was" aria-label="Giá gốc {was}">{was}</s></div>'
+             f'<div class="price-note">Giá khuyến mãi hằng ngày · {old}</div>') if price else '<div class="price">Có sẵn tại shop</div>'
         out.append(f'''<article class="product">
           {img(f, alt)}
           <div class="body">
@@ -287,7 +288,7 @@ home = f'''
   <section id="san-pham">
     <div class="wrap">
       <h2>Sản phẩm</h2>
-      <p class="sub">Giá bán trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Giá thay đổi theo từng đợt, giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
+      <p class="sub">Giá khuyến mãi hằng ngày và giá gốc theo bảng giá TokyoElite ngày 01/12/2026. Các đợt flash sale, live và voucher trên sàn có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
       </div>
@@ -312,7 +313,7 @@ home = f'''
     <div class="wrap">
       <h2>Ảnh chụp thật tại kho</h2>
       <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Ảnh chỉ được tách nền và cân sáng, không chỉnh hình dáng hay màu sản phẩm. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
-      <div class="real-grid"><figure>{thumb('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{thumb('that_canh_ben.webp', 'Đầu bàn chải TokyoLife nhìn ngang, lông mảnh đứng thẳng')}<figcaption>Lông mảnh, đứng thẳng, cắt phẳng</figcaption></figure><figure>{thumb('that_5_mau.webp', 'Năm đầu thay bàn chải TokyoLife nhiều màu xếp cạnh nhau')}<figcaption>Đầu thay nhiều màu, mỗi người một màu</figcaption></figure><figure>{thumb('that_khop_noi.webp', 'Khớp nối bấm ở mặt sau đầu thay bàn chải TokyoLife')}<figcaption>Khớp bấm ở mặt sau đầu thay</figcaption></figure><figure>{thumb('that_vi_truoc.webp', 'Vỉ bàn chải TokyoLife 1 cán 4 đầu thay, mặt trước bao bì')}<figcaption>Vỉ 1 cán + đầu thay, mặt trước</figcaption></figure><figure>{thumb('that_nhan_sau.webp', 'Nhãn phụ tiếng Việt in ở mặt sau vỉ bàn chải TokyoLife')}<figcaption>Nhãn phụ tiếng Việt, mặt sau vỉ</figcaption></figure><figure>{thumb('tay_vi_trang.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu trắng, ảnh chụp thật')}<figcaption>Vỉ màu trắng cầm trên tay</figcaption></figure><figure>{thumb('tay_vi_hong.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu hồng, ảnh chụp thật')}<figcaption>Vỉ màu hồng, nhìn kích thước thật</figcaption></figure><figure>{thumb('tay_vi_xanh.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu xanh, ảnh chụp thật')}<figcaption>Vỉ màu xanh dương</figcaption></figure></div>
+      <div class="real-grid"><figure>{img('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá, ảnh chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{img('tay_vi_hong.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu hồng, ảnh chụp thật')}<figcaption>Vỉ màu hồng, nhìn kích thước thật</figcaption></figure><figure>{img('that_bo_5_dau.webp', 'Bàn chải TokyoLife 1 cán và 4 đầu thay màu xanh, ảnh chụp thật')}<figcaption>1 cán + đầu thay lắp bằng khớp bấm</figcaption></figure><figure>{img('tay_vi_trang.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu trắng, ảnh chụp thật')}<figcaption>Vỉ màu trắng cầm trên tay</figcaption></figure><figure>{img('that_logo_can.webp', 'Logo TOKYOLIFE in trên cán bàn chải màu hồng, ảnh chụp thật')}<figcaption>Logo in rõ trên cán</figcaption></figure><figure>{img('tay_vi_xanh.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu xanh, ảnh chụp thật')}<figcaption>Vỉ màu xanh dương</figcaption></figure></div>
     </div>
   </section>
 
@@ -368,7 +369,7 @@ home = f'''
       <h2>Câu hỏi thường gặp</h2>
       {faq_html()}
       <div class="cta-box">
-        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây đang bán 41.000₫.</p>
+        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây giá khuyến mãi 105.000₫ (giá gốc 169.000₫).</p>
         <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="faq">Xem pack 3 cây trên TikTok Shop</a>
       </div>
     </div>

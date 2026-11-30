@@ -5,7 +5,7 @@ KIDS = 'https://shop.tiktok.com/vn/pdp/1737541442471757697'
 
 P5 = {
 'slug': 'ban-chai-tokyolife-chinh-hang',
-'top_cta': ('Đã biết mình cần dòng nào? Pack 3 bàn chải 10.000 sợi 41.000₫, bộ 1 cán + 5 đầu 21.000₫ trên TikTok Shop (giá ngày 29/11/2026).', SHOP3),
+'top_cta': ('Đã biết mình cần dòng nào? Pack 3 bàn chải 10.000 sợi và bộ 1 cán + 5 đầu cùng giá khuyến mãi 105.000₫ (giá gốc 169.000₫, bảng giá 01/12/2026).', SHOP3),
 'cat': 'hieu-san-pham',
 'title': 'Bàn chải TokyoLife: 3 dòng, giá và cách nhận hàng thật',
 'h1': 'Bàn chải TokyoLife: các dòng đang bán, giá và cách nhận hàng chính hãng',
@@ -14,8 +14,8 @@ P5 = {
 'date': '2026-11-30',
 'date_vi': '30/11/2026',
 'read': 6,
-'image': 'that_dau_thay.webp',
-'image_alt': 'Bàn chải TokyoLife và các đầu thay nhiều màu, ảnh chụp thật hàng chính hãng',
+'image': 'card_combo.webp',
+'image_alt': 'Vỉ 3 bàn chải TokyoLife 10.000 sợi và bộ 1 cán 5 đầu thay, hàng chính hãng',
 'faq': [
   ('Bàn chải TokyoLife sản xuất ở đâu?',
    'Theo nhãn phụ trên vỉ bộ 1 thân 5 đầu, nhà sản xuất là PERFECT GROUP CORP., LTD tại Dương Châu, Giang Tô, Trung Quốc. Đơn vị nhập khẩu và phân phối là Công ty TNHH Xuất nhập khẩu HSH Việt Nam.'),
@@ -64,15 +64,15 @@ P5 = {
 </div>
 
 <h2 id="gia">Giá bàn chải TokyoLife bao nhiêu?</h2>
-<p>Giá dưới đây lấy trên shop TokyoElite tại TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Giá đổi theo từng đợt, nên hãy xem giá trên sàn lúc đặt hàng:</p>
+<p>Giá dưới đây theo bảng giá TokyoElite ngày 01/12/2026: giá khuyến mãi hằng ngày, kèm giá gốc. Flash sale, live và voucher trên sàn có thể rẻ hơn, nên hãy xem giá trên sàn lúc đặt hàng:</p>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>Phân loại</th><th>Giá</th><th>Tính ra</th></tr></thead>
+  <thead><tr><th>Phân loại</th><th>Giá khuyến mãi (giá gốc)</th><th>Tính ra</th></tr></thead>
   <tbody>
-    <tr><td>Pack 3 bàn chải 10.000 sợi</td><td>41.000₫</td><td>Khoảng 13.700₫ một cây</td></tr>
-    <tr><td>Bộ 1 cán + 5 đầu thay</td><td>21.000₫</td><td>Khoảng 4.200₫ một đầu</td></tr>
-    <tr><td>Combo 3 cây + bộ 1 cán 5 đầu</td><td>97.000₫</td><td>Đủ cho cả nhà</td></tr>
-    <tr><td>Bàn chải cho bé 2–6 tuổi</td><td>15.000₫</td><td>Một cây</td></tr>
+    <tr><td>Pack 3 bàn chải 10.000 sợi</td><td>105.000₫ (169.000₫)</td><td>Khoảng 35.000₫ một cây</td></tr>
+    <tr><td>Bộ 1 cán + 5 đầu thay</td><td>105.000₫ (169.000₫)</td><td>Khoảng 21.000₫ một đầu</td></tr>
+    <tr><td>Combo 3 cây + bộ 1 cán 5 đầu</td><td>171.000₫ (249.000₫)</td><td>Đủ cho cả nhà</td></tr>
+    <tr><td>Gói bàn chải cho bé 2–6 tuổi</td><td>99.000₫ (169.000₫)</td><td>Cả gói, xem số cây trên sàn</td></tr>
   </tbody>
 </table>
 </div>
@@ -81,7 +81,7 @@ P5 = {
 <div class="inline-cta">
   {{IMG:pack3.webp|Pack 3 bàn chải TokyoLife 10.000 sợi}}
   <div>
-    <p><b>Mua đúng shop phân phối.</b> TokyoElite là nhà phân phối TokyoLife, có hoá đơn VAT. Pack 3 cây 10.000 sợi đang bán 41.000₫ trên TikTok Shop (giá ngày 29/11/2026), chọn phân loại <b>"Pack 3 bàn chải"</b>.</p>
+    <p><b>Mua đúng shop phân phối.</b> TokyoElite là nhà phân phối TokyoLife, có hoá đơn VAT. Pack 3 cây 10.000 sợi giá khuyến mãi 105.000₫ (giá gốc 169.000₫) trên TikTok Shop (bảng giá 01/12/2026), chọn phân loại <b>"Pack 3 bàn chải"</b>.</p>
     <a class="btn primary" href="{SHOP3}" target="_blank" rel="noopener" data-cta="mid">Xem pack 3 cây trên TikTok Shop</a>
   </div>
 </div>
@@ -150,7 +150,7 @@ P5 = {
   <b>Nguồn tham khảo</b>
   <ul>
     <li>Nhãn phụ tiếng Việt trên vỉ "Bàn chải đánh răng làm sạch sâu (1 thân 5 đầu)" TokyoLife, kiểu loại C2TOB301S, LOT 02122025, ảnh chụp tại kho TokyoElite ngày 29/11/2026</li>
-    <li>Giá bán trên shop TokyoElite, TikTok Shop, ngày 29/11/2026</li>
+    <li>Bảng giá TokyoElite ngày 01/12/2026 (giá khuyến mãi hằng ngày và giá gốc)</li>
   </ul>
   <p class="muted">Bài viết mang tính tham khảo. Thông số theo nhãn của lô hàng chúng tôi chụp, các lô khác có thể khác đôi chút. Giá đang khuyến mãi, xem giá thực tế trên sàn.</p>
 </div>
