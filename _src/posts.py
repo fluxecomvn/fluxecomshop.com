@@ -293,7 +293,7 @@ POSTS = [
 {{FAQ}}
 
 <h2>Kết luận: bàn chải thay đầu có đáng mua không?</h2>
-<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Theo giá TikTok Shop ngày 01/12/2026, bộ 1 cán + 5 đầu tốn khoảng 115.000₫ mỗi người mỗi năm, rẻ hơn khoảng 25% so với mua pack 3 cây, và mỗi người bớt được 3 cán nhựa mỗi năm. Nếu chỉ cần rẻ nhất thì bàn chải phổ thông vẫn rẻ hơn, khoảng 80.000₫/năm. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
+<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Theo giá TikTok Shop ngày 01/12/2026, bộ 1 cán + 5 đầu tốn khoảng 115.000₫ mỗi người mỗi năm, rẻ hơn khoảng 25% so với mua pack 3 cây, và mỗi người bớt được 3 cán nhựa mỗi năm. Nếu chỉ cần chi phí thấp thì bàn chải phổ thông vẫn rẻ hơn, khoảng 80.000₫/năm. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
 <p>Chưa từng dùng lông 10.000 sợi thì bắt đầu với <a href="{SHOP3}" target="_blank" rel="noopener">pack 3 cây</a> để thử cảm giác trước. Xem thêm các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>, hoặc <a href="/lien-he/">hỏi trực tiếp TokyoElite</a> nếu cần tư vấn chọn màu cho cả nhà.</p>
 
 <div class="cta-box">
