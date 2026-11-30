@@ -14,8 +14,8 @@ W2 = [
 'date': '2026-11-30',
 'date_vi': '30/11/2026',
 'read': 6,
-'image': 'detail_single.webp',
-'image_alt': 'Bàn chải TokyoLife lông còn mới, dùng để so sánh khi kiểm tra dấu hiệu cần thay bàn chải',
+'image': 'that_canh_ben.webp',
+'image_alt': 'Đầu bàn chải TokyoLife nhìn ngang, lông còn mới đứng thẳng, dùng để so khi kiểm tra dấu hiệu cần thay bàn chải',
 'faq': [
   ('Bao lâu nên thay bàn chải đánh răng một lần?',
    'Khoảng 2–3 tháng một lần với người lớn. Thay sớm hơn nếu lông đã loe, bạn vừa bị ốm, hoặc bàn chải rơi xuống sàn nhà vệ sinh.'),
@@ -67,10 +67,11 @@ W2 = [
 <h2 id="dau-hieu-1">Dấu hiệu 1: lông loe ra ngoài mép đầu chải</h2>
 <p>Đây là dấu hiệu dễ thấy, nhưng lại hay bị bỏ qua. Lông loe không còn đứng thẳng, nên không len vào viền nướu và kẽ răng được, mà chỉ quét qua bề mặt.</p>
 <p><b>Cách thử trong 5 giây:</b> lật bàn chải, nhìn từ <b>mặt sau</b> của đầu chải. Lông còn tốt thì bạn gần như không thấy sợi nào lòi ra ngoài mép nhựa. Nếu thấy một viền lông chìa ra quanh đầu chải, đã đến lúc thay. Ảnh dưới đây là đầu chải TokyoLife còn mới, để bạn so sánh:</p>
-<figure>
-  {{IMG:detail_heads.webp|Đầu chải TokyoLife còn mới, lông đứng thẳng, chưa loe ra ngoài mép}}
-  <figcaption>Lông còn mới: đứng thẳng, gọn trong mép đầu chải. Khi lông bắt đầu chìa ra ngoài mép, hãy thay.</figcaption>
-</figure>
+<div class="gallery two-up">
+  <figure>{{IMG:that_mat_sau.webp|Mặt sau đầu bàn chải TokyoLife còn mới, không có sợi lông nào chìa ra ngoài mép}}<figcaption>Nhìn từ mặt sau: lông còn tốt thì không sợi nào chìa ra khỏi mép nhựa.</figcaption></figure>
+  <figure>{{IMG:that_canh_ben.webp|Đầu bàn chải TokyoLife nhìn ngang, lông mới đứng thẳng và cắt phẳng}}<figcaption>Nhìn ngang: lông mới đứng thẳng, mặt lông phẳng. Lông đã loe sẽ xoè ra hai bên.</figcaption></figure>
+</div>
+<p class="muted">Ảnh chụp thật bàn chải TokyoLife còn mới tại kho TokyoElite, 29/11/2026, để bạn so với bàn chải đang dùng.</p>
 <p>Lông loe sớm hơn 1 tháng thường do <b>ấn quá mạnh</b>, chứ không phải bàn chải kém. Bài <a href="/bai-viet/ban-chai-long-cung-hay-mem/">bàn chải lông cứng hay mềm tốt hơn</a> có 5 dấu hiệu bạn đang chải quá mạnh và cách chỉnh lại lực tay.</p>
 
 <h2 id="dau-hieu-2">Dấu hiệu 2: đã dùng quá 3 tháng</h2>

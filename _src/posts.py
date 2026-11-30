@@ -260,6 +260,10 @@ POSTS = [
   <li><b>Không đậy nắp kín khi còn ướt:</b> khe nối ẩm và kín gió là môi trường vi khuẩn thích.</li>
   <li><b>Mỗi người một cán:</b> không dùng chung cán, dù đã thay đầu riêng.</li>
 </ol>
+<div class="gallery two-up">
+  <figure>{{IMG:that_khop_noi.webp|Khớp bấm ở mặt sau đầu thay bàn chải TokyoLife, chỗ cần rửa khi thay đầu}}<figcaption>Khớp bấm ở mặt sau đầu thay. Đây là chỗ cần xả nước khi tháo đầu.</figcaption></figure>
+  <figure>{{IMG:that_bo_5_dau.webp|Bàn chải TokyoLife 1 cán kèm 4 đầu thay đặt cạnh nhau, chụp thật}}<figcaption>1 cán dùng lâu dài, các đầu thay lắp vào khi đến hạn.</figcaption></figure>
+</div>
 
 <h2 id="cach-thay">Thay đầu bàn chải thế nào, bao lâu một lần?</h2>
 <p>Làm theo hình hướng dẫn trên bao bì. Thông thường chỉ cần <b>rút thẳng đầu cũ ra</b> và <b>ấn đầu mới vào cho đến khi khít</b>, không cần dụng cụ. Lắp xong, thử lắc nhẹ: đầu chải không được lung lay.</p>

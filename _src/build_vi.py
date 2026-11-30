@@ -25,6 +25,8 @@ NAV = [('/vi/', 'Trang chủ'), ('/vi/#san-pham', 'Sản phẩm'), ('/bai-viet/'
 
 def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{t}</a>' for h, t in NAV)
+    sticky = ('<div class="buybar" role="region" aria-label="Mua nhanh"><a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="sticky">Mua trên TikTok Shop</a>'
+              + '<a class="btn" href="' + SHOPEE + '" target="_blank" rel="noopener" data-cta="sticky">Shopee</a></div>') if (path == '/vi/' or (path.startswith('/bai-viet/') and path != '/bai-viet/')) else ''
     ld = ''.join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas)
     html = f'''<!doctype html>
 <html lang="vi">
@@ -69,7 +71,7 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
     <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/chinh-sach-doi-tra/">Bảo hành &amp; đổi trả</a><a href="/chinh-sach-bao-mat/">Bảo mật</a><a href="/dieu-khoan/">Điều khoản</a></div>
   </div>
 </footer>
-<script src="/track.js" defer></script>
+{sticky}<script src="/track.js" defer></script>
 </body>
 </html>
 '''
@@ -146,6 +148,11 @@ def post_cards(cat=None):
         return '<p class="empty">Bài đầu tiên của nhóm này đang được biên tập.</p>'
     return ''.join(f'''<a class="post-card" href="/bai-viet/{p['slug']}/">{thumb(p['image'], p['image_alt'])}<div><span class="meta">{TOPIC_NAME[p['cat']]} · {p['read']} phút đọc</span><h3>{p['h1']}</h3><p>{p['desc']}</p></div></a>''' for p in items)
 
+
+def latest_cards(n=3):
+    items = sorted([p for p in POSTS if p['cat'] != 'cho-be'], key=lambda p: p['date'], reverse=True)[:n]
+    return ''.join('<a class="post-card" href="/bai-viet/' + p['slug'] + '/">' + thumb(p['image'], p['image_alt'])
+                   + '<div><span class="meta">' + TOPIC_NAME[p['cat']] + ' · ' + p['date_vi'] + '</span><h3>' + p['h1'] + '</h3></div></a>' for p in items)
 
 from PIL import ImageDraw, ImageFont
 
@@ -251,10 +258,11 @@ home = f'''
         <a class="btn primary" href="{SHOPEE}" target="_blank" rel="noopener" data-cta="hero">Mua trên Shopee</a>
         <a class="btn" href="{TIKTOK}" target="_blank" rel="noopener" data-cta="hero">Mua trên TikTok Shop</a>
       </div>
-      <ul class="trust"><li>Hàng chính hãng</li><li>Có hoá đơn VAT</li><li>Đổi trả 7–15 ngày</li></ul>
     </div>
     {img('hero.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, xanh lá và trắng', lazy=False)}
   </div>
+
+  <div class="trust-band"><div class="wrap"><div class="tb-item"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Chính hãng TokyoLife</b><span>Nhà phân phối có giấy uỷ quyền</span></div></div><div class="tb-item"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><div><b>Có hoá đơn VAT</b><span>Xuất theo thông tin bạn cung cấp</span></div></div><div class="tb-item"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><div><b>Đổi trả 7–15 ngày</b><span>Theo chính sách của sàn</span></div></div><div class="tb-item"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><div><b>Giao toàn quốc</b><span>Qua TikTok Shop và Shopee</span></div></div></div></div>
 
   <section class="alt">
     <div class="wrap">
@@ -274,6 +282,14 @@ home = f'''
       <div class="products">
 {product_cards()}
       </div>
+    </div>
+  </section>
+
+  <section class="alt" id="anh-that">
+    <div class="wrap">
+      <h2>Ảnh chụp thật, không chỉnh màu</h2>
+      <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
+      <div class="real-grid"><figure>{thumb('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{thumb('that_canh_ben.webp', 'Đầu bàn chải TokyoLife nhìn ngang, lông mảnh đứng thẳng')}<figcaption>Lông mảnh, đứng thẳng, cắt phẳng</figcaption></figure><figure>{thumb('that_5_mau.webp', 'Năm đầu thay bàn chải TokyoLife nhiều màu xếp cạnh nhau')}<figcaption>Đầu thay nhiều màu, mỗi người một màu</figcaption></figure><figure>{thumb('that_khop_noi.webp', 'Khớp nối bấm ở mặt sau đầu thay bàn chải TokyoLife')}<figcaption>Khớp bấm ở mặt sau đầu thay</figcaption></figure><figure>{thumb('that_vi_truoc.webp', 'Vỉ bàn chải TokyoLife 1 cán 4 đầu thay, mặt trước bao bì')}<figcaption>Vỉ 1 cán + đầu thay, mặt trước</figcaption></figure><figure>{thumb('that_nhan_sau.webp', 'Nhãn phụ tiếng Việt in ở mặt sau vỉ bàn chải TokyoLife')}<figcaption>Nhãn phụ tiếng Việt, mặt sau vỉ</figcaption></figure></div>
     </div>
   </section>
 
@@ -317,6 +333,14 @@ home = f'''
   </section>
 
   <section class="alt">
+    <div class="wrap">
+      <h2>Bài viết mới</h2>
+      <p class="sub">Hướng dẫn ngắn, có bảng tính và ảnh thật. <a href="/bai-viet/">Xem tất cả bài viết →</a></p>
+      <div class="post-list latest">{latest_cards()}</div>
+    </div>
+  </section>
+
+  <section>
     <div class="wrap narrow">
       <h2>Câu hỏi thường gặp</h2>
       {faq_html()}
