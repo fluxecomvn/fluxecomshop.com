@@ -5,7 +5,7 @@ SHOP5 = 'https://shop.tiktok.com/vn/pdp/1733055366332385153'
 W2 = [
 {
 'slug': 'dau-hieu-can-thay-ban-chai',
-'top_cta': ('Bàn chải đã loe lông hoặc quá 3 tháng? Bộ 1 cán + 5 đầu thay đang bán 21.000₫ trên TikTok Shop (giá ngày 30/11/2026), đủ thay đầu trong khoảng 15 tháng.', SHOP5),
+'top_cta': ('Bàn chải đã loe lông hoặc quá 3 tháng? Bộ 1 cán + 5 đầu thay đang bán 21.000₫ trên TikTok Shop (giá ngày 29/11/2026), thay đầu 2–3 tháng một lần.', SHOP5),
 'cat': 'thoi-quen',
 'title': '5 dấu hiệu cần thay bàn chải đánh răng ngay (2026)',
 'h1': '5 dấu hiệu cần thay bàn chải đánh răng ngay, kể cả khi chưa đủ 3 tháng',
@@ -81,7 +81,7 @@ W2 = [
 <div class="inline-cta">
   {{IMG:set5_white.webp|Bộ 1 cán và 5 đầu thay bàn chải TokyoLife}}
   <div>
-    <p><b>Thay đầu thay vì thay cả cây.</b> Bộ 1 cán + 5 đầu thay TokyoLife đang bán 21.000₫ trên TikTok Shop (giá ngày 30/11/2026). 5 đầu, mỗi đầu dùng 3 tháng, là đủ cho khoảng 15 tháng.</p>
+    <p><b>Thay đầu thay vì thay cả cây.</b> Bộ 1 cán + 5 đầu thay TokyoLife đang bán 21.000₫ trên TikTok Shop (giá ngày 29/11/2026). Mỗi đầu dùng 2–3 tháng, cán dùng tối đa 1 năm theo nhãn.</p>
     <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="mid">Xem bộ 1 cán + 5 đầu trên TikTok Shop</a>
   </div>
 </div>
@@ -138,3 +138,6 @@ W2 = [
 ''',
 },
 ]
+
+from post5 import P5
+W2.append(P5)
