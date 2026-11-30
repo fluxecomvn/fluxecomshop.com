@@ -464,6 +464,10 @@ POSTS = [
 },
 ]
 
+# Tuần 2
+from posts_w2 import W2
+POSTS += W2
+
 # Chặng 11: trang tự sinh theo tuổi bé
 from kids_pages import KIDS
 POSTS += KIDS
