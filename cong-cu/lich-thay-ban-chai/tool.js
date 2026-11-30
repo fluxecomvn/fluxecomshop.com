@@ -1,8 +1,8 @@
 // Công cụ "Lịch thay bàn chải & chi phí cả nhà" – toàn bộ tính trên máy người dùng, không gửi dữ liệu đi đâu.
 (function (root) {
-  // Giá khuyến mãi trên TikTok Shop 01/12/2026. Trẻ em: chờ số cây trong gói 99.000₫. units = số bàn chải/đầu trong 1 lần mua.
+  // Giá khuyến mãi trên TikTok Shop 01/12/2026. units = số bàn chải/đầu trong 1 lần mua.
   var PRODUCTS = {
-    kids:  { name: 'Bàn chải cho bé 2–6 tuổi', price: 15000, units: 1, unitName: 'cây', buyName: 'cây',
+    kids:  { name: 'Bàn chải cho bé 2–6 tuổi', price: 99000, units: 1, unitName: 'cây', buyName: 'cây',
              url: 'https://shop.tiktok.com/vn/pdp/1737541442471757697' },
     pack3: { name: 'Pack 3 bàn chải 10.000 sợi', price: 115000, units: 3, unitName: 'cây', buyName: 'pack',
              url: 'https://shop.tiktok.com/vn/pdp/1737702762229434241' },

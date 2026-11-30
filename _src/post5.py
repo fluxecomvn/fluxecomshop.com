@@ -72,7 +72,7 @@ P5 = {
     <tr><td>Pack 3 bàn chải 10.000 sợi</td><td>115.000₫ (169.000₫)</td><td>Khoảng 38.000₫ một cây</td></tr>
     <tr><td>Bộ 1 cán + 5 đầu thay</td><td>115.000₫ (169.000₫)</td><td>Khoảng 23.000₫ một đầu</td></tr>
     <tr><td>Combo 3 cây + bộ 1 cán 5 đầu</td><td>171.000₫ (249.000₫)</td><td>Đủ cho cả nhà</td></tr>
-    <tr><td>Gói bàn chải cho bé 2–6 tuổi</td><td>99.000₫ (169.000₫)</td><td>Cả gói, xem số cây trên sàn</td></tr>
+    <tr><td>Bàn chải cho bé 2–6 tuổi</td><td>99.000₫ (169.000₫)</td><td>Một cây</td></tr>
   </tbody>
 </table>
 </div>

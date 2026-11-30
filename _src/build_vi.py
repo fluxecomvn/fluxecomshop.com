@@ -102,7 +102,7 @@ PRODUCTS = [
      ['Combo gia đình'], '171.000₫', '249.000₫', 'Chọn phân loại "Combo 3 + Set 1 thân 5 đầu"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('card_kids.webp', 'Vỉ bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
      'Đầu nhỏ, lông mềm, cán xoắn vừa tay bé. Bao bì nhiều màu, dễ thương.',
-     ['2–6 tuổi', 'Xanh dương', 'Hồng'], '99.000₫', '169.000₫', 'Giá cho cả gói, xem số cây trên trang sản phẩm', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
+     ['2–6 tuổi', 'Xanh dương', 'Hồng'], '99.000₫', '169.000₫', 'Giá cho 1 cây', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
 ]
 
 def product_cards():
