@@ -79,12 +79,12 @@ body = f'''
     <ol class="steps">
       <li><b>Ngày thay tiếp theo</b> = ngày bắt đầu + chu kỳ. Nếu tháng đích không có ngày đó (ví dụ 31/12 + 2 tháng), công cụ lấy ngày cuối tháng (28/02) thay vì nhảy sang tháng sau.</li>
       <li><b>Số bàn chải hoặc đầu thay mỗi năm</b> = 12 ÷ chu kỳ: thay 3 tháng là 4 chiếc/năm, thay 2 tháng là 6 chiếc/năm.</li>
-      <li><b>Số lần mua và số tiền</b>: gộp mọi người dùng cùng loại, chia cho số chiếc trong một lần mua (pack 3 có 3 cây, bộ thay đầu có 5 đầu), làm tròn lên, rồi nhân với giá. Ví dụ 2 người lớn dùng pack 3, thay 3 tháng/lần, cần 8 cây/năm, tức 3 pack.</li>
+      <li><b>Số lần mua và số tiền</b>: gộp mọi người dùng cùng loại, chia cho số chiếc trong một lần mua (pack 3 có 3 cây), làm tròn lên, rồi nhân với giá. Riêng bộ thay đầu tính theo từng người, mỗi người ít nhất 1 bộ/năm vì nhãn TokyoLife khuyên dùng cán không quá 1 năm. Ví dụ 2 người lớn dùng pack 3, thay 3 tháng/lần, cần 8 cây/năm, tức 3 pack.</li>
     </ol>
     <div class="table-wrap"><table>
       <thead><tr><th>Ví dụ đã kiểm</th><th>Kết quả</th></tr></thead>
       <tbody>
-        <tr><td>1 người lớn, bộ 1 cán + 5 đầu, bắt đầu 01/12/2026, thay 3 tháng</td><td>Thay tới 01/03/2027 · 4 đầu/năm · mua 1 bộ 21.000₫ · khoảng 1.400₫/tháng</td></tr>
+        <tr><td>1 người lớn, bộ 1 cán + 5 đầu, bắt đầu 01/12/2026, thay 3 tháng</td><td>Thay tới 01/03/2027 · 4 đầu/năm · mua 1 bộ 21.000₫ · khoảng 1.750₫/tháng</td></tr>
         <tr><td>1 bé, bàn chải trẻ em, bắt đầu 31/12/2026, thay 2 tháng</td><td>Thay tới 28/02/2027 · 6 cây/năm · 90.000₫</td></tr>
         <tr><td>2 người lớn dùng pack 3 + 1 bé, đều thay 3 tháng</td><td>Mua 3 pack (123.000₫) + 4 cây cho bé (60.000₫) = 183.000₫/năm</td></tr>
       </tbody>

@@ -107,12 +107,12 @@ POSTS = [
   <thead><tr><th>Lựa chọn</th><th>Giá</th><th>Dùng được</th><th>Chi phí/tháng/người</th></tr></thead>
   <tbody>
     <tr><td>Pack 3 cây 10.000 sợi</td><td>41.000₫</td><td>3 cây × 3 tháng = 9 tháng</td><td><b>≈ 4.600₫</b></td></tr>
-    <tr><td>1 cán + 5 đầu thay</td><td>21.000₫</td><td>5 đầu × 3 tháng = 15 tháng</td><td><b>≈ 1.400₫</b></td></tr>
+    <tr><td>1 cán + 5 đầu thay</td><td>21.000₫</td><td>1 năm (cán tối đa 1 năm theo nhãn, dùng 4 đầu, 1 đầu dự phòng)</td><td><b>≈ 1.750₫</b></td></tr>
     <tr><td>Bàn chải phổ thông 20.000₫/cây</td><td>20.000₫</td><td>3 tháng</td><td>≈ 6.700₫</td></tr>
   </tbody>
 </table>
 </div>
-<p>Theo giá hiện tại, cả hai lựa chọn 10.000 sợi đều <b>rẻ hơn mỗi tháng</b> so với bàn chải phổ thông. Bộ <b>1 cán + 5 đầu thay</b> rẻ nhất trong bảng, và còn bớt được 4 cán nhựa phải vứt đi trong 15 tháng. Giá lấy trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Hết khuyến mãi, chi phí sẽ cao hơn, nên hãy xem giá thực tế trên sàn trước khi mua. Xem đủ các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>.</p>
+<p>Theo giá hiện tại, cả hai lựa chọn 10.000 sợi đều <b>rẻ hơn mỗi tháng</b> so với bàn chải phổ thông. Bộ <b>1 cán + 5 đầu thay</b> có chi phí mỗi tháng thấp hơn hai lựa chọn còn lại, và mỗi năm chỉ bỏ 1 cán thay vì 4 cán. Giá lấy trên TikTok Shop ngày 29/11/2026, đang trong chương trình khuyến mãi. Hết khuyến mãi, chi phí sẽ cao hơn, nên hãy xem giá thực tế trên sàn trước khi mua. Xem đủ các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>.</p>
 
 <h2 id="cach-dung">Dùng bàn chải 10.000 sợi thế nào cho đúng?</h2>
 <ol class="steps">
@@ -166,13 +166,13 @@ POSTS = [
   ('Đầu thay bàn chải bao lâu thì phải thay?',
    'Giống bàn chải thường: 2–3 tháng một lần, sớm hơn khi lông đã loe, sau khi bị ốm hoặc khi đầu chải rơi xuống sàn nhà vệ sinh.'),
   ('Cán bàn chải dùng được bao lâu?',
-   'Cán không tiếp xúc trực tiếp với răng nên dùng được lâu, thường qua nhiều lần thay đầu. Thay cán khi khớp nối bị lỏng, nứt, hoặc có vết bẩn không rửa sạch được.'),
+   'Nhãn phụ TokyoLife ghi thân bàn chải dùng không quá 1 năm. Thay sớm hơn nếu khớp nối bị lỏng, nứt, hoặc có vết bẩn không rửa sạch được.'),
   ('Đầu thay của hãng này có lắp được vào cán hãng khác không?',
    'Thường là không. Mỗi hãng có khớp nối riêng. Bạn nên mua đầu thay cùng hãng, cùng dòng với cán đang dùng để lắp khít và không bị lung lay khi chải.'),
 ],
 'body': f'''
 <div class="answer">
-  <p><b>Trả lời nhanh:</b> Có. Bộ TokyoLife 1 cán + 5 đầu đang bán 21.000₫ trên TikTok Shop (ngày 29/11/2026), dùng khoảng 15 tháng nếu thay đầu 3 tháng một lần. Tính ra khoảng 16.800₫/năm, rẻ hơn khoảng 70% so với mua pack 3 cây nguyên khối, và bớt 3–4 cán nhựa mỗi năm.</p>
+  <p><b>Trả lời nhanh:</b> Có. Bộ TokyoLife 1 cán + 5 đầu đang bán 21.000₫ trên TikTok Shop (ngày 29/11/2026), đủ dùng 1 năm (nhãn khuyên dùng cán không quá 1 năm). Tính ra khoảng 21.000₫/năm, rẻ hơn khoảng 60% so với mua pack 3 cây nguyên khối, và bớt 3 cán nhựa mỗi năm.</p>
 </div>
 
 <nav class="toc" aria-label="Mục lục">
@@ -191,7 +191,7 @@ POSTS = [
 
 <h2 id="la-gi">Bàn chải thay đầu là gì?</h2>
 <p>Bàn chải thay đầu tách làm hai phần: <b>cán</b> (phần cầm) và <b>đầu chải</b> (phần có lông). Khi lông cũ, bạn tháo đầu ra và lắp đầu mới vào, còn cán thì giữ lại dùng tiếp. Bàn chải thường thì liền một khối, hết hạn là bỏ cả cây.</p>
-<p>Bộ TokyoLife "1 cán + 5 đầu" đi kèm 5 đầu chải lông 10.000 sợi, cùng loại lông mảnh 0,1 mm như bàn chải nguyên cây. Có 3 màu hồng, xanh dương, trắng.</p>
+<p>Bộ TokyoLife "1 cán + 5 đầu" đi kèm 5 đầu chải lông 10.000 sợi, lông PBT siêu mềm, đường kính khoảng 0,12 mm theo nhãn phụ. Có 3 màu hồng, xanh dương, trắng.</p>
 <figure>
   {{IMG:set5_pink.webp|Bộ bàn chải TokyoLife thay đầu gồm 1 cán và 5 đầu chải màu hồng}}
   <figcaption>Bộ TokyoLife 1 cán + 5 đầu thay, chụp thật. Các đầu thay xếp sẵn trong vỉ.</figcaption>
@@ -217,22 +217,22 @@ POSTS = [
   <thead><tr><th>Lựa chọn</th><th>Giá mua</th><th>Cách tính 1 năm</th><th>1 người/năm</th><th>Nhà 4 người/năm</th></tr></thead>
   <tbody>
     <tr><td>Bàn chải 10.000 sợi, pack 3 cây</td><td>41.000₫/pack</td><td>4 cây = 4/3 pack</td><td>≈ 54.700₫</td><td>≈ 218.700₫</td></tr>
-    <tr><td>Bàn chải 10.000 sợi, 1 cán + 5 đầu</td><td>21.000₫/bộ</td><td>1 bộ dùng 15 tháng → 12/15 bộ</td><td><b>≈ 16.800₫</b></td><td><b>≈ 67.200₫</b></td></tr>
+    <tr><td>Bàn chải 10.000 sợi, 1 cán + 5 đầu</td><td>21.000₫/bộ</td><td>1 bộ/năm (cán tối đa 1 năm theo nhãn)</td><td><b>≈ 21.000₫</b></td><td><b>≈ 84.000₫</b></td></tr>
     <tr><td>Bàn chải phổ thông</td><td>≈ 20.000₫/cây (ước tính)</td><td>4 cây</td><td>≈ 80.000₫</td><td>≈ 320.000₫</td></tr>
   </tbody>
 </table>
 </div>
 <p>Ba điều rút ra từ bảng:</p>
 <ul>
-  <li>So với mua pack 3 cây nguyên khối, bộ thay đầu <b>rẻ hơn khoảng 37.900₫/người/năm</b> (khoảng 70%). Nhà 4 người tiết kiệm khoảng <b>151.500₫/năm</b>.</li>
-  <li>So với bàn chải phổ thông, bộ thay đầu <b>rẻ hơn khoảng 63.200₫/người/năm</b>, mà vẫn là lông 10.000 sợi.</li>
-  <li>Một bộ dùng được 15 tháng, nên sang năm thứ hai bạn còn dư 1 đầu, chi phí trung bình còn giảm nữa.</li>
+  <li>So với mua pack 3 cây nguyên khối, bộ thay đầu <b>rẻ hơn khoảng 33.700₫/người/năm</b> (khoảng 60%). Nhà 4 người tiết kiệm khoảng <b>134.700₫/năm</b>.</li>
+  <li>So với bàn chải phổ thông, bộ thay đầu <b>rẻ hơn khoảng 59.000₫/người/năm</b>.</li>
+  <li>Mỗi bộ có 5 đầu nhưng 1 năm chỉ cần 4 (thay 3 tháng/lần). Đầu thứ năm để dự phòng khi phải thay sớm, ví dụ sau khi ốm hoặc khi đầu chải rơi xuống sàn. Hết 1 năm thì đổi cả bộ mới, vì nhãn TokyoLife khuyên dùng cán không quá 1 năm.</li>
 </ul>
 
 <div class="inline-cta">
   {{IMG:set5_white.webp|Bộ bàn chải TokyoLife 1 cán và 5 đầu thay màu trắng}}
   <div>
-    <p><b>Dùng thử bộ thay đầu?</b> 1 cán + 5 đầu lông 10.000 sợi, 3 màu hồng, trắng, xanh. Đang bán 21.000₫ một bộ (ngày 29/11/2026), dùng khoảng 15 tháng.</p>
+    <p><b>Dùng thử bộ thay đầu?</b> 1 cán + 5 đầu lông 10.000 sợi, 3 màu hồng, trắng, xanh. Đang bán 21.000₫ một bộ (ngày 29/11/2026), đủ dùng 1 năm.</p>
     <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="mid">Xem bộ 1 cán + 5 đầu trên TikTok Shop</a>
   </div>
 </div>
@@ -241,12 +241,12 @@ POSTS = [
 <p>Phần nặng nhất của bàn chải là cái cán. Dùng bàn chải thường thì cứ 3 tháng bạn bỏ đi một cán. Dùng bàn chải thay đầu thì chỉ bỏ phần đầu nhỏ, còn cán giữ lại.</p>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>Trong 15 tháng, 1 người</th><th>Bàn chải liền khối</th><th>Bàn chải thay đầu</th></tr></thead>
+  <thead><tr><th>Trong 1 năm, 1 người</th><th>Bàn chải liền khối</th><th>Bàn chải thay đầu</th></tr></thead>
   <tbody>
-    <tr><td>Số cán nhựa bỏ đi</td><td>5 cán</td><td>1 cán (khi hết bộ, nếu muốn đổi)</td></tr>
-    <tr><td>Số đầu chải bỏ đi</td><td>(liền với cán)</td><td>5 đầu nhỏ</td></tr>
-    <tr><td>Số cán nhựa bớt được</td><td>–</td><td><b>4 cán</b></td></tr>
-    <tr><td>Nhà 4 người</td><td>20 cán</td><td>4 cán, <b>bớt 16 cán</b></td></tr>
+    <tr><td>Số cán nhựa bỏ đi</td><td>4 cán</td><td>1 cán (đổi bộ mới sau 1 năm)</td></tr>
+    <tr><td>Số đầu chải bỏ đi</td><td>(liền với cán)</td><td>4–5 đầu nhỏ</td></tr>
+    <tr><td>Số cán nhựa bớt được</td><td>–</td><td><b>3 cán</b></td></tr>
+    <tr><td>Nhà 4 người</td><td>16 cán</td><td>4 cán, <b>bớt 12 cán</b></td></tr>
   </tbody>
 </table>
 </div>
@@ -291,11 +291,11 @@ POSTS = [
 {{FAQ}}
 
 <h2>Kết luận: bàn chải thay đầu có đáng mua không?</h2>
-<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Theo giá ngày 29/11/2026, bộ 1 cán + 5 đầu tốn khoảng 16.800₫ mỗi người mỗi năm, rẻ hơn bàn chải phổ thông (khoảng 80.000₫) và rẻ hơn khoảng 70% so với mua pack 3 cây, và mỗi người bớt được 4 cán nhựa trong 15 tháng. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
+<p>Đáng, nếu bạn đã thích lông 10.000 sợi. Theo giá ngày 29/11/2026, bộ 1 cán + 5 đầu tốn khoảng 21.000₫ mỗi người mỗi năm, rẻ hơn bàn chải phổ thông (khoảng 80.000₫) và rẻ hơn khoảng 60% so với mua pack 3 cây, và mỗi người bớt được 3 cán nhựa mỗi năm. Đổi lại, bạn cần rửa khe nối mỗi tuần.</p>
 <p>Chưa từng dùng lông 10.000 sợi thì bắt đầu với <a href="{SHOP3}" target="_blank" rel="noopener">pack 3 cây</a> để thử cảm giác trước. Xem thêm các dòng ở mục <a href="/vi/#san-pham">sản phẩm TokyoLife</a>, hoặc <a href="/lien-he/">hỏi trực tiếp TokyoElite</a> nếu cần tư vấn chọn màu cho cả nhà.</p>
 
 <div class="cta-box">
-  <p><b>Bộ TokyoLife 1 cán + 5 đầu</b> · lông 10.000 sợi · khoảng 16.800₫/năm theo giá hiện tại</p>
+  <p><b>Bộ TokyoLife 1 cán + 5 đầu</b> · lông 10.000 sợi · khoảng 21.000₫/năm theo giá hiện tại</p>
   <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="end">Mua bộ thay đầu trên TikTok Shop</a>
 </div>
 

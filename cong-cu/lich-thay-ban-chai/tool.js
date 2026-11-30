@@ -6,7 +6,7 @@
              url: 'https://shop.tiktok.com/vn/pdp/1737541442471757697' },
     pack3: { name: 'Pack 3 bàn chải 10.000 sợi', price: 41000, units: 3, unitName: 'cây', buyName: 'pack',
              url: 'https://shop.tiktok.com/vn/pdp/1737702762229434241' },
-    set5:  { name: 'Bộ 1 cán + 5 đầu thay', price: 21000, units: 5, unitName: 'đầu', buyName: 'bộ',
+    set5:  { name: 'Bộ 1 cán + 5 đầu thay', price: 21000, units: 5, unitName: 'đầu', buyName: 'bộ', handleMonths: 12, perPerson: true,  // nhãn: cán dùng tối đa 1 năm
              url: 'https://shop.tiktok.com/vn/pdp/1733055366332385153' }
   };
 
@@ -21,15 +21,20 @@
     while (d <= end) { dates.push(d); d = addMonths(d, cycle); }
     var unitsPerYear = Math.round(12 / cycle);
     var buys = Math.ceil(unitsPerYear / p.units);
+    if (p.handleMonths) buys = Math.max(buys, Math.ceil(12 / p.handleMonths));   // mỗi năm ít nhất 1 cán mới
+    var perMonth = p.handleMonths ? Math.round(buys * p.price / 12) : Math.round(unitsPerYear * p.price / p.units / 12);
     return { product: p, next: dates[0], dates: dates, unitsPerYear: unitsPerYear, buys: buys,
-             spend: buys * p.price, perMonth: Math.round(unitsPerYear * p.price / p.units / 12) };
+             spend: buys * p.price, perMonth: perMonth };
   }
   function family(members) {
-    var rows = members.map(plan), byType = {};
-    members.forEach(function (m, i) { byType[m.type] = (byType[m.type] || 0) + rows[i].unitsPerYear; });
+    var rows = members.map(plan), byType = {}, buysPP = {};
+    members.forEach(function (m, i) {
+      byType[m.type] = (byType[m.type] || 0) + rows[i].unitsPerYear;
+      buysPP[m.type] = (buysPP[m.type] || 0) + rows[i].buys;
+    });
     var total = 0, shopping = [];
-    Object.keys(byType).forEach(function (t) {     // gộp cả nhà rồi mới làm tròn số lần mua
-      var p = PRODUCTS[t], buys = Math.ceil(byType[t] / p.units);
+    Object.keys(byType).forEach(function (t) {     // gộp cả nhà rồi mới làm tròn; bộ thay đầu thì mỗi người một bộ
+      var p = PRODUCTS[t], buys = p.perPerson ? buysPP[t] : Math.ceil(byType[t] / p.units);
       total += buys * p.price; shopping.push({ type: t, product: p, units: byType[t], buys: buys, spend: buys * p.price });
     });
     return { rows: rows, shopping: shopping, total: total };
