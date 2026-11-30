@@ -5,7 +5,7 @@ SHOP5 = 'https://shop.tiktok.com/vn/pdp/1733055366332385153'
 W2 = [
 {
 'slug': 'dau-hieu-can-thay-ban-chai',
-'top_cta': ('Bàn chải đã loe lông hoặc quá 3 tháng? Bộ 1 cán + 5 đầu thay giá khuyến mãi 105.000₫ (giá gốc 169.000₫) trên TikTok Shop (bảng giá 01/12/2026), thay đầu 2–3 tháng một lần.', SHOP5),
+'top_cta': ('Bàn chải đã loe lông hoặc quá 3 tháng? Bộ 1 cán + 5 đầu thay giá khuyến mãi 115.000₫ (giá gốc 169.000₫) trên TikTok Shop (giá ngày 01/12/2026), thay đầu 2–3 tháng một lần.', SHOP5),
 'cat': 'thoi-quen',
 'title': '5 dấu hiệu cần thay bàn chải đánh răng ngay (2026)',
 'h1': '5 dấu hiệu cần thay bàn chải đánh răng ngay, kể cả khi chưa đủ 3 tháng',
@@ -81,7 +81,7 @@ W2 = [
 <div class="inline-cta">
   {{IMG:set5_white.webp|Bộ 1 cán và 5 đầu thay bàn chải TokyoLife}}
   <div>
-    <p><b>Thay đầu thay vì thay cả cây.</b> Bộ 1 cán + 5 đầu thay TokyoLife giá khuyến mãi 105.000₫ (giá gốc 169.000₫) trên TikTok Shop (bảng giá 01/12/2026). Mỗi đầu dùng 2–3 tháng, cán dùng tối đa 1 năm theo nhãn.</p>
+    <p><b>Thay đầu thay vì thay cả cây.</b> Bộ 1 cán + 5 đầu thay TokyoLife giá khuyến mãi 115.000₫ (giá gốc 169.000₫) trên TikTok Shop (giá ngày 01/12/2026). Mỗi đầu dùng 2–3 tháng, cán dùng tối đa 1 năm theo nhãn.</p>
     <a class="btn primary" href="{SHOP5}" target="_blank" rel="noopener" data-cta="mid">Xem bộ 1 cán + 5 đầu trên TikTok Shop</a>
   </div>
 </div>
@@ -133,7 +133,7 @@ W2 = [
     <li><a href="https://www.bachhoaxanh.com/kinh-nghiem-hay/ban-chai-danh-rang-dung-bao-lau-nen-thay--1045624" rel="nofollow noopener" target="_blank">Bách Hoá Xanh – Bàn chải đánh răng dùng bao lâu nên thay</a></li>
     <li>Hiệp hội Nha khoa Hoa Kỳ (ADA) – khuyến nghị thay bàn chải 3–4 tháng một lần, hoặc sớm hơn khi lông bị loe</li>
   </ul>
-  <p class="muted">Bài viết mang tính tham khảo, không thay thế tư vấn của nha sĩ. Giá khuyến mãi hằng ngày theo bảng giá TokyoElite ngày 01/12/2026.</p>
+  <p class="muted">Bài viết mang tính tham khảo, không thay thế tư vấn của nha sĩ. Giá khuyến mãi trên TikTok Shop ngày 01/12/2026.</p>
 </div>
 ''',
 },

@@ -93,10 +93,10 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 PRODUCTS = [
     ('card_pack3.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn', 'Bàn chải 10.000 sợi – Pack 3 cây',
      'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
-     ['Trắng', 'Hồng', 'Xanh lá'], '105.000₫', '169.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
+     ['Trắng', 'Hồng', 'Xanh lá'], '115.000₫', '169.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('mau_hong.webp', 'Vỉ bàn chải TokyoLife 1 cán kèm 5 đầu thay màu hồng pastel', 'Bàn chải 1 cán + 5 đầu thay',
      'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
-     ['Hồng', 'Xanh dương', 'Trắng'], '105.000₫', '169.000₫', 'Chọn phân loại theo màu', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
+     ['Hồng', 'Xanh dương', 'Trắng'], '115.000₫', '169.000₫', 'Chọn phân loại theo màu', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
     ('card_combo.webp', 'Combo gia đình: vỉ 3 bàn chải TokyoLife 10.000 sợi và bộ 1 cán 5 đầu thay', 'Combo gia đình – 3 cây + bộ 5 đầu',
      'Pack 3 bàn chải 10.000 sợi kèm 1 cán và 5 đầu thay. Đủ dùng cho cả nhà.',
      ['Combo gia đình'], '171.000₫', '249.000₫', 'Chọn phân loại "Combo 3 + Set 1 thân 5 đầu"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
@@ -288,7 +288,7 @@ home = f'''
   <section id="san-pham">
     <div class="wrap">
       <h2>Sản phẩm</h2>
-      <p class="sub">Giá khuyến mãi hằng ngày và giá gốc theo bảng giá TokyoElite ngày 01/12/2026. Các đợt flash sale, live và voucher trên sàn có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
+      <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026. Các đợt flash sale, live và voucher trên sàn có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
       </div>
@@ -369,7 +369,7 @@ home = f'''
       <h2>Câu hỏi thường gặp</h2>
       {faq_html()}
       <div class="cta-box">
-        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây giá khuyến mãi 105.000₫ (giá gốc 169.000₫).</p>
+        <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây giá khuyến mãi 115.000₫ (giá gốc 169.000₫).</p>
         <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="faq">Xem pack 3 cây trên TikTok Shop</a>
       </div>
     </div>

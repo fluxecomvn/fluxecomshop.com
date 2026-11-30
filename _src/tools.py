@@ -84,14 +84,14 @@ body = f'''
     <div class="table-wrap"><table>
       <thead><tr><th>Ví dụ đã kiểm</th><th>Kết quả</th></tr></thead>
       <tbody>
-        <tr><td>1 người lớn, bộ 1 cán + 5 đầu, bắt đầu 01/12/2026, thay 3 tháng</td><td>Thay tới 01/03/2027 · 4 đầu/năm · mua 1 bộ 105.000₫ · khoảng 8.750₫/tháng</td></tr>
+        <tr><td>1 người lớn, bộ 1 cán + 5 đầu, bắt đầu 01/12/2026, thay 3 tháng</td><td>Thay tới 01/03/2027 · 4 đầu/năm · mua 1 bộ 115.000₫ · khoảng 9.600₫/tháng</td></tr>
         <tr><td>1 bé, bàn chải trẻ em, bắt đầu 31/12/2026, thay 2 tháng</td><td>Thay tới 28/02/2027 · 6 cây/năm · 90.000₫</td></tr>
-        <tr><td>2 người lớn dùng pack 3 + 1 bé, đều thay 3 tháng</td><td>Mua 3 pack (315.000₫) + 4 cây cho bé</td></tr>
+        <tr><td>2 người lớn dùng pack 3 + 1 bé, đều thay 3 tháng</td><td>Mua 3 pack (345.000₫) + 4 cây cho bé</td></tr>
       </tbody>
     </table></div>
 
     <h2>Nên chọn loại bàn chải nào cho từng người?</h2>
-    <p><b>Bộ 1 cán + 5 đầu thay</b> có chi phí mỗi năm thấp hơn pack 3 cho người lớn (theo bảng giá 01/12/2026), vì chỉ thay đầu, giữ lại cán. Đổi lại, bạn cần rửa khe nối giữa cán và đầu mỗi tuần. Phân tích chi tiết có trong bài <a href="/bai-viet/ban-chai-thay-dau-co-tiet-kiem-khong/">bàn chải thay đầu có tiết kiệm không</a>. <b>Pack 3 bàn chải 10.000 sợi</b> hợp với người muốn bàn chải liền khối, hoặc muốn thử cảm giác lông siêu mềm trước. Tìm hiểu thêm ở bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a>. <b>Trẻ 2–6 tuổi</b> luôn nên dùng bàn chải riêng cho trẻ em, đầu nhỏ và lông mềm, không dùng bàn chải người lớn.</p>
+    <p><b>Bộ 1 cán + 5 đầu thay</b> có chi phí mỗi năm thấp hơn pack 3 cho người lớn (theo giá TikTok Shop 01/12/2026), vì chỉ thay đầu, giữ lại cán. Đổi lại, bạn cần rửa khe nối giữa cán và đầu mỗi tuần. Phân tích chi tiết có trong bài <a href="/bai-viet/ban-chai-thay-dau-co-tiet-kiem-khong/">bàn chải thay đầu có tiết kiệm không</a>. <b>Pack 3 bàn chải 10.000 sợi</b> hợp với người muốn bàn chải liền khối, hoặc muốn thử cảm giác lông siêu mềm trước. Tìm hiểu thêm ở bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a>. <b>Trẻ 2–6 tuổi</b> luôn nên dùng bàn chải riêng cho trẻ em, đầu nhỏ và lông mềm, không dùng bàn chải người lớn.</p>
 
     <h2>Mẹo để cả nhà không quên thay bàn chải</h2>
     <ul>
