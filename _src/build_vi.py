@@ -287,7 +287,7 @@ home = f'''
 
   <section id="san-pham">
     <div class="wrap">
-      <h2>Sản phẩm</h2>
+      <div class="sec-head"><h2>Sản phẩm</h2><img class="sticker" src="/img/st_origa_xem_gia.webp" width="360" height="359" alt="Linh vật hạc giấy Origa chỉ tay, nói: Xem giá nè!" loading="lazy" decoding="async"></div>
       <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026. Các đợt flash sale, live và voucher trên sàn có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
@@ -297,7 +297,7 @@ home = f'''
 
   <section id="chon-mau">
     <div class="wrap color-pick">
-      <figure class="cp-stage">{img('mau_trang.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ')}<figcaption>Ảnh minh hoạ vỉ 1 cán + đầu thay. Xem ảnh chụp thật ở mục bên dưới.</figcaption></figure>
+      <div class="cp-wrap"><img class="sticker st-corner" src="/img/st_orimi_xinh.webp" width="360" height="353" alt="Linh vật hạc giấy Orimi hỏi: Có gì xinh đây?" loading="lazy" decoding="async"><figure class="cp-stage">{img('mau_trang.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ')}<figcaption>Ảnh minh hoạ vỉ 1 cán + đầu thay. Xem ảnh chụp thật ở mục bên dưới.</figcaption></figure></div>
       <div class="cp-text">
         <span class="eyebrow">Bộ 1 cán + 5 đầu thay</span>
         <h2>Mỗi người một màu, khỏi lẫn bàn chải</h2>
@@ -369,6 +369,7 @@ home = f'''
       <h2>Câu hỏi thường gặp</h2>
       {faq_html()}
       <div class="cta-box">
+        <img class="sticker st-cta" src="/img/st_origa_chot.webp" width="358" height="360" alt="Linh vật hạc giấy Origa giơ ngón cái: Chốt món này!" loading="lazy" decoding="async">
         <p><b>Muốn thử bàn chải 10.000 sợi?</b> Pack 3 cây giá khuyến mãi 115.000₫ (giá gốc 169.000₫).</p>
         <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="faq">Xem pack 3 cây trên TikTok Shop</a>
       </div>
@@ -485,7 +486,7 @@ for _p in POSTS:
 
 
 # ---------- 6. Trang chính sách tiếng Việt (chặng 8) ----------
-CONTACT_BLOCK = '''<h2>Liên hệ</h2>
+CONTACT_BLOCK = '''<div class="sec-head"><h2>Liên hệ</h2><img class="sticker" src="/img/st_orimi_cam_on.webp" width="360" height="340" alt="Linh vật hạc giấy Orimi chắp tay: Cảm ơn bạn!" loading="lazy" decoding="async"></div>
 <p>CÔNG TY CỔ PHẦN FLUXECOM (FLUXECOM CORPORATION) · Mã số doanh nghiệp 0319289072<br>
 Số 38, Đường 53, Phường Tân Hưng, TP. Hồ Chí Minh<br>
 Email: <a href="mailto:fluxecomvn@fluxecomshop.com">fluxecomvn@fluxecomshop.com</a> · Hotline: <a href="tel:0935954094">0935 954 094</a></p>'''

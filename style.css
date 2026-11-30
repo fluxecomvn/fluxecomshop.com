@@ -336,3 +336,10 @@ button.btn{font:inherit;font-weight:600;cursor:pointer;background:#fff}
 .post-card img{object-fit:contain;background:#f3efe9}
 .real-grid img{aspect-ratio:4/5}
 .price .was{font-size:15px;font-weight:500;color:var(--muted);margin-left:6px}
+.sec-head{display:flex;align-items:flex-end;justify-content:flex-start;gap:14px}
+.sec-head h2{margin-bottom:6px}
+.sticker{width:118px;height:auto;flex:none;filter:drop-shadow(0 6px 10px rgba(29,29,31,.10))}
+.cp-wrap{position:relative}
+.st-corner{position:absolute;top:-38px;right:-22px;z-index:2}
+.cta-box .st-cta{width:92px}
+@media (max-width:560px){.sticker{width:84px}.st-corner{width:80px;top:-28px;right:-6px}.cta-box .st-cta{width:72px}}
