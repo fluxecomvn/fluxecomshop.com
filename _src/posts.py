@@ -262,7 +262,7 @@ POSTS = [
 </ol>
 <div class="gallery two-up">
   <figure>{{IMG:that_khop_noi.webp|Khớp bấm ở mặt sau đầu thay bàn chải TokyoLife, chỗ cần rửa khi thay đầu}}<figcaption>Khớp bấm ở mặt sau đầu thay. Đây là chỗ cần xả nước khi tháo đầu.</figcaption></figure>
-  <figure>{{IMG:that_bo_5_dau.webp|Bàn chải TokyoLife 1 cán kèm 4 đầu thay đặt cạnh nhau, chụp thật}}<figcaption>1 cán dùng lâu dài, các đầu thay lắp vào khi đến hạn.</figcaption></figure>
+  <figure>{{IMG:set5_blue.webp|Vỉ bàn chải TokyoLife 1 cán kèm đầu thay màu xanh, ảnh chụp thật}}<figcaption>1 cán dùng tối đa 1 năm, các đầu thay lắp vào khi đến hạn.</figcaption></figure>
 </div>
 
 <h2 id="cach-thay">Thay đầu bàn chải thế nào, bao lâu một lần?</h2>

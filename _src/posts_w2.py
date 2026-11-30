@@ -14,8 +14,8 @@ W2 = [
 'date': '2026-11-30',
 'date_vi': '30/11/2026',
 'read': 6,
-'image': 'that_pack3.webp',
-'image_alt': 'Ba bàn chải TokyoLife lông còn mới màu hồng, trắng, xanh lá, dùng để so khi kiểm tra dấu hiệu cần thay bàn chải',
+'image': 'tay_vi_trang.webp',
+'image_alt': 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu thay còn mới, ảnh chụp thật',
 'faq': [
   ('Bao lâu nên thay bàn chải đánh răng một lần?',
    'Khoảng 2–3 tháng một lần với người lớn. Thay sớm hơn nếu lông đã loe, bạn vừa bị ốm, hoặc bàn chải rơi xuống sàn nhà vệ sinh.'),

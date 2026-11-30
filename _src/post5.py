@@ -14,8 +14,8 @@ P5 = {
 'date': '2026-11-30',
 'date_vi': '30/11/2026',
 'read': 6,
-'image': 'card_combo.webp',
-'image_alt': 'Vỉ 3 bàn chải TokyoLife 10.000 sợi và bộ 1 cán 5 đầu thay, hàng chính hãng',
+'image': 'mau_trang.webp',
+'image_alt': 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ',
 'faq': [
   ('Bàn chải TokyoLife sản xuất ở đâu?',
    'Theo nhãn phụ trên vỉ bộ 1 thân 5 đầu, nhà sản xuất là PERFECT GROUP CORP., LTD tại Dương Châu, Giang Tô, Trung Quốc. Đơn vị nhập khẩu và phân phối là Công ty TNHH Xuất nhập khẩu HSH Việt Nam.'),
@@ -59,8 +59,8 @@ P5 = {
 </div>
 <p>Muốn hiểu kỹ dòng 10.000 sợi khác bàn chải thường ở đâu, đọc bài <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi có tốt không</a>. Chọn cho bé thì xem bài <a href="/bai-viet/ban-chai-cho-be-3-tuoi/">bàn chải cho bé 3 tuổi</a>.</p>
 <div class="gallery two-up">
-  <figure>{{IMG:that_pack3.webp|Pack 3 bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá, ảnh chụp thật}}<figcaption>Pack 3 cây 10.000 sợi: hồng, trắng, xanh lá.</figcaption></figure>
-  <figure>{{IMG:that_bo_5_dau.webp|Bộ bàn chải TokyoLife 1 cán và đầu thay, ảnh chụp thật}}<figcaption>Bộ 1 cán + đầu thay, lắp bằng khớp bấm.</figcaption></figure>
+  <figure>{{IMG:pack3_shop.webp|Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn}}<figcaption>Vỉ 3 cây 10.000 sợi: hồng, trắng, xanh lá.</figcaption></figure>
+  <figure>{{IMG:set5_blue.webp|Vỉ bàn chải TokyoLife 1 cán và đầu thay màu xanh, ảnh chụp thật}}<figcaption>Vỉ 1 cán + đầu thay, lắp bằng khớp bấm.</figcaption></figure>
 </div>
 
 <h2 id="gia">Giá bàn chải TokyoLife bao nhiêu?</h2>
@@ -120,7 +120,7 @@ P5 = {
   <li><b>Thử khớp đầu thay</b> (với bộ 1 cán + 5 đầu). Đầu bấm vào cán nghe "tách", lắp khít, không lỏng lắc.</li>
 </ol>
 <div class="gallery two-up">
-  <figure>{{IMG:that_logo_can.webp|Logo TOKYOLIFE in trên cán bàn chải, ảnh chụp thật}}<figcaption>Logo in rõ, thẳng hàng trên cán.</figcaption></figure>
+  <figure>{{IMG:detail_handle.webp|Logo TOKYOLIFE in trên cán bàn chải}}<figcaption>Logo in rõ, thẳng hàng trên cán.</figcaption></figure>
   <figure>{{IMG:that_khop_noi.webp|Khớp bấm mặt sau đầu thay bàn chải TokyoLife}}<figcaption>Khớp bấm ở mặt sau đầu thay.</figcaption></figure>
 </div>
 <p>Nhận hàng thiếu nhãn phụ, lông lỗi hoặc đầu thay không khớp? Chụp ảnh ngay khi mở hộp và gửi cho shop. Xem thêm <a href="/chinh-sach-doi-tra/">chính sách đổi trả 7–15 ngày</a>.</p>

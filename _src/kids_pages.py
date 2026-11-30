@@ -159,7 +159,7 @@ for age, d in AGES.items():
         'desc': (f'Bé {age} tuổi nên dùng bàn chải gì, bao nhiêu kem đánh răng, ai chải và chải ra sao. ' + d['paste'].split('(')[0].strip() + ' kem, chải 2 lần/ngày, khám răng 6 tháng/lần.'),
         'lead': f'Mỗi tuổi răng bé một khác. Bài này chỉ nói về bé {age} tuổi: răng đang ở giai đoạn nào, nên chọn bàn chải ra sao, ai là người chải, những khó khăn hay gặp và dấu hiệu cần đi nha sĩ.',
         'date': '2026-11-30', 'date_vi': '30/11/2026', 'read': 5,
-        'image': 'card_kids.webp', 'image_alt': f'Bàn chải TokyoLife lông mềm cho bé {age} tuổi',
+        'image': 'kids.webp', 'image_alt': f'Bàn chải TokyoLife lông mềm cho bé {age} tuổi',
         'top_cta': (f'Đang tìm bàn chải đầu nhỏ, lông mềm cho bé {age} tuổi? Bàn chải TokyoLife cho bé 2–6 tuổi giá khuyến mãi 99.000₫ một cây trên TikTok Shop (giá ngày 01/12/2026).', KIDS_URL),
         'faq': d['faq'], 'body': body(age, d),
     })

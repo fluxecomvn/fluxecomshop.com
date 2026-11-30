@@ -91,16 +91,16 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 
 # ---------- shared blocks ----------
 PRODUCTS = [
-    ('card_pack3.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn', 'Bàn chải 10.000 sợi – Pack 3 cây',
+    ('pack3_shop.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn', 'Bàn chải 10.000 sợi – Pack 3 cây',
      'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
      ['Trắng', 'Hồng', 'Xanh lá'], '115.000₫', '169.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('mau_hong.webp', 'Vỉ bàn chải TokyoLife 1 cán kèm 5 đầu thay màu hồng pastel', 'Bàn chải 1 cán + 5 đầu thay',
      'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
      ['Hồng', 'Xanh dương', 'Trắng'], '115.000₫', '169.000₫', 'Chọn phân loại theo màu', 'https://shop.tiktok.com/vn/pdp/1733055366332385153', 'Mua trên TikTok Shop'),
-    ('card_family.webp', 'Combo gia đình TokyoLife: vỉ 3 bàn chải 10.000 sợi, bộ 1 cán 5 đầu thay và 1 bàn chải trẻ em', 'Combo gia đình – 3 cây + bộ 5 đầu + 1 cây cho bé',
+    ('combo_giadinh.webp', 'Combo gia đình TokyoLife gồm vỉ 3 bàn chải 10.000 sợi, vỉ 1 cán 5 đầu thay và 1 bàn chải trẻ em, ảnh chụp thật', 'Combo gia đình – 3 cây + bộ 5 đầu + 1 cây cho bé',
      'Pack 3 bàn chải 10.000 sợi, 1 cán kèm 5 đầu thay và 1 bàn chải cho bé 2–6 tuổi. Đủ cho cả bố mẹ và con.',
      ['Cả nhà', 'Màu ngẫu nhiên'], '179.000₫', '299.000₫', 'Chọn phân loại "Combo gia đình (màu ngẫu nhiên)"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
-    ('card_kids.webp', 'Vỉ bàn chải TokyoLife cho bé 2 đến 6 tuổi', 'Bàn chải cho bé 2–6 tuổi',
+    ('kids.webp', 'Vỉ bàn chải TokyoLife cho bé 2 đến 6 tuổi, ảnh chụp thật', 'Bàn chải cho bé 2–6 tuổi',
      'Đầu nhỏ, lông mềm, cán xoắn vừa tay bé. Bao bì nhiều màu, dễ thương.',
      ['2–6 tuổi', 'Xanh dương', 'Hồng'], '99.000₫', '169.000₫', 'Giá cho 1 cây', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
 ]
@@ -311,9 +311,9 @@ home = f'''
 
   <section class="alt" id="anh-that">
     <div class="wrap">
-      <h2>Ảnh chụp thật tại kho</h2>
-      <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Ảnh chỉ được tách nền và cân sáng, không chỉnh hình dáng hay màu sản phẩm. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
-      <div class="real-grid"><figure>{img('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá, ảnh chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{img('tay_vi_hong.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu hồng, ảnh chụp thật')}<figcaption>Vỉ màu hồng, nhìn kích thước thật</figcaption></figure><figure>{img('that_bo_5_dau.webp', 'Bàn chải TokyoLife 1 cán và 4 đầu thay màu xanh, ảnh chụp thật')}<figcaption>1 cán + đầu thay lắp bằng khớp bấm</figcaption></figure><figure>{img('tay_vi_trang.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu trắng, ảnh chụp thật')}<figcaption>Vỉ màu trắng cầm trên tay</figcaption></figure><figure>{img('that_logo_can.webp', 'Logo TOKYOLIFE in trên cán bàn chải màu hồng, ảnh chụp thật')}<figcaption>Logo in rõ trên cán</figcaption></figure><figure>{img('tay_vi_xanh.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu xanh, ảnh chụp thật')}<figcaption>Vỉ màu xanh dương</figcaption></figure></div>
+      <h2>Ảnh thật sản phẩm</h2>
+      <p class="sub">Ảnh chụp thật, để nguyên, không chỉnh sửa. Hàng bạn nhận giống ảnh: vỉ nguyên, có logo TokyoLife và nhãn phụ tiếng Việt.</p>
+      <div class="real-grid"><figure>{img('tay_vi_hong.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu hồng, ảnh chụp thật')}<figcaption>Vỉ màu hồng, nhìn kích thước thật</figcaption></figure><figure>{img('tay_vi_trang.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu trắng, ảnh chụp thật')}<figcaption>Vỉ màu trắng cầm trên tay</figcaption></figure><figure>{img('tay_vi_xanh.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu xanh, ảnh chụp thật')}<figcaption>Vỉ màu xanh dương</figcaption></figure><figure>{img('set5_pink.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu hồng, ảnh chụp thật')}<figcaption>1 cán + 4 đầu thay trong vỉ</figcaption></figure><figure>{img('pack3_shop.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn')}<figcaption>Vỉ 3 cây 10.000 sợi</figcaption></figure><figure>{img('kids.webp', 'Vỉ bàn chải TokyoLife cho bé 2 đến 6 tuổi, ảnh chụp thật')}<figcaption>Bàn chải cho bé 2–6 tuổi</figcaption></figure></div>
     </div>
   </section>
 
