@@ -76,8 +76,8 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 CÔNG TY CỔ PHẦN FLUXECOM · MST 0319289072<br>Số 38, Đường 53, P. Tân Hưng, TP. Hồ Chí Minh · <a href="tel:0935954094">0935 954 094</a></div>
-    <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/chinh-sach-doi-tra/">Bảo hành &amp; đổi trả</a><a href="/chinh-sach-bao-mat/">Bảo mật</a><a href="/dieu-khoan/">Điều khoản</a></div>
+    <div>© 2026 CÔNG TY CỔ PHẦN FLUXECOM · MST 0319289072<br>Giấy CNĐKDN số 0319289072 do Phòng Đăng ký kinh doanh – Sở Tài chính TP. Hồ Chí Minh cấp lần đầu ngày 01/12/2025<br>Số 38, Đường 53, P. Tân Hưng, TP. Hồ Chí Minh · <a href="tel:0935954094">0935 954 094</a> · <a href="mailto:fluxecomvn@fluxecomshop.com">fluxecomvn@fluxecomshop.com</a><br><span class="muted">Ảnh linh vật và một số ảnh minh hoạ trên website được tạo bằng công cụ AI.</span></div>
+    <div><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/chinh-sach-doi-tra/">Bảo hành &amp; đổi trả</a><a href="/chinh-sach-bao-mat/">Bảo mật</a><a href="/dieu-khoan/">Điều khoản</a><a href="#" onclick="fxCookieSettings();return false">Cài đặt cookie</a></div>
   </div>
 </footer>
 {sticky}<script src="/track.js" defer></script>
@@ -92,7 +92,7 @@ def page(path, title, desc, body, schemas=(), active='', og='/img/og.jpg'):
 # ---------- shared blocks ----------
 PRODUCTS = [
     ('pack3_shop.webp', 'Vỉ 3 bàn chải TokyoLife 10.000 sợi lông siêu mềm mịn', 'Bàn chải 10.000 sợi – Pack 3 cây',
-     'Đầu chải lớn, 10.000 sợi lông mảnh 0,1 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
+     'Đầu chải lớn, 10.000 sợi lông mảnh khoảng 0,1–0,12 mm. Chải êm, phù hợp người có nướu nhạy cảm.',
      ['Trắng', 'Hồng', 'Xanh lá'], '115.000₫', '169.000₫', 'Chọn phân loại "Pack 3 bàn chải"', 'https://shop.tiktok.com/vn/pdp/1737702762229434241', 'Mua trên TikTok Shop'),
     ('mau_hong.webp', 'Vỉ bàn chải TokyoLife 1 cán kèm 5 đầu thay màu hồng pastel', 'Bàn chải 1 cán + 5 đầu thay',
      'Hết hạn dùng thì chỉ thay đầu, giữ lại cán. Tiết kiệm hơn và bớt rác nhựa.',
@@ -105,14 +105,17 @@ PRODUCTS = [
      ['2–6 tuổi', 'Xanh dương', 'Hồng'], '99.000₫', '169.000₫', 'Giá cho 1 cây', 'https://shop.tiktok.com/vn/pdp/1737541442471757697', 'Mua trên TikTok Shop'),
 ]
 
+AI_IMGS = ('mau_hong.webp', 'mau_xanh.webp', 'mau_trang.webp', 'combo_tinhte.webp')
+
 def product_cards():
     out = []
     for f, alt, name, desc, tags, price, was, old, link, cta in PRODUCTS:
         t = ''.join(f'<span class="tag">{x}</span>' for x in tags)
         p = (f'<div class="price">{price} <s class="was" aria-label="Giá gốc {was}">{was}</s></div>'
-             f'<div class="price-note">Giá khuyến mãi hằng ngày · {old}</div>') if price else '<div class="price">Có sẵn tại shop</div>'
+             f'<div class="price-note">Giá khuyến mãi trên TikTok Shop · {old}</div>') if price else '<div class="price">Có sẵn tại shop</div>'
+        badge = '<span class="ai-badge">Ảnh minh hoạ AI</span>' if f in AI_IMGS else ''
         out.append(f'''<article class="product">
-          {img(f, alt)}
+          {badge}{img(f, alt)}
           <div class="body">
             <h3>{name}</h3>
             <p>{desc}</p>
@@ -132,7 +135,7 @@ TOPICS = [
 
 FAQ = [
     ('Bàn chải 10.000 sợi khác bàn chải thường ở điểm nào?',
-     'Bàn chải thường có khoảng 2.000–4.000 sợi lông. Bàn chải TokyoLife có khoảng 10.000 sợi, mỗi sợi mảnh 0,1 mm, xếp dày trên đầu chải. Lông dày và mảnh nên khi chải êm hơn, chạm được vào kẽ răng và viền nướu mà không cần ấn mạnh.'),
+     'Bàn chải thường có khoảng 2.000–4.000 sợi lông. Bàn chải TokyoLife có khoảng 10.000 sợi, mỗi sợi mảnh khoảng 0,1–0,12 mm, xếp dày trên đầu chải. Lông dày và mảnh nên khi chải êm hơn, chạm được vào kẽ răng và viền nướu mà không cần ấn mạnh.'),
     ('Bao lâu nên thay bàn chải hoặc đầu thay một lần?',
      'Nên thay sau 2–3 tháng sử dụng. Thay sớm hơn khi lông đã loe ra, sau khi bạn bị ốm, hoặc khi bàn chải rơi xuống sàn nhà vệ sinh. Với bộ 1 cán + 5 đầu, bạn chỉ cần thay đầu và giữ lại cán.'),
     ('Mua ở đâu để chắc chắn là hàng chính hãng?',
@@ -246,7 +249,7 @@ def render_post(p):
     <h1>{p['h1']}</h1>
     <p class="lead">{p['lead']}</p>
     <p class="byline">Đội ngũ TokyoElite · Cập nhật {p['date_vi']} · {p['read']} phút đọc</p>
-    <figure class="cover">{img(p['image'], p['image_alt'], lazy=False)}</figure>
+    <figure class="cover">{img(p['image'], p['image_alt'], lazy=False)}{'<figcaption>Ảnh minh hoạ tạo bằng AI.</figcaption>' if p['image'] in AI_IMGS else ''}</figure>
     {body}
     {related(p)}
     <aside class="more">
@@ -265,7 +268,7 @@ home = f'''
     <div>
       <div class="eyebrow">TokyoElite · Nhà phân phối TokyoLife</div>
       <h1>Bàn chải lông siêu mềm cho cả nhà</h1>
-      <p class="lead">10.000 sợi lông mảnh 0,1 mm, chải sạch mà vẫn êm với răng nhạy cảm. Hàng chính hãng TokyoLife, phân phối bởi <b>CÔNG TY CỔ PHẦN FLUXECOM</b>.</p>
+      <p class="lead">10.000 sợi lông mảnh khoảng 0,1–0,12 mm, chải sạch mà vẫn êm với răng nhạy cảm. Hàng chính hãng TokyoLife, phân phối bởi <b>CÔNG TY CỔ PHẦN FLUXECOM</b>.</p>
       <div class="btns">
         <a class="btn primary" href="{SHOPEE}" target="_blank" rel="noopener" data-cta="hero">Mua trên Shopee</a>
         <a class="btn" href="{TIKTOK}" target="_blank" rel="noopener" data-cta="hero">Mua trên TikTok Shop</a>
@@ -280,7 +283,7 @@ home = f'''
     <div class="wrap">
       <div class="features">
         <div class="feature"><b>10.000</b>sợi lông mảnh trên mỗi đầu chải</div>
-        <div class="feature"><b>0,1 mm</b>đầu sợi mảnh, chải êm với nướu nhạy cảm</div>
+        <div class="feature"><b>0,1–0,12 mm</b>đầu sợi mảnh, chải êm với nướu nhạy cảm</div>
         <div class="feature"><b>1 + 5</b>một cán, năm đầu thay, bớt rác nhựa</div>
         <div class="feature"><b>100%</b>hàng chính hãng, có hoá đơn VAT</div>
       </div>
@@ -290,7 +293,7 @@ home = f'''
   <section id="san-pham">
     <div class="wrap">
       <div class="sec-head"><h2>Sản phẩm</h2><img class="sticker" src="/img/st_origa_xem_gia.webp" width="360" height="359" alt="Linh vật hạc giấy Origa chỉ tay, nói: Xem giá nè!" loading="lazy" decoding="async"></div>
-      <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026. Các đợt flash sale, live và voucher trên sàn có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
+      <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026, chưa gồm phí vận chuyển (nếu có). Khuyến mãi do shop áp dụng trên sàn theo từng đợt; flash sale, live và voucher có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
       </div>
@@ -299,7 +302,7 @@ home = f'''
 
   <section id="chon-mau">
     <div class="wrap color-pick">
-      <div class="cp-wrap"><img class="sticker st-corner" src="/img/st_orimi_xinh.webp" width="360" height="353" alt="Linh vật hạc giấy Orimi hỏi: Có gì xinh đây?" loading="lazy" decoding="async"><figure class="cp-stage">{img('mau_trang.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ')}<figcaption>Ảnh minh hoạ vỉ 1 cán + đầu thay. Xem ảnh chụp thật ở mục bên dưới.</figcaption></figure></div>
+      <div class="cp-wrap"><img class="sticker st-corner" src="/img/st_orimi_xinh.webp" width="360" height="353" alt="Linh vật hạc giấy Orimi hỏi: Có gì xinh đây?" loading="lazy" decoding="async"><figure class="cp-stage">{img('mau_trang.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ')}<figcaption>Ảnh minh hoạ tạo bằng AI từ sản phẩm thật. Xem ảnh chụp thật ở mục bên dưới.</figcaption></figure></div>
       <div class="cp-text">
         <span class="eyebrow">Bộ 1 cán + 5 đầu thay</span>
         <h2>Mỗi người một màu, khỏi lẫn bàn chải</h2>
@@ -315,7 +318,7 @@ home = f'''
     <div class="wrap video-row">
       <div class="vid"><video controls playsinline preload="none" poster="/img/video_review_poster.webp" width="576" height="1024" aria-label="Video review bàn chải TokyoLife 10.000 sợi"><source src="/video/review-ban-chai-10000-soi.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
       <div class="vtext">
-        <span class="eyebrow">Video review · 1 phút</span>
+        <span class="eyebrow">Quảng cáo · Video review · 1 phút</span>
         <h2>Xem người dùng mở vỉ và chải thử</h2>
         <p class="sub">Không cần đọc nhiều, xem 1 phút là thấy lông 10.000 sợi trông thế nào ngoài đời:</p>
         <ul class="vlist">
@@ -324,7 +327,7 @@ home = f'''
           <li>Chải thử trên mô hình hàm răng</li>
         </ul>
         <a class="btn primary" href="https://shop.tiktok.com/vn/pdp/1737702762229434241" target="_blank" rel="noopener" data-cta="video">Xem pack 3 cây trên TikTok Shop</a>
-        <p class="muted vnote">Video review của KOC trên TikTok. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</p>
+        <p class="muted vnote">Nội dung quảng cáo: video review của KOC hợp tác với TokyoElite. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</p>
       </div>
     </div>
   </section>
@@ -397,7 +400,7 @@ home = f'''
   </section>
 '''
 page('/vi/', 'Bàn chải TokyoLife 10.000 sợi lông siêu mềm | TokyoElite',
-     'Bàn chải TokyoLife 10.000 sợi, lông mảnh 0,1 mm, chải êm cho răng nhạy cảm. Hàng chính hãng, có hoá đơn VAT, mua trên Shopee và TikTok Shop.',
+     'Bàn chải TokyoLife 10.000 sợi, lông mảnh khoảng 0,1–0,12 mm, chải êm cho răng nhạy cảm. Hàng chính hãng, có hoá đơn VAT, mua trên Shopee và TikTok Shop.',
      home, [ORG, FAQ_LD, VIDEO_LD], active='/vi/')
 
 # ---------- 2. Bài viết ----------
@@ -516,7 +519,7 @@ def policy(path, title, desc, h1, inner, en):
   <article class="wrap article policy">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a> › {h1}</nav>
     <h1>{h1}</h1>
-    <p class="byline">Cập nhật ngày 29/11/2026 · <a href="{en}" hreflang="en">English version</a></p>
+    <p class="byline">Cập nhật ngày 01/12/2026 · <a href="{en}" hreflang="en">English version</a></p>
     {inner}
     {CONTACT_BLOCK}
   </article>'''
@@ -561,8 +564,10 @@ policy('/chinh-sach-bao-mat/', 'Chính sách bảo mật thông tin | TokyoElite
 <ul>
   <li><b>Khi bạn đặt hàng trên TikTok Shop hoặc Shopee:</b> sàn chia sẻ cho chúng tôi thông tin cần để giao hàng, gồm họ tên, địa chỉ nhận hàng, số điện thoại và nội dung đơn hàng.</li>
   <li><b>Khi bạn liên hệ trực tiếp:</b> thông tin bạn gửi, như email, số điện thoại và nội dung tin nhắn.</li>
-  <li><b>Khi bạn xem website:</b> từ ngày 30/11/2026, website dùng <b>Google Analytics 4</b> để đếm lượt xem trang, thời gian đọc, nguồn truy cập và số lần bấm sang TikTok Shop hoặc Shopee. Google Analytics dùng cookie để phân biệt lượt truy cập, không lưu địa chỉ IP đầy đủ. Chúng tôi đã <b>tắt Google Signals, tắt cá nhân hoá quảng cáo và tắt chia sẻ dữ liệu</b> với Google cho mục đích khác. Số liệu chỉ được xem ở dạng tổng hợp, không dùng để nhận diện từng người. Bạn có thể chặn cookie trong cài đặt trình duyệt hoặc dùng tiện ích chặn Google Analytics của Google. Website không yêu cầu đăng nhập.</li>
+  <li><b>Khi bạn xem website:</b> từ ngày 30/11/2026, website dùng <b>Google Analytics 4</b> để đếm lượt xem trang, thời gian đọc, nguồn truy cập và số lần bấm sang TikTok Shop hoặc Shopee. Google Analytics <b>chỉ chạy khi bạn bấm Đồng ý</b> trên thông báo cookie; nếu bạn từ chối, website không gửi dữ liệu nào cho Google. Google Analytics dùng cookie để phân biệt lượt truy cập, không lưu địa chỉ IP đầy đủ, dữ liệu được lưu 14 tháng trên máy chủ của Google (có thể đặt ở ngoài Việt Nam). Chúng tôi đã <b>tắt Google Signals, tắt cá nhân hoá quảng cáo và tắt chia sẻ dữ liệu</b> với Google cho mục đích khác. Số liệu chỉ được xem ở dạng tổng hợp, không dùng để nhận diện từng người. Bạn đổi lựa chọn bất cứ lúc nào qua liên kết <b>Cài đặt cookie</b> ở chân trang, hoặc chặn cookie trong trình duyệt. Website không yêu cầu đăng nhập.</li>
 </ul>
+<h2>Dữ liệu lưu ngay trên thiết bị của bạn</h2>
+<p>Công cụ <a href="/cong-cu/lich-thay-ban-chai/">Lịch thay bàn chải</a> và trò chơi <a href="/cong-cu/thu-thach-danh-rang/">Thử thách 21 ngày</a> lưu tên, lựa chọn và tiến độ bạn nhập (kể cả tên của bé) ngay trong trình duyệt của bạn (localStorage). Dữ liệu này không được gửi về máy chủ của chúng tôi hay bên thứ ba. Bạn xoá được bất cứ lúc nào bằng cách xoá dữ liệu trang web trong trình duyệt.</p>
 <h2>Mục đích sử dụng</h2>
 <ul>
   <li>Xử lý, giao hàng và hỗ trợ đơn hàng, bao gồm đổi trả và hoàn tiền.</li>
@@ -575,7 +580,7 @@ policy('/chinh-sach-bao-mat/', 'Chính sách bảo mật thông tin | TokyoElite
 <h2>Thời gian lưu trữ và bảo vệ</h2>
 <p>Dữ liệu đơn hàng chỉ được lưu trong thời gian cần thiết để giao hàng, hỗ trợ sau bán và thực hiện nghĩa vụ kế toán, thuế theo luật. Quyền truy cập dữ liệu được giới hạn cho nhân sự phụ trách.</p>
 <h2>Quyền của bạn</h2>
-<p>Theo quy định pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền:</p>
+<p>Theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP, bạn có quyền:</p>
 <ul>
   <li>Được biết dữ liệu nào của mình đang được xử lý và để làm gì.</li>
   <li>Đồng ý hoặc rút lại sự đồng ý.</li>

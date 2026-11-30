@@ -28,7 +28,7 @@ POSTS = [
 ],
 'body': f'''
 <div class="answer">
-  <p><b>Trả lời nhanh:</b> Có, với người răng nhạy cảm hoặc nướu dễ chảy máu. Lông mảnh 0,1 mm, xếp dày nên chải êm, ít làm đau nướu. Nhưng nó không sạch hơn gấp nhiều lần: độ sạch vẫn do bạn chải đủ 2 phút, đúng cách và thay bàn chải sau 2–3 tháng.</p>
+  <p><b>Trả lời nhanh:</b> Có, với người răng nhạy cảm hoặc nướu dễ chảy máu. Lông mảnh khoảng 0,1–0,12 mm, xếp dày nên chải êm, ít làm đau nướu. Nhưng nó không sạch hơn gấp nhiều lần: độ sạch vẫn do bạn chải đủ 2 phút, đúng cách và thay bàn chải sau 2–3 tháng.</p>
 </div>
 
 <nav class="toc" aria-label="Mục lục">
@@ -45,7 +45,7 @@ POSTS = [
 </nav>
 
 <h2 id="la-gi">Bàn chải 10.000 sợi là gì?</h2>
-<p>Đây là bàn chải tay có khoảng <b>10.000 sợi lông</b> trên một đầu chải. Con số này cao hơn nhiều so với bàn chải phổ thông. Để nhét được ngần ấy sợi vào một đầu chải, nhà sản xuất phải dùng sợi rất mảnh, đường kính chỉ khoảng <b>0,1 mm</b>, mảnh gần bằng sợi tóc.</p>
+<p>Đây là bàn chải tay có khoảng <b>10.000 sợi lông</b> trên một đầu chải. Con số này cao hơn nhiều so với bàn chải phổ thông. Để nhét được ngần ấy sợi vào một đầu chải, nhà sản xuất phải dùng sợi rất mảnh, đường kính chỉ khoảng <b>0,1–0,12 mm</b> (theo mô tả và nhãn sản phẩm), mảnh gần bằng sợi tóc.</p>
 <p>Khi nhìn cận, bạn sẽ thấy đầu chải giống một tấm thảm lông dày, không còn chia thành từng chùm rõ rệt như bàn chải thường. Ảnh dưới đây là đầu chải TokyoLife chụp thật:</p>
 <figure>
   {{IMG:detail_heads.webp|Cận cảnh lông bàn chải TokyoLife 10.000 sợi, sợi mảnh và xếp dày}}
@@ -60,7 +60,7 @@ POSTS = [
   <thead><tr><th>Tiêu chí</th><th>Bàn chải phổ thông</th><th>Lông mềm (4.000–6.000 sợi)</th><th>10.000 sợi</th></tr></thead>
   <tbody>
     <tr><td>Số sợi trên đầu chải</td><td>Vài nghìn, chia thành chùm</td><td>4.000–6.000</td><td>Khoảng 10.000</td></tr>
-    <tr><td>Độ mảnh sợi</td><td>Dày hơn, cứng vừa</td><td>Mảnh</td><td>Rất mảnh, khoảng 0,1 mm</td></tr>
+    <tr><td>Độ mảnh sợi</td><td>Dày hơn, cứng vừa</td><td>Mảnh</td><td>Rất mảnh, khoảng 0,1–0,12 mm</td></tr>
     <tr><td>Cảm giác khi chải</td><td>Chắc tay, dễ ấn mạnh</td><td>Êm</td><td>Rất êm, như chải bằng bông</td></tr>
     <tr><td>Hợp với</td><td>Răng và nướu khoẻ, người thích chải chắc</td><td>Đa số người dùng</td><td>Răng nhạy cảm, nướu dễ chảy máu, người hay chải quá mạnh</td></tr>
     <tr><td>Giá tham khảo/cây (ước tính)</td><td>10.000–30.000₫</td><td>40.000–150.000₫</td><td>Khoảng 38.000₫ (pack 3 TokyoLife, giá khuyến mãi 01/12/2026)</td></tr>
@@ -78,7 +78,7 @@ POSTS = [
 </ol>
 <p>Điều bàn chải <b>không</b> làm được: nó không thay thế việc lấy cao răng định kỳ, không chữa được viêm nướu hay sâu răng. Nếu nướu chảy máu kéo dài hơn 1–2 tuần dù đã đổi sang lông mềm, bạn nên đi khám nha sĩ để tìm nguyên nhân.</p>
 
-<figure class="video-fig"><video controls playsinline preload="none" poster="/img/video_review_poster.webp" width="576" height="1024" aria-label="Video review bàn chải TokyoLife 10.000 sợi"><source src="/video/review-ban-chai-10000-soi.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video><figcaption>Video 1 phút: mở vỉ, cận cảnh lông 10.000 sợi và chải thử trên mô hình hàm. Video review của KOC trên TikTok. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</figcaption></figure>
+<figure class="video-fig"><video controls playsinline preload="none" poster="/img/video_review_poster.webp" width="576" height="1024" aria-label="Video review bàn chải TokyoLife 10.000 sợi"><source src="/video/review-ban-chai-10000-soi.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video><figcaption>Video 1 phút: mở vỉ, cận cảnh lông 10.000 sợi và chải thử trên mô hình hàm. Nội dung quảng cáo: video review của KOC hợp tác với TokyoElite. Giá xuất hiện trong video là giá flash sale lúc quay; giá hiện tại xem trên sàn. Cảm nhận trong video là của người review.</figcaption></figure>
 
 <h2 id="ai-nen-dung">Ai nên dùng bàn chải 10.000 sợi, ai không nên?</h2>
 <div class="table-wrap">
@@ -343,7 +343,7 @@ POSTS = [
   <b>Trong bài này</b>
   <ol>
     <li><a href="#do-cung">Có mấy loại độ cứng lông bàn chải?</a></li>
-    <li><a href="#vi-sao-mem">Vì sao nha sĩ khuyên dùng lông mềm?</a></li>
+    <li><a href="#vi-sao-mem">Vì sao nên dùng lông mềm?</a></li>
     <li><a href="#qua-mem">Lông quá mềm có chải sạch không?</a></li>
     <li><a href="#chai-qua-manh">Làm sao biết bạn chải quá mạnh?</a></li>
     <li><a href="#chon-theo-tinh-trang">Chọn độ cứng theo tình trạng răng</a></li>
@@ -366,13 +366,13 @@ POSTS = [
   </tbody>
 </table>
 </div>
-<p>Độ cứng phụ thuộc chủ yếu vào <b>độ dày của sợi</b>: sợi càng mảnh thì càng mềm. Đó là lý do bàn chải 10.000 sợi, với sợi chỉ khoảng 0,1 mm, luôn nằm ở nhóm siêu mềm.</p>
+<p>Độ cứng phụ thuộc chủ yếu vào <b>độ dày của sợi</b>: sợi càng mảnh thì càng mềm. Đó là lý do bàn chải 10.000 sợi, với sợi chỉ khoảng 0,1–0,12 mm, luôn nằm ở nhóm siêu mềm.</p>
 <figure>
   {{IMG:detail_single.webp|Đầu bàn chải TokyoLife lông siêu mềm chụp cận cảnh}}
   <figcaption>Đầu chải TokyoLife lông siêu mềm. Sợi mảnh nên uốn theo mặt răng thay vì cào lên nướu.</figcaption>
 </figure>
 
-<h2 id="vi-sao-mem">Vì sao nha sĩ khuyên dùng lông mềm?</h2>
+<h2 id="vi-sao-mem">Vì sao nên dùng lông mềm?</h2>
 <p>Hiệp hội Nha khoa Hoa Kỳ (ADA) và phần lớn nha sĩ ở Việt Nam đều khuyên dùng <b>bàn chải lông mềm</b>. Có 3 lý do:</p>
 <ol>
   <li><b>Nướu là mô mềm, dễ trầy.</b> Lông cứng cọ đi cọ lại mỗi ngày 2 lần có thể làm nướu tụt dần, lộ chân răng.</li>

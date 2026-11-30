@@ -87,12 +87,12 @@ W2 = [
 </div>
 
 <h2 id="dau-hieu-3">Dấu hiệu 3: bạn vừa bị ốm</h2>
-<p>Sau khi khỏi cảm, cúm, viêm họng hoặc nhiệt miệng, nhiều nha sĩ khuyên nên <b>thay bàn chải mới</b>. Bàn chải ẩm để trong nhà tắm là nơi vi khuẩn dễ bám. Dùng lại bàn chải cũ ngay sau khi khỏi bệnh là điều không cần thiết, trong khi một bàn chải mới chỉ tốn vài nghìn đồng.</p>
+<p>Sau khi khỏi cảm, cúm, viêm họng hoặc nhiệt miệng, nhiều hướng dẫn chăm sóc răng miệng khuyên nên <b>thay bàn chải mới</b>. Bàn chải ẩm để trong nhà tắm là nơi vi khuẩn dễ bám. Dùng lại bàn chải cũ ngay sau khi khỏi bệnh là điều không cần thiết, trong khi một bàn chải mới chỉ tốn vài nghìn đồng.</p>
 <p>Nếu cả nhà để bàn chải chung một cốc, hãy để mỗi cây cách nhau, không cho đầu chải chạm vào nhau. Người đang ốm nên để bàn chải riêng ra một chỗ.</p>
 
 <h2 id="dau-hieu-4">Dấu hiệu 4: bàn chải rơi xuống sàn hoặc bị dùng nhầm</h2>
 <p>Sàn nhà vệ sinh là chỗ có rất nhiều vi khuẩn. Rửa dưới vòi nước không làm sạch hoàn toàn được phần chân lông dày đặc, nhất là với loại <a href="/bai-viet/ban-chai-10000-soi-co-tot-khong/">bàn chải 10.000 sợi</a> có lông xếp rất sát.</p>
-<p>Tương tự, nếu ai đó trong nhà lỡ dùng nhầm bàn chải của bạn, cách an toàn nhất là thay cây mới. Bàn chải là đồ dùng cá nhân, không nên dùng chung kể cả giữa vợ chồng hay bố mẹ với con.</p>
+<p>Tương tự, nếu ai đó trong nhà lỡ dùng nhầm bàn chải của bạn, cách an toàn là thay cây mới. Bàn chải là đồ dùng cá nhân, không nên dùng chung kể cả giữa vợ chồng hay bố mẹ với con.</p>
 
 <h2 id="dau-hieu-5">Dấu hiệu 5: có mùi, đốm đen hoặc vàng ở chân lông</h2>
 <p>Nhìn kỹ chỗ lông cắm vào đầu nhựa. Nếu thấy <b>đốm đen, vệt vàng</b>, cặn trắng bám mà rửa không trôi, hoặc ngửi thấy mùi hôi, bàn chải đã tích bẩn lâu ngày. Lúc này nên thay, không cần chờ đủ 3 tháng.</p>

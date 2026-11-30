@@ -4,10 +4,7 @@ D = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(D, '..', 'www')
 GA = 'G-PC4XK7FWTZ'
 OLD_GA = re.compile(r'<script async src="https://www\.googletagmanager\.com/gtag/js\?id=' + GA + r'"></script>\s*<script>.*?</script>\s*', re.S)
 # GA4 nạp SAU khi trang tải xong (không chặn hiển thị); gtag/dataLayer có sẵn ngay để track.js ghi sự kiện.
-NEW_GA = ("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());"
-          f"gtag('config','{GA}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});"
-          "addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;"
-          f"s.src='https://www.googletagmanager.com/gtag/js?id={GA}';document.head.appendChild(s)}},1500)}});</script>\n")
+NEW_GA = '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var K=\'fx_consent\',en=document.documentElement.lang===\'en\';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function p(v){try{localStorage.setItem(K,v)}catch(e){}}function L(){if(window.__ga)return;window.__ga=1;gtag(\'js\',new Date());gtag(\'config\',\'G-PC4XK7FWTZ\',{allow_google_signals:false,allow_ad_personalization_signals:false});var s=document.createElement(\'script\');s.async=1;s.src=\'https://www.googletagmanager.com/gtag/js?id=G-PC4XK7FWTZ\';document.head.appendChild(s)}function X(){document.cookie.split(\';\').forEach(function(c){var n=c.split(\'=\')[0].trim();if(n.indexOf(\'_ga\')===0){document.cookie=n+\'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.fluxecomshop.com\';document.cookie=n+\'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/\'}})}function B(){if(document.getElementById(\'ck\'))return;var d=document.createElement(\'div\');d.id=\'ck\';d.setAttribute(\'role\',\'dialog\');d.setAttribute(\'aria-live\',\'polite\');d.innerHTML=en?\'<p>We use Google Analytics cookies only to count visits in aggregate. Do you agree? <a href="/privacy.html">Details</a></p><div><button type="button" data-v="no">Decline</button><button type="button" data-v="yes">Accept</button></div>\':\'<p>Website dùng cookie Google Analytics chỉ để đếm lượt xem ở dạng tổng hợp. Bạn có đồng ý không? <a href="/chinh-sach-bao-mat/">Chi tiết</a></p><div><button type="button" data-v="no">Từ chối</button><button type="button" data-v="yes">Đồng ý</button></div>\';d.addEventListener(\'click\',function(e){var v=e.target.getAttribute&&e.target.getAttribute(\'data-v\');if(!v)return;p(v);d.remove();if(v===\'yes\')L();else{X();if(window.__ga)location.reload()}});document.body.appendChild(d)}window.fxCookieSettings=function(){try{localStorage.removeItem(K)}catch(e){}B()};var v=g();if(v===\'yes\'){addEventListener(\'load\',function(){setTimeout(L,1500)})}else if(v!==\'no\'){if(document.readyState===\'loading\')addEventListener(\'DOMContentLoaded\',B);else B()}})();</script>\n'
 FONT_LINKS = re.compile(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">\s*|<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>\s*|<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">\s*')
 PRELOAD = ('<link rel="preload" href="/fonts/bevietnampro-400-latin.woff2" as="font" type="font/woff2" crossorigin>\n'
            '<link rel="preload" href="/fonts/bevietnampro-400-vietnamese.woff2" as="font" type="font/woff2" crossorigin>\n')
@@ -24,8 +21,8 @@ def process_pages():
         if 'bevietnampro-400-latin.woff2' not in s:
             s = re.sub(r'(<link rel="stylesheet" href="/?style\.css">)', PRELOAD + r'\1', s, count=1)
         s = OLD_GA.sub('', s)
-        if "s.src='https://www.googletagmanager.com" not in s:
-            s = s.replace('</head>', NEW_GA + '</head>', 1)
+        s = re.sub(r"<script>window\.dataLayer=window\.dataLayer\|\|\[\];function gtag\(\)\{dataLayer\.push\(arguments\);\}.*?</script>\n?", '', s, flags=re.S)
+        s = s.replace('</head>', NEW_GA + '</head>', 1)
         s = re.sub(r'href="(/?)style\.css(\?v=[0-9a-f]+)?"', lambda m: f'href="{m.group(1)}style.css?v={v}"', s)
         s = re.sub(r'src="/track\.js(\?v=[0-9a-f]+)?"', f'src="/track.js?v={vj}"', s)
         if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
