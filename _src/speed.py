@@ -15,6 +15,7 @@ PRELOAD = ('<link rel="preload" href="/fonts/bevietnampro-400-latin.woff2" as="f
 def process_pages():
     import hashlib
     v = hashlib.md5(open(os.path.join(W, 'style.css'), 'rb').read()).hexdigest()[:8]
+    vj = hashlib.md5(open(os.path.join(W, 'track.js'), 'rb').read()).hexdigest()[:8]
     n = 0
     for f in glob.glob(os.path.join(W, '**', '*.html'), recursive=True):
         if os.sep + '_src' + os.sep in f: continue
@@ -26,6 +27,7 @@ def process_pages():
         if "s.src='https://www.googletagmanager.com" not in s:
             s = s.replace('</head>', NEW_GA + '</head>', 1)
         s = re.sub(r'href="(/?)style\.css(\?v=[0-9a-f]+)?"', lambda m: f'href="{m.group(1)}style.css?v={v}"', s)
+        s = re.sub(r'src="/track\.js(\?v=[0-9a-f]+)?"', f'src="/track.js?v={vj}"', s)
         if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
     return n
 

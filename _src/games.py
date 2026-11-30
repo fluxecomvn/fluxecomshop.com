@@ -16,7 +16,10 @@ faq_html = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,
 body = f'''
   <article class="wrap article tool-page">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a> › <a href="/cong-cu/lich-thay-ban-chai/">Công cụ</a> › <span>Thử thách 21 ngày</span></nav>
-    <h1>Thử thách 21 ngày đánh răng cho bé</h1>
+    <div class="mascot-head">
+      <picture class="mascot"><source srcset="/img/linhvat_chai_rang-tinh.webp" media="(prefers-reduced-motion: reduce)"><img src="/img/linhvat_chai_rang.webp" width="360" height="360" alt="Linh vật hạc giấy TokyoLife đang đánh răng" fetchpriority="high"></picture>
+      <h1>Thử thách 21 ngày đánh răng cho bé</h1>
+    </div>
     <p class="lead">Bảng dán sao online cho bé 2–6 tuổi: mỗi lần đánh răng sáng hoặc tối là được một ngôi sao. Đủ <b>7 ngày liên tiếp</b> là mở khoá <b>giấy khen in được</b> tặng bé. Có đồng hồ 2 phút để bé chải đủ thời gian. Miễn phí, không cần đăng nhập.</p>
 
     <section id="game" class="tool game" aria-label="Thử thách đánh răng">

@@ -12,7 +12,11 @@ def img(name, alt, lazy=True, cls=''):
     c = f' class="{cls}"' if cls else ''
     l = ' loading="lazy"' if lazy else ' fetchpriority="high"'
     base = name.rsplit('.', 1)[0]
-    vs = [(w, f'/img/{base}-{w}.webp') for w in (480, 1600) if os.path.exists(os.path.join(ROOT, 'img', f'{base}-{w}.webp'))]
+    vs = []
+    for w in (480, 1600):
+        fp = os.path.join(ROOT, 'img', f'{base}-{w}.webp')
+        if os.path.exists(fp):
+            vs.append((Image.open(fp).width, f'/img/{base}-{w}.webp'))
     ss = ''
     if vs:
         ss = ' srcset="' + ', '.join([f'{u} {w}w' for w, u in vs if w < im.width] + [f'/img/{name} {im.width}w'] + [f'{u} {w}w' for w, u in vs if w > im.width]) + '" sizes="(max-width: 760px) 100vw, 760px"'
@@ -290,11 +294,25 @@ home = f'''
     </div>
   </section>
 
+  <section id="chon-mau">
+    <div class="wrap color-pick">
+      <figure class="cp-stage">{img('mau_trang.webp', 'Vỉ bàn chải TokyoLife 1 cán 5 đầu thay màu trắng, ảnh minh hoạ')}<figcaption>Ảnh minh hoạ vỉ 1 cán + đầu thay. Xem ảnh chụp thật ở mục bên dưới.</figcaption></figure>
+      <div class="cp-text">
+        <span class="eyebrow">Bộ 1 cán + 5 đầu thay</span>
+        <h2>Mỗi người một màu, khỏi lẫn bàn chải</h2>
+        <p class="sub">Cả nhà dùng chung cốc vẫn biết ngay cây nào của ai. Chọn màu để xem:</p>
+        <div class="swatches" role="radiogroup" aria-label="Chọn màu"><button type="button" class="sw" role="radio" aria-checked="true" data-img="mau_trang" data-name="Trắng tinh khôi"><span class="dot" style="background:#f4f4f2"></span>Trắng tinh khôi</button><button type="button" class="sw" role="radio" aria-checked="false" data-img="mau_xanh" data-name="Xanh pastel"><span class="dot" style="background:#a9cdea"></span>Xanh pastel</button><button type="button" class="sw" role="radio" aria-checked="false" data-img="mau_hong" data-name="Hồng pastel"><span class="dot" style="background:#f2b9c8"></span>Hồng pastel</button></div>
+        <a class="btn primary cp-cta" href="https://shop.tiktok.com/vn/pdp/1733055366332385153" target="_blank" rel="noopener" data-cta="color"><span>Xem màu <span class="cp-name">Trắng tinh khôi</span> trên TikTok Shop</span></a>
+        <p class="muted">Trên trang sản phẩm, chọn phân loại theo màu bạn thích.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="alt" id="anh-that">
     <div class="wrap">
       <h2>Ảnh chụp thật tại kho</h2>
       <p class="sub">Chụp tại kho TokyoElite ngày 29/11/2026. Ảnh chỉ được tách nền và cân sáng, không chỉnh hình dáng hay màu sản phẩm. Hàng bạn nhận giống ảnh: lông mảnh, đầu thay có khớp bấm, vỉ có nhãn phụ tiếng Việt.</p>
-      <div class="real-grid"><figure>{thumb('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{thumb('that_canh_ben.webp', 'Đầu bàn chải TokyoLife nhìn ngang, lông mảnh đứng thẳng')}<figcaption>Lông mảnh, đứng thẳng, cắt phẳng</figcaption></figure><figure>{thumb('that_5_mau.webp', 'Năm đầu thay bàn chải TokyoLife nhiều màu xếp cạnh nhau')}<figcaption>Đầu thay nhiều màu, mỗi người một màu</figcaption></figure><figure>{thumb('that_khop_noi.webp', 'Khớp nối bấm ở mặt sau đầu thay bàn chải TokyoLife')}<figcaption>Khớp bấm ở mặt sau đầu thay</figcaption></figure><figure>{thumb('that_vi_truoc.webp', 'Vỉ bàn chải TokyoLife 1 cán 4 đầu thay, mặt trước bao bì')}<figcaption>Vỉ 1 cán + đầu thay, mặt trước</figcaption></figure><figure>{thumb('that_nhan_sau.webp', 'Nhãn phụ tiếng Việt in ở mặt sau vỉ bàn chải TokyoLife')}<figcaption>Nhãn phụ tiếng Việt, mặt sau vỉ</figcaption></figure></div>
+      <div class="real-grid"><figure>{thumb('that_pack3.webp', 'Ba bàn chải TokyoLife 10.000 sợi màu hồng, trắng, xanh lá chụp thật')}<figcaption>Pack 3 cây: hồng, trắng, xanh lá</figcaption></figure><figure>{thumb('that_canh_ben.webp', 'Đầu bàn chải TokyoLife nhìn ngang, lông mảnh đứng thẳng')}<figcaption>Lông mảnh, đứng thẳng, cắt phẳng</figcaption></figure><figure>{thumb('that_5_mau.webp', 'Năm đầu thay bàn chải TokyoLife nhiều màu xếp cạnh nhau')}<figcaption>Đầu thay nhiều màu, mỗi người một màu</figcaption></figure><figure>{thumb('that_khop_noi.webp', 'Khớp nối bấm ở mặt sau đầu thay bàn chải TokyoLife')}<figcaption>Khớp bấm ở mặt sau đầu thay</figcaption></figure><figure>{thumb('that_vi_truoc.webp', 'Vỉ bàn chải TokyoLife 1 cán 4 đầu thay, mặt trước bao bì')}<figcaption>Vỉ 1 cán + đầu thay, mặt trước</figcaption></figure><figure>{thumb('that_nhan_sau.webp', 'Nhãn phụ tiếng Việt in ở mặt sau vỉ bàn chải TokyoLife')}<figcaption>Nhãn phụ tiếng Việt, mặt sau vỉ</figcaption></figure><figure>{thumb('tay_vi_trang.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu trắng, ảnh chụp thật')}<figcaption>Vỉ màu trắng cầm trên tay</figcaption></figure><figure>{thumb('tay_vi_hong.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu hồng, ảnh chụp thật')}<figcaption>Vỉ màu hồng, nhìn kích thước thật</figcaption></figure><figure>{thumb('tay_vi_xanh.webp', 'Tay cầm vỉ bàn chải TokyoLife 1 cán 5 đầu màu xanh, ảnh chụp thật')}<figcaption>Vỉ màu xanh dương</figcaption></figure></div>
     </div>
   </section>
 
