@@ -112,7 +112,7 @@ def product_cards():
     for f, alt, name, desc, tags, price, was, old, link, cta in PRODUCTS:
         t = ''.join(f'<span class="tag">{x}</span>' for x in tags)
         p = (f'<div class="price">{price} <s class="was" aria-label="Giá gốc {was}">{was}</s></div>'
-             f'<div class="price-note">Giá khuyến mãi trên TikTok Shop · {old}</div>') if price else '<div class="price">Có sẵn tại shop</div>'
+             f'<div class="price-note">Giá khuyến mãi trên TikTok Shop, đã gồm VAT · {old}</div>') if price else '<div class="price">Có sẵn tại shop</div>'
         badge = '<span class="ai-badge">Ảnh minh hoạ AI</span>' if f in AI_IMGS else ''
         out.append(f'''<article class="product">
           {badge}{img(f, alt)}
@@ -293,7 +293,7 @@ home = f'''
   <section id="san-pham">
     <div class="wrap">
       <div class="sec-head"><h2>Sản phẩm</h2><img class="sticker" src="/img/st_origa_xem_gia.webp" width="360" height="359" alt="Linh vật hạc giấy Origa chỉ tay, nói: Xem giá nè!" loading="lazy" decoding="async"></div>
-      <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026, chưa gồm phí vận chuyển (nếu có). Khuyến mãi do shop áp dụng trên sàn theo từng đợt; flash sale, live và voucher có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
+      <p class="sub">Giá khuyến mãi và giá gốc trên TikTok Shop ngày 01/12/2026, đã gồm VAT, chưa gồm phí vận chuyển (nếu có). Khuyến mãi do shop áp dụng trên sàn theo từng đợt; flash sale, live và voucher có thể rẻ hơn. Giá cuối cùng là giá trên sàn lúc bạn đặt hàng.</p>
       <div class="products">
 {product_cards()}
       </div>
